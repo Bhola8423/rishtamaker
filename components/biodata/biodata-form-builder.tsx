@@ -10,6 +10,7 @@ import { defaultBiodataData } from "@/components/biodata/mock-data";
 import { standardTemplates, premiumTemplates, biodataTemplates } from "@/components/biodata/templates";
 import { TemplateSelectorRow } from "@/components/biodata/template-selector-row";
 import type { BiodataField, BiodataFormData } from "@/components/biodata/types";
+import { trackEvent } from "@/lib/analytics";
 
 function createId(prefix: string) {
   return `${prefix}-${Math.random().toString(36).slice(2, 10)}`;
@@ -56,6 +57,12 @@ export function BiodataFormBuilder() {
 
   const handleTemplateSelect = (id: string) => {
     setSelectedTemplateId(id);
+    const chosen = biodataTemplates.find((t) => t.id === id);
+    trackEvent("select_template", {
+      template_id: id,
+      template_name: chosen?.name ?? id,
+      source: isGalleryOpen ? "gallery_modal" : "selector_row",
+    });
     if (isGalleryOpen) {
       setTimeout(() => setIsGalleryOpen(false), 250);
     }
@@ -110,6 +117,12 @@ export function BiodataFormBuilder() {
       pdf.addImage(imgData, 'PNG', 0, 0, 675, captureHeight, undefined, 'FAST');
 
       pdf.save(`${formData.fullName.replace(/\s+/g, '_') || 'Biodata'}.pdf`);
+      trackEvent("generate_biodata_pdf", {
+        template_id: selectedTemplate.id,
+        template_name: selectedTemplate.name,
+        sections_count: formData.sections.length,
+        has_profile_image: Boolean(formData.profileImage),
+      });
     } catch (error) {
       console.error("Failed to generate PDF", error);
     } finally {
@@ -166,6 +179,7 @@ export function BiodataFormBuilder() {
   };
 
   const addField = (sectionId: string) => {
+    trackEvent("builder_customize", { action: "add_field", section_id: sectionId });
     setFormData((current) => ({
       ...current,
       sections: current.sections.map((section) =>
@@ -197,6 +211,7 @@ export function BiodataFormBuilder() {
   };
 
   const addSection = () => {
+    trackEvent("builder_customize", { action: "add_section" });
     setFormData((current) => ({
       ...current,
       sections: [
@@ -218,6 +233,7 @@ export function BiodataFormBuilder() {
   };
 
   const resetForm = () => {
+    trackEvent("builder_customize", { action: "reset_form" });
     setFormData(cloneDefaultData());
     setSelectedTemplateId(standardTemplates[0]?.id ?? "");
   };
@@ -247,7 +263,10 @@ export function BiodataFormBuilder() {
             <button
               suppressHydrationWarning
               type="button"
-              onClick={() => setIsGalleryOpen(true)}
+              onClick={() => {
+                setIsGalleryOpen(true);
+                trackEvent("open_template_gallery");
+              }}
               className="bg-white text-[#120d0e] px-8 py-4 rounded-full font-bold shadow-xl hover:bg-slate-50 hover:shadow-[0_20px_40px_rgba(255,255,255,0.1)] hover:-translate-y-1 transition-all duration-300 text-[0.95rem] flex items-center gap-3 cursor-pointer group"
             >
               <Layout className="w-5 h-5 group-hover:rotate-6 transition-transform" />
@@ -396,7 +415,13 @@ export function BiodataFormBuilder() {
             <button
               suppressHydrationWarning
               type="button"
-              onClick={() => setIsDownloadModalOpen(true)}
+              onClick={() => {
+                setIsDownloadModalOpen(true);
+                trackEvent("open_download_modal", {
+                  template_id: selectedTemplate.id,
+                  template_name: selectedTemplate.name,
+                });
+              }}
               className="flex items-center gap-2 bg-[#b11e24] text-white px-5 py-2.5 rounded-full font-bold shadow-[0_10px_20px_rgba(177,30,36,0.25)] hover:bg-[#8e1933] hover:-translate-y-0.5 hover:shadow-[0_15px_25px_rgba(177,30,36,0.3)] transition-all cursor-pointer"
             >
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>

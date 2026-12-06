@@ -3,6 +3,7 @@
 import Image from "next/image";
 import type { ChangeEvent } from "react";
 import { useEffect, useRef } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 type ImagePickerProps = {
   image: string;
@@ -45,6 +46,10 @@ export function ImagePicker({ image, fullName, onImageChange }: ImagePickerProps
     const nextUrl = URL.createObjectURL(file);
     lastObjectUrl.current = nextUrl;
     onImageChange(nextUrl);
+    trackEvent("upload_profile_photo", {
+      file_type: file.type || "unknown",
+      file_size_kb: Math.round(file.size / 1024),
+    });
   };
 
   return (
