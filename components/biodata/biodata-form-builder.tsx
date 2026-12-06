@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useSearchParams } from "next/navigation";
 import { Plus, Trash2, X, PlusCircle, Loader2, CheckCircle2, Layout, Crown, Sparkles, UserCircle } from "lucide-react";
 import Link from "next/link";
@@ -10,7 +10,22 @@ import { defaultBiodataData } from "@/components/biodata/mock-data";
 import { standardTemplates, premiumTemplates, biodataTemplates } from "@/components/biodata/templates";
 import { TemplateSelectorRow } from "@/components/biodata/template-selector-row";
 import type { BiodataField, BiodataFormData } from "@/components/biodata/types";
-import { trackEvent } from "@/lib/analytics";
+import {
+  trackEvent,
+  trackProfileCompleted,
+  trackProfileCreated,
+  trackProfileUpdated,
+} from "@/lib/analytics";
+
+function calculateCompletionPercentage(data: BiodataFormData): number {
+  const fields = data.sections.flatMap((section) => section.fields);
+  const totalItems = fields.length + 1;
+  if (totalItems === 0) return 0;
+
+  const filledFields = fields.filter((field) => field.value.trim().length > 0).length;
+  const hasPhoto = data.profileImage.trim().length > 0 ? 1 : 0;
+  return Math.min(100, Math.round(((filledFields + hasPhoto) / totalItems) * 100));
+}
 
 function createId(prefix: string) {
   return `${prefix}-${Math.random().toString(36).slice(2, 10)}`;
@@ -37,6 +52,17 @@ export function BiodataFormBuilder() {
 
   const [selectedTemplateId, setSelectedTemplateId] = useState(standardTemplates[0]?.id ?? "");
   const [formData, setFormData] = useState<BiodataFormData>(() => cloneDefaultData());
+  const hasCreatedProfileRef = useRef(false);
+
+  const markProfileCreatedOnce = (data: BiodataFormData, templateGender: string) => {
+    if (!hasCreatedProfileRef.current) {
+      hasCreatedProfileRef.current = true;
+      trackProfileCreated({
+        profile_type: templateGender,
+        completion_percentage: calculateCompletionPercentage(data),
+      });
+    }
+  };
 
   // Sync with URL parameters when they change
   useEffect(() => {
@@ -73,10 +99,9 @@ export function BiodataFormBuilder() {
   };
 
   const handleProfileChange = (key: "fullName" | "profileImage", value: string) => {
-    setFormData((current) => ({
-      ...current,
-      [key]: value,
-    }));
+    const next = { ...formData, [key]: value };
+    setFormData(next);
+    markProfileCreatedOnce(next, selectedTemplate.gender);
   };
 
   const handleDownloadPDF = async () => {
@@ -117,11 +142,18 @@ export function BiodataFormBuilder() {
       pdf.addImage(imgData, 'PNG', 0, 0, 675, captureHeight, undefined, 'FAST');
 
       pdf.save(`${formData.fullName.replace(/\s+/g, '_') || 'Biodata'}.pdf`);
-      trackEvent("generate_biodata_pdf", {
+      const completionPercentage = calculateCompletionPercentage(formData);
+      trackProfileCompleted({
+        profile_type: selectedTemplate.gender,
         template_id: selectedTemplate.id,
         template_name: selectedTemplate.name,
+        completion_percentage: completionPercentage,
         sections_count: formData.sections.length,
         has_profile_image: Boolean(formData.profileImage),
+      });
+      trackEvent("biodata_pdf_downloaded", {
+        template_id: selectedTemplate.id,
+        template_name: selectedTemplate.name,
       });
     } catch (error) {
       console.error("Failed to generate PDF", error);
@@ -144,12 +176,14 @@ export function BiodataFormBuilder() {
   };
 
   const updateSectionTitle = (sectionId: string, title: string) => {
-    setFormData((current) => ({
-      ...current,
-      sections: current.sections.map((section) =>
+    const next = {
+      ...formData,
+      sections: formData.sections.map((section) =>
         section.id === sectionId ? { ...section, title } : section,
       ),
-    }));
+    };
+    setFormData(next);
+    markProfileCreatedOnce(next, selectedTemplate.gender);
   };
 
   const updateField = (
@@ -158,48 +192,54 @@ export function BiodataFormBuilder() {
     key: keyof Pick<BiodataField, "label" | "value">,
     value: string,
   ) => {
-    setFormData((current) => {
-      const updatedFullName = (fieldId === "name" && key === "value") ? value : current.fullName;
+    const updatedFullName = (fieldId === "name" && key === "value") ? value : formData.fullName;
 
-      return {
-        ...current,
-        fullName: updatedFullName,
-        sections: current.sections.map((section) =>
-          section.id === sectionId
-            ? {
-              ...section,
-              fields: section.fields.map((field) =>
-                field.id === fieldId ? { ...field, [key]: value } : field,
-              ),
-            }
-            : section,
-        ),
-      };
-    });
+    const next = {
+      ...formData,
+      fullName: updatedFullName,
+      sections: formData.sections.map((section) =>
+        section.id === sectionId
+          ? {
+            ...section,
+            fields: section.fields.map((field) =>
+              field.id === fieldId ? { ...field, [key]: value } : field,
+            ),
+          }
+          : section,
+      ),
+    };
+    setFormData(next);
+    markProfileCreatedOnce(next, selectedTemplate.gender);
   };
 
   const addField = (sectionId: string) => {
-    trackEvent("builder_customize", { action: "add_field", section_id: sectionId });
-    setFormData((current) => ({
-      ...current,
-      sections: current.sections.map((section) =>
+    const next = {
+      ...formData,
+      sections: formData.sections.map((section) =>
         section.id === sectionId
           ? {
             ...section,
             fields: [
               ...section.fields,
-              { id: createId("field"), label: "New Field", value: "New Value", type: "text" },
+              { id: createId("field"), label: "New Field", value: "New Value", type: "text" as const },
             ],
           }
           : section,
       ),
-    }));
+    };
+    setFormData(next);
+    markProfileCreatedOnce(next, selectedTemplate.gender);
+    trackProfileUpdated({
+      update_type: "add_field",
+      completion_percentage: calculateCompletionPercentage(next),
+      sections_count: next.sections.length,
+    });
   };
 
   const removeField = (sectionId: string, fieldId: string) => {
-    setFormData((current) => ({
-      ...current,
-      sections: current.sections.map((section) =>
+    const next = {
+      ...formData,
+      sections: formData.sections.map((section) =>
         section.id === sectionId
           ? {
             ...section,
@@ -207,33 +247,52 @@ export function BiodataFormBuilder() {
           }
           : section,
       ),
-    }));
+    };
+    setFormData(next);
+    trackProfileUpdated({
+      update_type: "remove_field",
+      completion_percentage: calculateCompletionPercentage(next),
+      sections_count: next.sections.length,
+    });
   };
 
   const addSection = () => {
-    trackEvent("builder_customize", { action: "add_section" });
-    setFormData((current) => ({
-      ...current,
+    const next = {
+      ...formData,
       sections: [
-        ...current.sections,
+        ...formData.sections,
         {
           id: createId("section"),
           title: "New Section",
-          fields: [{ id: createId("field"), label: "New Field", value: "New Value", type: "text" }],
+          fields: [{ id: createId("field"), label: "New Field", value: "New Value", type: "text" as const }],
         },
       ],
-    }));
+    };
+    setFormData(next);
+    markProfileCreatedOnce(next, selectedTemplate.gender);
+    trackProfileUpdated({
+      update_type: "add_section",
+      completion_percentage: calculateCompletionPercentage(next),
+      sections_count: next.sections.length,
+    });
   };
 
   const removeSection = (sectionId: string) => {
-    setFormData((current) => ({
-      ...current,
-      sections: current.sections.filter((section) => section.id !== sectionId),
-    }));
+    const next = {
+      ...formData,
+      sections: formData.sections.filter((section) => section.id !== sectionId),
+    };
+    setFormData(next);
+    trackProfileUpdated({
+      update_type: "remove_section",
+      completion_percentage: calculateCompletionPercentage(next),
+      sections_count: next.sections.length,
+    });
   };
 
   const resetForm = () => {
-    trackEvent("builder_customize", { action: "reset_form" });
+    hasCreatedProfileRef.current = false;
+    trackEvent("builder_reset");
     setFormData(cloneDefaultData());
     setSelectedTemplateId(standardTemplates[0]?.id ?? "");
   };

@@ -37,6 +37,7 @@ function CategoryHeartIcon({ category, className = "h-3.5 w-3.5" }: { category: 
 }
 import { useRouter } from "next/navigation";
 import { ScreenLoader } from "@/components/shared/screen-loader";
+import { trackEvent } from "@/lib/analytics";
 
 interface BlogListingProps {
   posts: BlogPost[];
@@ -147,7 +148,10 @@ export function BlogListing({ posts, categories }: BlogListingProps) {
         {/* Categories */}
         <div className="flex flex-wrap items-center gap-2 justify-center md:justify-start">
           <button
-            onClick={() => setSelectedCategory("All")}
+            onClick={() => {
+              setSelectedCategory("All");
+              trackEvent("blog_category_selected", { category: "All" });
+            }}
             className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${selectedCategory === "All"
                 ? "bg-[#b11e24] text-white shadow-sm"
                 : "bg-white border border-slate-200 text-slate-600 hover:border-[#b11e24] hover:text-[#b11e24]"
@@ -158,7 +162,10 @@ export function BlogListing({ posts, categories }: BlogListingProps) {
           {categories.map((category) => (
             <button
               key={category}
-              onClick={() => setSelectedCategory(category)}
+              onClick={() => {
+                setSelectedCategory(category);
+                trackEvent("blog_category_selected", { category });
+              }}
               className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${selectedCategory === category
                   ? "bg-[#b11e24] text-white shadow-sm"
                   : "bg-white border border-slate-200 text-slate-600 hover:border-[#b11e24] hover:text-[#b11e24]"

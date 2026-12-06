@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -54,23 +55,9 @@ export default function RootLayout({
       lang="en"
       className="h-full antialiased"
     >
-      <head>
-        <script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-ML5P6BBW"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-            `,
-          }}
-        />
-      </head>
       <body className="min-h-full flex flex-col bg-white text-slate-900 font-body">
         {children}
+        <GoogleAnalytics />
       </body>
     </html>
   );
