@@ -38,6 +38,11 @@
         "source": "/marriage-biodata%20format-%20in-word",
         "destination": "/marriage-biodata-format-in-word",
         "type": 301
+      },
+      {
+        "source": "/template/modern-dark",
+        "destination": "/template/modern-marriage-biodata",
+        "type": 301
       }
     ],
     "headers": [

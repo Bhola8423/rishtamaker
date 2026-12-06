@@ -2,7 +2,7 @@
 
 import { BiodataTemplateDefinition } from "@/components/biodata/templates";
 import { defaultBiodataData, boyMockData, girlMockData } from "@/components/biodata/mock-data";
-import { Check, Star, ArrowRight, Sparkles } from "lucide-react";
+import { Check, Star, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 interface TemplateCardProps {
@@ -11,7 +11,7 @@ interface TemplateCardProps {
   onSelect?: (id: string) => void;
 }
 
-export function TemplateCard({ template, gender, onSelect }: TemplateCardProps) {
+export function TemplateCard({ template, gender }: TemplateCardProps) {
   const DesignComponent = template.Component;
 
   // Select mock data based on gender
@@ -91,7 +91,7 @@ export function TemplateCard({ template, gender, onSelect }: TemplateCardProps) 
         </div>
 
         <h3 className="font-[family-name:var(--font-display)] text-[1.65rem] font-bold text-slate-900 leading-tight group-hover:text-[#b11e24] transition-colors">
-          <Link href={`/?template=${template.id}#builder`}>
+          <Link href={`/template/${template.id}`}>
             {template.name}
           </Link>
         </h3>
@@ -99,15 +99,23 @@ export function TemplateCard({ template, gender, onSelect }: TemplateCardProps) 
           {template.description}
         </p>
 
-        {/* Premium Action Button */}
-        <Link
-          href={`/?template=${template.id}#builder`}
-          className="group/btn mt-8 relative flex h-14 w-full items-center justify-center gap-3 overflow-hidden rounded-2xl bg-slate-900 px-6 text-sm font-black uppercase tracking-widest text-white transition-all duration-500 hover:bg-[#aa1d1f] hover:shadow-[0_20px_40px_rgba(170,29,31,0.25)]"
-        >
-          <span className="relative z-10">Use This Template</span>
-          <Check className="relative z-10 h-4 w-4 transition-transform group-hover/btn:scale-125" />
-          <div className="absolute inset-0 -z-0 bg-gradient-to-r from-transparent via-white/10 to-transparent translate-x-[-100%] group-hover/btn:translate-x-[100%] transition-transform duration-700" />
-        </Link>
+        {/* Premium Action Buttons */}
+        <div className="mt-8 flex flex-col sm:flex-row gap-3">
+          <Link
+            href={`/?template=${template.id}#builder`}
+            className="group/btn relative flex h-14 flex-1 items-center justify-center gap-3 overflow-hidden rounded-2xl bg-slate-900 px-6 text-sm font-black uppercase tracking-widest text-white transition-all duration-500 hover:bg-[#aa1d1f] hover:shadow-[0_20px_40px_rgba(170,29,31,0.25)]"
+          >
+            <span className="relative z-10">Use This Template</span>
+            <Check className="relative z-10 h-4 w-4 transition-transform group-hover/btn:scale-125" />
+            <div className="absolute inset-0 -z-0 bg-gradient-to-r from-transparent via-white/10 to-transparent translate-x-[-100%] group-hover/btn:translate-x-[100%] transition-transform duration-700" />
+          </Link>
+          <Link
+            href={`/template/${template.id}`}
+            className="inline-flex h-14 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 text-xs font-bold uppercase tracking-wider text-slate-700 transition-colors hover:border-[#b11e24]/40 hover:text-[#b11e24]"
+          >
+            Details
+          </Link>
+        </div>
       </div>
     </div>
   );
