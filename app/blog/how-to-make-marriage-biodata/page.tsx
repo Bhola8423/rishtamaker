@@ -4,8 +4,18 @@ import Link from "next/link";
 import { BookOpen, Star, UserPlus, Info, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "How to Make Marriage Biodata | Complete Guide",
+  title: "How to Make Marriage Biodata | Complete Guide | RishtaMaker",
   description: "Learn how to make an impressive marriage biodata with our complete guide. Tips, formats, and best practices for creating a matrimonial profile.",
+  alternates: {
+    canonical: "https://rishtamaker.in/blog/how-to-make-marriage-biodata",
+  },
+  openGraph: {
+    title: "How to Make Marriage Biodata | Complete Guide",
+    description: "Learn how to make an impressive marriage biodata with our complete guide. Tips, formats, and best practices for creating a matrimonial profile.",
+    url: "https://rishtamaker.in/blog/how-to-make-marriage-biodata",
+    siteName: "RishtaMaker",
+    type: "article",
+  },
 };
 
 export default function HowToMakeBiodataPage() {

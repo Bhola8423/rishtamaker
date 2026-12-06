@@ -22,15 +22,15 @@ export default function MarriageBiodataTemplatePage() {
       {
         title: "The Importance of an Attractive Marriage Biodata Template",
         text: [
-          <>In arranged marriages, the visual presentation of your profile is just as important as the details it contains. A professionally designed **marriage biodata template** highlights your career, education, and family background in a structured manner. It serves as your first introduction to potential matches and their families, conveying respect, clarity, and seriousness from the start.</>,
-          <>Using messy text files or outdated layouts can make your profile look cluttered and difficult to read. By choosing a modern **marriage biodata design**, you ensure that your information is organized and stands out immediately. Our builder offers a variety of standard designs, from gold-accented traditional themes to minimalist modern layouts. You can browse all of them in our <Link href="/templates" className="text-[#b11e24] hover:underline">templates gallery</Link>.</>,
+          <>In arranged marriages, the visual presentation of your profile is just as important as the details it contains. A professionally designed <strong>marriage biodata template</strong> highlights your career, education, and family background in a structured manner. It serves as your first introduction to potential matches and their families, conveying respect, clarity, and seriousness from the start.</>,
+          <>Using messy text files or outdated layouts can make your profile look cluttered and difficult to read. By choosing a modern <strong>marriage biodata design</strong>, you ensure that your information is organized and stands out immediately. Our builder offers a variety of standard designs, from gold-accented traditional themes to minimalist modern layouts. You can browse all of them in our <Link href="/templates" className="text-[#b11e24] hover:underline">templates gallery</Link>.</>,
           <>Choosing a high-quality template ensures that your profile looks clean, polished, and readable on all screens and devices, which is where most parents and matches will review it.</>
         ],
       },
       {
         title: "Key Elements of a Matrimonial Profile Template",
         text: [
-          <>A complete **matrimonial template** should feature standard divisions to represent all aspects of your life beautifully:</>,
+          <>A complete <strong>matrimonial template</strong> should feature standard divisions to represent all aspects of your life beautifully:</>,
           <><strong>1. Personal Attributes:</strong> Name, age, height, date of birth, time of birth, native place, and optionally horoscope details (Gotra, Rashi, Nakshatra).</>,
           <><strong>2. Academic & Career Profile:</strong> Details of your degrees, universities, current job role, employer, and location. Grooms can read our specialized <Link href="/biodata-for-boy" className="text-[#b11e24] hover:underline">biodata format for boy</Link> guide, while brides can refer to our <Link href="/biodata-for-girl" className="text-[#b11e24] hover:underline">biodata format for girl</Link> guide for tailored section ideas.</>,
           <><strong>3. Family Values & Info:</strong> Parents' names, occupations, native place, and information about siblings to present a complete family background.</>
@@ -40,18 +40,18 @@ export default function MarriageBiodataTemplatePage() {
         title: "Writing a Clear Partner Expectations Section",
         text: [
           <>The "Partner Expectations" section allows you to describe what you seek in a life partner. It is best to write this section politely and clearly. Instead of listing demands, state core preferences regarding values, education, lifestyle, and career views.</>,
-          <>For example: *'Looking for a well-educated, progressive partner who values family unity and mutual support. A working professional based in a metro city would be an ideal match.'* This keeps your profile positive and welcoming.</>,
+          <>For example: <em>&apos;Looking for a well-educated, progressive partner who values family unity and mutual support. A working professional based in a metro city would be an ideal match.&apos;</em> This keeps your profile positive and welcoming.</>,
           <>For guidance on section layout and spacing, check our general <Link href="/marriage-biodata-format" className="text-[#b11e24] hover:underline">marriage biodata format guide</Link>.</>
         ],
       },
       {
         title: "Why Use Our Free Online Templates Over MS Word?",
         text: [
-          <>Designing a profile in Microsoft Word often leads to alignment errors and font shifts when viewed on mobile screens. Our **free marriage biodata template builder** solves these issues entirely:</>,
-          <>- **Locked Formatting:** Columns and layouts are locked automatically to fit clean A4 margins.</>,
-          <>- **Responsive Editing:** Edit text on your phone and see updates instantly on our live preview canvas.</>,
-          <>- **Privacy Protected:** We do not require registration or account creation. Your details are processed securely and never saved.</>,
-          <>- **High-Quality PDF Export:** Download a crisp, print-ready PDF that looks perfect on WhatsApp or physical paper. Learn more on our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF download</Link> page.</>
+          <>Designing a profile in Microsoft Word often leads to alignment errors and font shifts when viewed on mobile screens. Our <strong>free marriage biodata template builder</strong> solves these issues entirely:</>,
+          <>• <strong>Locked Formatting:</strong> Columns and layouts are locked automatically to fit clean A4 margins.</>,
+          <>• <strong>Responsive Editing:</strong> Edit text on your phone and see updates instantly on our live preview canvas.</>,
+          <>• <strong>Privacy Protected:</strong> We do not require registration or account creation. Your details are processed securely and never saved.</>,
+          <>• <strong>High-Quality PDF Export:</strong> Download a crisp, print-ready PDF that looks perfect on WhatsApp or physical paper. Learn more on our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF download</Link> page.</>
         ],
       },
     ],

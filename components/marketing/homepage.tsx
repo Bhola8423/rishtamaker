@@ -1,5 +1,7 @@
 "use client";
 
+import { Suspense } from "react";
+import { Heart, HeartHandshake } from "lucide-react";
 import { BiodataFormBuilder } from "@/components/biodata/biodata-form-builder";
 import { biodataTemplates } from "@/components/biodata/templates";
 import { TemplateCard } from "@/components/templates/TemplateCard";
@@ -143,7 +145,9 @@ export function Homepage() {
       </section>
 
       <div id="builder" className="scroll-mt-6">
-        <BiodataFormBuilder />
+        <Suspense fallback={<div className="mx-4 lg:mx-12 py-24 text-center text-slate-400">Loading biodata builder...</div>}>
+          <BiodataFormBuilder />
+        </Suspense>
       </div>
 
       {/* Why Choose RishtaMaker Section */}
@@ -422,6 +426,13 @@ export function Homepage() {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
+                <span className="absolute top-3 left-3 z-20 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold text-[#b11e24] shadow-sm">
+                  <HeartHandshake className="h-3.5 w-3.5" />
+                  {post.category}
+                </span>
+                <span className="absolute top-3 right-3 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-[#b11e24] shadow-sm">
+                  <Heart className="h-4 w-4 fill-[#b11e24]/15 group-hover:fill-[#b11e24] transition-colors" />
+                </span>
               </div>
               <div className="p-6 flex flex-col flex-grow">
                 <div className="flex items-center gap-2 text-xs text-slate-500 mb-3 font-medium">

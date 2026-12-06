@@ -80,7 +80,7 @@ export function SiteFooter() {
             <h3 className="text-sm font-semibold uppercase tracking-wider text-[#D7A347] mb-4">Product</h3>
             <ul className="space-y-3 text-sm">
               <li><Link href="/#builder" className="hover:text-white transition-colors">Create Biodata</Link></li>
-              <li><Link href="/#templates" className="hover:text-white transition-colors">Templates</Link></li>
+              <li><Link href="/templates" className="hover:text-white transition-colors">Templates</Link></li>
               <li><Link href="/premium-templates" className="hover:text-white transition-colors">Premium Collection</Link></li>
               <li><Link href="/hindi-biodata" className="hover:text-white transition-colors">Hindi Biodata</Link></li>
             </ul>

@@ -8,13 +8,65 @@
       "**/.*",
       "**/node_modules/**"
     ],
-    "rewrites": [
+    "redirects": [
       {
-        "source": "**",
-        "destination": "/404.html"
+        "source": "/biodata-for-marriage-boy",
+        "destination": "/biodata-for-boy",
+        "type": 301
+      },
+      {
+        "source": "/biodata-for-marriage-girl",
+        "destination": "/biodata-for-girl",
+        "type": 301
+      },
+      {
+        "source": "/marriage-biodata",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/professional-marriage-biodata-for-girl",
+        "destination": "/biodata-for-girl",
+        "type": 301
+      },
+      {
+        "source": "/simple-biodata-format-for-marriage-boy",
+        "destination": "/biodata-for-boy",
+        "type": 301
+      },
+      {
+        "source": "/marriage-biodata%20format-%20in-word",
+        "destination": "/marriage-biodata-format-in-word",
+        "type": 301
       }
     ],
     "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(xml|txt)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600, must-revalidate"
+          }
+        ]
+      },
       {
         "source": "**/*.@(html|json)",
         "headers": [

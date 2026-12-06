@@ -22,15 +22,15 @@ export default function BlankBiodataForMarriagePdfPage() {
       {
         title: "The Problem with Hand-Written Blank Biodatas",
         text: [
-          <>Many families search for a **blank biodata for marriage pdf** or print a blank form to fill out by hand. While this seems quick, hand-written details can look informal, untidy, and hard to read. In competitive matrimonial searches, a hand-written profile may create a poor first impression compared to a neatly formatted digital resume.</>,
-          <>Instead of writing by hand or struggling with text alignment in Word docs, using an online builder allows you to type your details into structured fields. Our builder automatically arranges your text into a beautiful **blank marriage biodata format pdf** layout, outputting a high-resolution, print-ready file. You can browse standard border styles and structures in our <Link href="/templates" className="text-[#b11e24] hover:underline">templates gallery</Link>.</>,
+          <>Many families search for a <strong>blank biodata for marriage pdf</strong> or print a blank form to fill out by hand. While this seems quick, hand-written details can look informal, untidy, and hard to read. In competitive matrimonial searches, a hand-written profile may create a poor first impression compared to a neatly formatted digital resume.</>,
+          <>Instead of writing by hand or struggling with text alignment in Word docs, using an online builder allows you to type your details into structured fields. Our builder automatically arranges your text into a beautiful <strong>blank marriage biodata format pdf</strong> layout, outputting a high-resolution, print-ready file. You can browse standard border styles and structures in our <Link href="/templates" className="text-[#b11e24] hover:underline">templates gallery</Link>.</>,
           <>Using a digital PDF ensures that your information looks clean, professional, and is easy to forward to potential matches on WhatsApp or email.</>
         ],
       },
       {
         title: "Key Sections of a Fillable Matrimonial Form",
         text: [
-          <>Our **blank matrimonial profile template** is divided into structured blocks that are easy to fill out online:</>,
+          <>Our <strong>blank matrimonial profile template</strong> is divided into structured blocks that are easy to fill out online:</>,
           <><strong>1. Personal Attributes:</strong> Name, height, age, date of birth, time of birth, native place, and options for horoscope details (Gotra, Rashi, Nakshatra).</>,
           <><strong>2. Career & Education:</strong> List your qualifications, college name, job role, company name, and location. Grooms can read our specialized <Link href="/biodata-for-boy" className="text-[#b11e24] hover:underline">biodata format for boy</Link> guide, and brides can check our <Link href="/biodata-for-girl" className="text-[#b11e24] hover:underline">biodata format for girl</Link> guide.</>,
           <><strong>3. Family Profile:</strong> Parents' names, occupations, Native place, siblings' details, and contact numbers to establish background details.</>
@@ -40,18 +40,18 @@ export default function BlankBiodataForMarriagePdfPage() {
         title: "Tips for Writing Partner Expectations in a Blank Form",
         text: [
           <>The "Partner Expectations" section allows you to describe what you seek in a partner. Keep this section polite, clear, and realistic. Focus on values, career support, education, and lifestyle compatibility.</>,
-          <>For example: *'Looking for a well-educated, family-oriented partner who values progressive outlooks and mutual career goals. A working professional based in a metro city would be a great match.'* This keeps expectations clear and welcoming.</>,
+          <>For example: <em>&apos;Looking for a well-educated, family-oriented partner who values progressive outlooks and mutual career goals. A working professional based in a metro city would be a great match.&apos;</em> This keeps expectations clear and welcoming.</>,
           <>For structural layout guidance, view our general <Link href="/marriage-biodata-format" className="text-[#b11e24] hover:underline">marriage biodata format guide</Link>.</>
         ],
       },
       {
         title: "Why Choose Our Free Online Form Over Printed Forms?",
         text: [
-          <>Our **fillable marriage biodata form** handles all formatting and alignment work automatically:</>,
-          <>- **Responsive Editing:** Enter details on your mobile or desktop and see updates instantly on our live preview canvas.</>,
-          <>- **No Sign-Up Required:** We prioritize your privacy. Build and download your profile without registering or sharing your email address.</>,
-          <>- **Locked Layout Margins:** All templates fit standard details perfectly onto a single A4 page, preventing formatting issues.</>,
-          <>- **Print-Ready PDF:** Get a clean vector PDF optimized for fast digital sharing and high-quality printing. Refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF</Link> page for specific download tips.</>
+          <>Our <strong>fillable marriage biodata form</strong> handles all formatting and alignment work automatically:</>,
+          <>• <strong>Responsive Editing:</strong> Enter details on your mobile or desktop and see updates instantly on our live preview canvas.</>,
+          <>• <strong>No Sign-Up Required:</strong> We prioritize your privacy. Build and download your profile without registering or sharing your email address.</>,
+          <>• <strong>Locked Layout Margins:</strong> All templates fit standard details perfectly onto a single A4 page, preventing formatting issues.</>,
+          <>• <strong>Print-Ready PDF:</strong> Get a clean vector PDF optimized for fast digital sharing and high-quality printing. Refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF</Link> page for specific download tips.</>
         ],
       },
     ],

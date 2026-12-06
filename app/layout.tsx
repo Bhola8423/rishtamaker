@@ -5,6 +5,17 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://rishtamaker.in'),
   title: "RishtaMaker | Free Marriage Biodata Template & Maker Online",
   description: "Create your marriage biodata with our free templates. Best marriage biodata format for boy and girl. Create shaadi biodata, matrimonial profile, and wedding resume in 2 minutes. Free PDF download.",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   icons: {
     icon: '/images/short_logo.png',
     shortcut: '/images/short_logo.png',

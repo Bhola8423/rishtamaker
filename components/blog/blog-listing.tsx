@@ -3,8 +3,38 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { BlogPost } from "@/lib/blog";
-import { Search, ArrowRight, ChevronRight, Home } from "lucide-react";
+import { BlogPost, type BlogCategory } from "@/lib/blog";
+import {
+  Search,
+  ArrowRight,
+  ChevronRight,
+  Home,
+  Heart,
+  HeartHandshake,
+  HandHeart,
+  HouseHeart,
+  BookHeart,
+  FileHeart,
+  MessageCircleHeart,
+} from "lucide-react";
+
+function CategoryHeartIcon({ category, className = "h-3.5 w-3.5" }: { category: BlogCategory; className?: string }) {
+  switch (category) {
+    case "Biodata Guides":
+      return <BookHeart className={className} />;
+    case "Templates & Formats":
+      return <FileHeart className={className} />;
+    case "Tips & Advice":
+      return <HeartHandshake className={className} />;
+    case "Religion-Based Biodata":
+      return <HandHeart className={className} />;
+    case "Regional (India-focused)":
+      return <HouseHeart className={className} />;
+    case "Tools & Comparisons":
+    default:
+      return <MessageCircleHeart className={className} />;
+  }
+}
 import { useRouter } from "next/navigation";
 import { ScreenLoader } from "@/components/shared/screen-loader";
 
@@ -49,12 +79,16 @@ export function BlogListing({ posts, categories }: BlogListingProps) {
       </nav>
 
       {/* Header */}
-      <div className="text-center mb-16 space-y-4">
+      <div className="text-center mb-16 space-y-5 relative">
+        <div className="inline-flex items-center gap-2 rounded-full border border-rose-200/80 bg-rose-50/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#b11e24]">
+          <HeartHandshake className="h-4 w-4" />
+          Matrimonial Guides &amp; Bonding Stories
+        </div>
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-[family-name:var(--font-display)] font-semibold text-slate-900 tracking-tight">
           Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b11e24] to-[#e44b52]">Blog</span>
         </h1>
         <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto">
-          Tips, guides, and inspiration for your matrimonial journey.
+          Tips, guides, and thoughtful advice to craft your biodata and begin meaningful lifelong bonds.
         </p>
       </div>
 
@@ -77,15 +111,19 @@ export function BlogListing({ posts, categories }: BlogListingProps) {
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
-              <div className="absolute top-4 left-4 z-20">
-                <span className="px-4 py-1.5 bg-white/90 backdrop-blur-sm text-[#b11e24] text-xs font-bold uppercase tracking-wider rounded-full shadow-sm">
+              <div className="absolute top-4 left-4 z-20 flex items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-white/95 backdrop-blur-sm text-[#b11e24] text-xs font-bold uppercase tracking-wider rounded-full shadow-sm">
+                  <Heart className="h-3.5 w-3.5 fill-[#b11e24]" />
                   Featured
                 </span>
               </div>
             </div>
             <div className="p-8 lg:p-12 flex flex-col justify-center">
               <div className="flex items-center gap-2 text-sm text-slate-500 mb-4 font-medium">
-                <span>{featuredPost.category}</span>
+                <span className="inline-flex items-center gap-1.5 text-[#b11e24] font-semibold">
+                  <CategoryHeartIcon category={featuredPost.category} className="h-4 w-4" />
+                  {featuredPost.category}
+                </span>
                 <span>•</span>
                 <time dateTime={featuredPost.date}>{new Date(featuredPost.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time>
               </div>
@@ -165,9 +203,13 @@ export function BlogListing({ posts, categories }: BlogListingProps) {
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
                 <div className="absolute top-4 left-4 z-20">
-                  <span className="px-3 py-1 bg-white/90 backdrop-blur-sm text-[#b11e24] text-xs font-bold uppercase tracking-wider rounded-full shadow-sm">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/95 backdrop-blur-sm text-[#b11e24] text-xs font-bold uppercase tracking-wider rounded-full shadow-sm">
+                    <CategoryHeartIcon category={post.category} className="h-3.5 w-3.5" />
                     {post.category}
                   </span>
+                </div>
+                <div className="absolute top-4 right-4 z-20 h-8 w-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-[#b11e24] shadow-sm">
+                  <Heart className="h-4 w-4 fill-[#b11e24]/15 group-hover:fill-[#b11e24] transition-colors" />
                 </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">

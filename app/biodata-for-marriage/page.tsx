@@ -54,11 +54,11 @@ export default function BiodataForMarriagePage() {
       {
         title: "Benefits of Using Our Free Marriage Biodata Maker",
         text: [
-          <>Creating a biodata manually in Word can lead to frustrating alignment errors and font clipping when viewed on mobile screens. RishtaMaker's **free marriage biodata maker** eliminates these technical issues entirely:</>,
-          <>- **Responsive Layout Previews:** See edits update in real-time on our canvas, showing you exactly how the final file will appear before you download.</>,
-          <>- **A4 Proportions:** All templates are locked into professional A4 boundaries, ensuring they fit onto a single page without spilling over into awkward blank spaces.</>,
-          <>- **No Account/Login Required:** We do not require you to sign up, input passwords, or verify OTPs. Your personal details are completely private and processed securely.</>,
-          <>- **Instant High-Quality PDF:** Download a clean PDF file with high-definition styling, ready to be printed or shared on messaging apps. Visit our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF download</Link> page for specific download options.</>
+          <>Creating a biodata manually in Word can lead to frustrating alignment errors and font clipping when viewed on mobile screens. RishtaMaker&apos;s <strong>free marriage biodata maker</strong> eliminates these technical issues entirely:</>,
+          <>• <strong>Responsive Layout Previews:</strong> See edits update in real-time on our canvas, showing you exactly how the final file will appear before you download.</>,
+          <>• <strong>A4 Proportions:</strong> All templates are locked into professional A4 boundaries, ensuring they fit onto a single page without spilling over into awkward blank spaces.</>,
+          <>• <strong>No Account/Login Required:</strong> We do not require you to sign up, input passwords, or verify OTPs. Your personal details are completely private and processed securely.</>,
+          <>• <strong>Instant High-Quality PDF:</strong> Download a clean PDF file with high-definition styling, ready to be printed or shared on messaging apps. Visit our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF download</Link> page for specific download options.</>
         ],
       },
     ],

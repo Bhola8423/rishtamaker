@@ -22,15 +22,15 @@ export default function MarriageBiodataFormatInWordPage() {
       {
         title: "The Problem with Traditional MS Word Biodata Templates",
         text: [
-          <>For years, the standard way to create a profile was searching for a **marriage biodata format in word** or downloading a generic **marriage biodata doc** file. Users would spend hours adjusting tables, text alignment, and image wrapping in Microsoft Word, only to find that the formatting completely broke when opened on another computer or mobile device. Word files are notorious for shifting margins and changing fonts when opened in different software versions.</>,
-          <>Today, over 90% of matrimonial profiles are shared and viewed on mobile screens via messaging apps like WhatsApp. A **marriage biodata format word doc** file is difficult to read on a smartphone, often requiring the reader to zoom in and scroll horizontally. In a competitive matrimonial search, making it hard for the other family to read your details can create a poor first impression. That is why modern profiles are built directly as mobile-friendly PDFs. You can check our <Link href="/templates" className="text-[#b11e24] hover:underline">modern design templates</Link> to see how clean layout structures should look.</>,
+          <>For years, the standard way to create a profile was searching for a <strong>marriage biodata format in word</strong> or downloading a generic <strong>marriage biodata doc</strong> file. Users would spend hours adjusting tables, text alignment, and image wrapping in Microsoft Word, only to find that the formatting completely broke when opened on another computer or mobile device. Word files are notorious for shifting margins and changing fonts when opened in different software versions.</>,
+          <>Today, over 90% of matrimonial profiles are shared and viewed on mobile screens via messaging apps like WhatsApp. A <strong>marriage biodata format word doc</strong> file is difficult to read on a smartphone, often requiring the reader to zoom in and scroll horizontally. In a competitive matrimonial search, making it hard for the other family to read your details can create a poor first impression. That is why modern profiles are built directly as mobile-friendly PDFs. You can check our <Link href="/templates" className="text-[#b11e24] hover:underline">modern design templates</Link> to see how clean layout structures should look.</>,
           <>Instead of downloading an outdated doc file, you can build your profile online using a structured system that guarantees a perfect layout every single time.</>
         ],
       },
       {
         title: "How Our Online Builder Replaces Editable Word Templates",
         text: [
-          <>RishtaMaker provides the ease of an **editable biodata format in word** without any of the formatting struggles. Our form builder is designed to act as a structured editor where you simply fill in the blanks, and the technology automatically handles the design, spacing, and layout:</>,
+          <>RishtaMaker provides the ease of an <strong>editable biodata format in word</strong> without any of the formatting struggles. Our form builder is designed to act as a structured editor where you simply fill in the blanks, and the technology automatically handles the design, spacing, and layout:</>,
           <><strong>1. Drag-and-Drop Image Cropping:</strong> In Microsoft Word, inserting a profile picture can disrupt the entire document layout. Our builder includes an image picker that frames and fits your portrait perfectly into the selected design layout without disturbing text fields.</>,
           <><strong>2. Absolute Layout Lock:</strong> All our templates are mathematically locked to standard A4 paper proportions. No matter how much or how little text you write, the content is balanced beautifully on the page, eliminating awkward blank spaces or spill-overs onto page two.</>,
           <><strong>3. Dynamic Field Control:</strong> Unlike a rigid Word table, our editor allows you to add custom fields, delete unused sections, or rename titles instantly with a single click. For more specific gender layouts, read our guides on <Link href="/biodata-for-boy" className="text-[#b11e24] hover:underline">groom biodata format</Link> and <Link href="/biodata-for-girl" className="text-[#b11e24] hover:underline">bride biodata format</Link>.</>
@@ -40,10 +40,10 @@ export default function MarriageBiodataFormatInWordPage() {
         title: "The Advantages of PDF Format for WhatsApp Sharing",
         text: [
           <>Once you generate your profile, exporting it as a PDF rather than a Word doc has key benefits:</>,
-          <>- **Universal Compatibility:** A PDF looks identical whether it is opened on an iPhone, an Android phone, a Windows PC, or a Mac. Fonts, borders, and image placements never shift.</>,
-          <>- **Security & Integrity:** A PDF is read-only by default, ensuring that your private details cannot be accidentally altered or edited by others when forwarded across family groups.</>,
-          <>- **Print-Ready Resolution:** Our exporter creates high-resolution vector text, meaning your profile will print beautifully on high-quality textured paper. For specific download guidelines, refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">biodata PDF page</Link>.</>,
-          <>- **Compact File Size:** The generated files are light and optimized for fast downloading over mobile networks, making sharing quick and easy.</>
+          <>• <strong>Universal Compatibility:</strong> A PDF looks identical whether it is opened on an iPhone, an Android phone, a Windows PC, or a Mac. Fonts, borders, and image placements never shift.</>,
+          <>• <strong>Security & Integrity:</strong> A PDF is read-only by default, ensuring that your private details cannot be accidentally altered or edited by others when forwarded across family groups.</>,
+          <>• <strong>Print-Ready Resolution:</strong> Our exporter creates high-resolution vector text, meaning your profile will print beautifully on high-quality textured paper. For specific download guidelines, refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">biodata PDF page</Link>.</>,
+          <>• <strong>Compact File Size:</strong> The generated files are light and optimized for fast downloading over mobile networks, making sharing quick and easy.</>
         ],
       },
       {

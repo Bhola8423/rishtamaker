@@ -1222,11 +1222,1530 @@ By presenting your academic accomplishments, personal interests, and family root
         answer: "Only include a parent's phone number and a general email address. Do not include your physical home address until trust is established."
       }
     ]
+  },
+  {
+    slug: "how-to-make-marriage-biodata-online-free",
+    title: "How to Make Marriage Biodata Online for Free (Step-by-Step Guide)",
+    metaTitle: "How to Make Marriage Biodata Online for Free | RishtaMaker",
+    metaDescription: "Learn how to make marriage biodata online for free in 2 minutes. No login required—customize sections, upload your photo, and download a print-ready PDF.",
+    excerpt: "Want to create a clean, shareable shaadi biodata without struggling with MS Word? Follow this step-by-step guide to build and download your marriage biodata PDF online for free.",
+    content: `
+Creating a polished matrimonial profile used to mean hours of fighting broken tables in Microsoft Word or paying a designer. Today, you can make a **marriage biodata online for free** in less than two minutes right from your phone or laptop—with no registration or formatting headaches.
+
+Whether you are creating a profile for yourself, your son, or your daughter, this complete guide walks you through making a clean, WhatsApp-ready biodata using the [RishtaMaker Online Builder](/#builder).
+
+## Why Create a Marriage Biodata Online Instead of Using Word?
+
+Before jumping into the steps, it helps to understand why families are moving away from Word documents toward online biodata makers:
+
+- **Zero Formatting Errors**: Word files shift margins and fonts when opened on different phones. An online builder locks your layout so every line stays aligned.
+- **Instant PDF Output**: A high-resolution PDF looks identical on Android, iPhone, and desktop, and cannot be accidentally edited by others.
+- **No Sign-Up or Data Storage**: With RishtaMaker, you do not need to create an account or share your email to build and download your standard biodata.
+- **Easy Custom Sections**: You can rename headings, add Gotra/Kundli fields, or remove income fields in one click.
+
+If you are still comparing Word templates and PDF builders, read our detailed breakdown on [marriage biodata format in Word](/marriage-biodata-format-in-word) vs online PDFs.
+
+## Step-by-Step: How to Make Marriage Biodata Online for Free
+
+### Step 1: Choose a Matching Biodata Design
+Start by browsing our [free biodata templates](/templates). Pick a layout that reflects your personality and family style:
+- **Traditional & Ornate**: Choose *Royal Maroon*, *Golden Vintage*, or *Sacred Classic* if you plan to include religious headers and horoscope details.
+- **Modern & Minimal**: Choose *Ocean Minimal*, *Midnight Modern*, or *Maroon Split* for a sleek, career-forward look.
+- **Graceful & Floral**: Choose *Golden Floral*, *Blossom Pink*, or *Teal Gold* for soft, elegant styling.
+
+### Step 2: Upload a Clear Profile Photograph
+Use the photo picker inside the [biodata maker](/#builder) to upload a recent, well-lit portrait. Avoid blurry screenshots, heavy social media filters, or cropped group photos. A warm, natural smile in traditional or smart-casual attire always makes the best first impression.
+
+### Step 3: Fill in Personal & Cultural Details
+Enter core details clearly and accurately:
+- Full Name, Date of Birth, Time of Birth, and Place of Birth
+- Height, Complexion, and Diet / Lifestyle preferences
+- Religion, Caste, Gotra, Rashi, or Nakshatra (optional—remove any fields your family does not use)
+
+### Step 4: Add Education, Career & Family Background
+Keep your academic and job details specific (degree, college, designation, and city). In the family section, mention your parents' names and occupations, siblings and their marital/professional status, and your native place.
+
+### Step 5: Write a Short "About Me" and Partner Expectations
+Add 3–4 warm, genuine lines describing your personality, hobbies, and what you appreciate in a life partner. Keep the tone positive and welcoming rather than writing a strict checklist.
+
+### Step 6: Preview Live & Download Your PDF
+Review the live preview canvas carefully for spelling, dates, and phone numbers. Once everything looks right, click **Download PDF** to save your print-ready [marriage biodata PDF](/marriage-biodata-pdf) and share it instantly on WhatsApp or email.
+
+## Quick Tips Before Sharing Your Biodata
+
+- **Keep It to One Page**: A crisp single-page A4 biodata is much easier for families to read on mobile phones.
+- **Protect Your Home Address**: Share your current city and a parent's or primary contact number instead of your full street address on the first forward.
+- **Create Separate Versions if Needed**: You can also keep a clean [blank biodata format](/blank-biodata-for-marriage-pdf) or Hindi version ready depending on who you are sharing with.
+
+Ready to start? Open the [Free Marriage Biodata Maker](/#builder) and generate your profile in under two minutes.
+    `,
+    coverImage: "/images/blog/templates-collage.png",
+    date: "2026-12-06",
+    author: "RishtaMaker Team",
+    category: "Tools & Comparisons",
+    tags: ["make marriage biodata online free", "free biodata maker", "marriage biodata pdf", "online shaadi biodata"],
+    faqs: [
+      {
+        question: "Is RishtaMaker completely free to create and download a marriage biodata?",
+        answer: "Yes. All 10 standard biodata templates on RishtaMaker are 100% free to customize, preview live, and download as a PDF without any sign-up."
+      },
+      {
+        question: "Do I need to create an account or log in to make my biodata?",
+        answer: "No registration or login is required. You can fill out the form, preview your design, and download your PDF immediately."
+      },
+      {
+        question: "Can I make a marriage biodata on my mobile phone?",
+        answer: "Yes. The RishtaMaker builder is mobile-friendly, allowing you to enter details, upload a photo from your gallery, and download your PDF directly on Android or iPhone."
+      }
+    ]
+  },
+  {
+    slug: "best-marriage-biodata-format-for-boy-with-samples",
+    title: "Best Marriage Biodata Format for Boy with Samples (2026 Guide)",
+    metaTitle: "Best Marriage Biodata Format for Boy with Samples | Free PDF",
+    metaDescription: "Explore the best marriage biodata format for boy with ready-to-use samples for engineers, business owners, and professionals. Customize and download free PDF.",
+    excerpt: "Looking for the best marriage biodata format for a boy? Use these structured groom biodata templates, career-highlighting tips, and copy-paste samples.",
+    content: `
+When a groom's family sends a proposal, the biodata acts as the very first introduction. A clean, well-structured **marriage biodata format for boy** shows maturity, clarity, and respect for the bride's family—while highlighting education, career stability, and family values.
+
+On RishtaMaker, you can turn any of these samples into a finished PDF in minutes using our [Biodata Format for Boy](/biodata-for-boy) templates and [online builder](/#builder).
+
+## Ideal Structure for a Boy's Marriage Biodata
+
+A balanced groom biodata fits cleanly on one page and follows this proven section order:
+
+- **Personal Details**: Full Name, Date of Birth, Time & Place of Birth, Height, Complexion, Religion/Caste, Gotra/Manglik status (if applicable), and Dietary habits.
+- **Education & Career**: Highest degree with college/university name, current job title, company or business details, work location, and optional annual income.
+- **Family Details**: Father's name & occupation, Mother's name & occupation, siblings (with marital/career status), and Native Place.
+- **About Me & Partner Expectations**: A short, genuine paragraph about personality, hobbies, and what you look for in a partner.
+- **Contact Details**: Parent's or primary phone number, email (optional), and residential city.
+
+## Sample 1: Corporate / Software Engineer Boy Biodata
+
+### Personal Details
+- **Full Name**: Rohan Malhotra
+- **Date of Birth**: 18th August 1995 (Time: 07:15 AM)
+- **Place of Birth**: Chandigarh
+- **Height**: 5'11"
+- **Religion / Caste**: Hindu / Punjabi Khatri
+- **Diet**: Vegetarian (Non-smoker, Teetotaler)
+
+### Education & Career
+- **Highest Qualification**: B.Tech in Computer Science, NIT Kurukshetra (2017)
+- **Occupation**: Senior Software Engineer at a leading FinTech firm
+- **Work Location**: Gurugram, Haryana
+- **Annual Income**: ₹28 LPA
+
+### Family Background
+- **Father's Name**: Mr. Rajiv Malhotra (Senior Manager, Public Sector Bank)
+- **Mother's Name**: Mrs. Seema Malhotra (School Principal)
+- **Siblings**: 1 Younger Sister (Pursuing MBA, Unmarried)
+- **Native Place**: Ludhiana, Punjab
+
+### About Me & Expectations
+- **About Me**: "I am a grounded, career-focused, and family-oriented person who enjoys fitness, weekend road trips, and cooking. I believe in balancing ambition with warm family relationships."
+- **Partner Expectations**: "Looking for an educated, kind-hearted, and understanding life partner who values mutual respect and family warmth. Open to both working and homemaker profiles."
+
+## Sample 2: Business Owner / Entrepreneur Boy Biodata
+
+### Personal Details
+- **Full Name**: Siddharth Jain
+- **Date of Birth**: 22nd November 1994
+- **Place of Birth**: Jaipur, Rajasthan
+- **Height**: 5'10"
+- **Religion / Caste**: Jain (Digambar)
+- **Diet**: Pure Vegetarian
+
+### Education & Business
+- **Education**: B.Com (Hons.), University of Delhi; MBA in Finance
+- **Occupation**: Managing Director — Family Textile & Export Business
+- **Business Location**: Jaipur, Rajasthan
+
+### Family Details
+- **Father's Name**: Mr. Rameshwar Jain (Businessman)
+- **Mother's Name**: Mrs. Kavita Jain (Homemaker)
+- **Brother**: 1 Elder Brother (Married, Partner in Family Business)
+- **Sister**: 1 Younger Sister (Married, Settled in Mumbai)
+
+## Best RishtaMaker Templates for Boys
+
+If you want a ready-made layout tailored for grooms, try these popular templates from our [templates gallery](/templates):
+- [Royal Maroon](/template/hindu-biodata-template) — Classic traditional styling with gold accents for families who prefer cultural elegance.
+- [Midnight Modern](/template/modern-marriage-biodata) — Sleek dark-themed layout ideal for IT professionals, architects, and corporate grooms.
+- [Maroon Split](/template/maroon-split) — Structured two-column design that keeps career and family details effortless to scan.
+- [Sacred Classic](/template/simple-biodata-format) — Clean white traditional format with mantra styling and portrait layout.
+
+Customize any sample above directly in the [RishtaMaker Builder](/#builder) and download your boy biodata PDF for free.
+    `,
+    coverImage: "/images/biodata-boy-hero.png",
+    date: "2026-12-05",
+    author: "RishtaMaker Team",
+    category: "Biodata Guides",
+    tags: ["marriage biodata format for boy", "boy biodata sample", "groom biodata", "shaadi biodata boy"],
+    faqs: [
+      {
+        question: "Should a boy include salary or annual income in a marriage biodata?",
+        answer: "Including an approximate income bracket (such as ₹18 LPA+) helps families assess compatibility early, though it is optional. If you prefer privacy, you can mention your role and company and discuss compensation later."
+      },
+      {
+        question: "Which template looks best for a boy's marriage biodata?",
+        answer: "Minimal and structured designs like Midnight Modern, Maroon Split, and Royal Maroon work especially well for grooms because they highlight career and family information clearly."
+      },
+      {
+        question: "How many photos should a boy attach with his biodata?",
+        answer: "Include one clean, smiling portrait on the biodata itself, and keep 1–2 additional casual or traditional full-length photos ready to share on request."
+      }
+    ]
+  },
+  {
+    slug: "best-marriage-biodata-format-for-girl-with-samples",
+    title: "Best Marriage Biodata Format for Girl with Samples (Free Templates)",
+    metaTitle: "Best Marriage Biodata Format for Girl with Samples | RishtaMaker",
+    metaDescription: "Discover the best marriage biodata format for girl with real samples for working professionals and homemakers. Edit online and download your PDF free.",
+    excerpt: "Create an elegant, dignified, and modern marriage biodata for a girl. Includes complete formatting guidelines, privacy tips, and ready-to-use samples.",
+    content: `
+A well-crafted **marriage biodata format for girl** strikes a graceful balance between personal identity, academic or career accomplishments, and family values. Whether the bride is a working professional, an entrepreneur, or prefers a family-focused lifestyle, clarity and warmth make the profile memorable.
+
+You can explore dedicated bride designs on our [Biodata Format for Girl](/biodata-for-girl) page or start editing directly in the [RishtaMaker Builder](/#builder).
+
+## Essential Sections in a Girl's Marriage Biodata
+
+- **Personal Information**: Full Name, Date of Birth, Time & Place of Birth (if horoscope matching is followed), Height, Complexion, Religion/Caste, and Languages Known.
+- **Educational & Professional Details**: Degrees, college/university names, current designation, organization, and city. (Mentioning hobbies or creative pursuits is also great here.)
+- **Family Background**: Parents' names and occupations, siblings and their status, family type (nuclear/joint), and native place.
+- **About Me & Partner Expectations**: A concise introduction reflecting personality, values, and compatibility preferences.
+- **Contact Information**: Usually a parent's mobile number and family email address, keeping exact street address private until later conversations.
+
+## Sample 1: Working Professional Girl Biodata
+
+### Personal Details
+- **Full Name**: Ananya Verma
+- **Date of Birth**: 12th March 1998 (Time: 04:40 PM)
+- **Place of Birth**: Lucknow, Uttar Pradesh
+- **Height**: 5'5"
+- **Religion / Caste**: Hindu / Kayastha
+- **Diet**: Vegetarian
+
+### Education & Career
+- **Education**: B.Tech (CSE) from IIIT Allahabad; PGDM from IIM Indore
+- **Profession**: Product Analyst at a Global Consulting Firm
+- **Work Location**: Bengaluru, Karnataka
+
+### Family Details
+- **Father's Name**: Mr. Alok Verma (Chief Engineer, State PWD)
+- **Mother's Name**: Mrs. Rashmi Verma (Postgraduate Teacher)
+- **Siblings**: 1 Elder Brother (Married, Software Architect in Pune)
+- **Native Place**: Lucknow, UP
+
+### About Me & Partner Expectations
+- **About Me**: "I am a warm, independent, and optimistic person who values both personal growth and strong family bonds. Outside work, I enjoy classical music, sketching, and exploring new cafés."
+- **Partner Expectations**: "Seeking an understanding, well-educated, and family-oriented partner with a positive outlook who respects mutual career aspirations."
+
+## Sample 2: Simple & Family-Oriented Girl Biodata
+
+### Personal Details
+- **Full Name**: Priya Kulkarni
+- **Date of Birth**: 9th September 1999
+- **Place of Birth**: Pune, Maharashtra
+- **Height**: 5'4"
+- **Mother Tongue**: Marathi
+
+### Education & Interests
+- **Education**: M.Com, Savitribai Phule Pune University
+- **Skills & Interests**: Baking, interior styling, classical dance, and volunteering
+- **Current City**: Pune
+
+### Family Background
+- **Father**: Mr. Milind Kulkarni (Chartered Accountant, Private Practice)
+- **Mother**: Mrs. Sunanda Kulkarni (Homemaker)
+- **Sister**: 1 Younger Sister (Pursuing B.Des)
+
+## Recommended RishtaMaker Templates for Girls
+
+Browse our [biodata templates](/templates) to pick a graceful frame suited for a bride's profile:
+- [Golden Floral](/template/floral-cream) — Cream frame with delicate golden floral corners for a refined traditional feel.
+- [Blossom Pink](/template/floral-pink) — Soft pink floral accents that look warm, welcoming, and graceful.
+- [Teal Gold](/template/teal-gold) — A balanced teal and gold design ideal for modern working women.
+- [Golden Vintage](/template/golden-vintage) — Intricate golden border suited for formal family introductions.
+
+## Important Privacy Tip for Girls' Biodatas
+
+When sharing a biodata on WhatsApp groups or matchmaking networks, avoid printing your exact house number or personal direct phone number if your family prefers initial screening through parents. Simply mention your city and a parent's contact number.
+
+Start building your profile today with our [Free Girl Biodata Maker](/#builder).
+    `,
+    coverImage: "/images/biodata-girl-hero.png",
+    date: "2026-12-04",
+    author: "RishtaMaker Team",
+    category: "Biodata Guides",
+    tags: ["marriage biodata format for girl", "girl biodata sample", "bride biodata", "shaadi biodata girl"],
+    faqs: [
+      {
+        question: "Is it necessary for a girl to mention her income in a marriage biodata?",
+        answer: "No, mentioning salary is completely optional. Most working women list their qualification, job role, and company/city while leaving income blank or discussing it later."
+      },
+      {
+        question: "What type of photo is best for a girl's marriage biodata?",
+        answer: "Choose a clear, well-lit portrait with a genuine smile—either in ethnic wear like a saree/kurti or neat formal attire—without heavy filters or sunglasses."
+      },
+      {
+        question: "How can I protect privacy when sharing a girl's biodata on WhatsApp?",
+        answer: "List only your current city (not your exact street address) and provide a parent's phone number or a dedicated family email address."
+      }
+    ]
+  },
+  {
+    slug: "how-to-write-perfect-marriage-biodata-in-hindi",
+    title: "How to Write a Perfect Marriage Biodata in Hindi (Format & Sample)",
+    metaTitle: "Marriage Biodata in Hindi | Format, Headings & Free Sample",
+    metaDescription: "Learn how to write a perfect marriage biodata in Hindi (विवाह बायोडाटा) with Devanagari section headings, sample text, and free PDF download on RishtaMaker.",
+    excerpt: "Need a traditional विवाह बायोडाटा in Hindi for family elders? Get ready-to-use Hindi biodata headings, a complete sample, and easy steps to download it as a PDF.",
+    content: `
+Across North and Central India, many families prefer sharing a **marriage biodata in Hindi (विवाह बायोडाटा)**—especially when elders, relatives, or pandits review the profile for cultural and horoscope compatibility.
+
+The good news is that RishtaMaker fully supports Devanagari/Unicode Hindi text inside every template. You can visit our [Hindi Biodata](/hindi-biodata) page or type directly in Hindi inside our [online biodata builder](/#builder) and export a crisp PDF.
+
+## Essential Hindi Headings for Marriage Biodata
+
+When creating a Hindi biodata, you can rename any section or field label in RishtaMaker using these standard terms:
+
+### 1. व्यक्तिगत विवरण (Personal Details)
+- **नाम (Name)**
+- **जन्म तिथि (Date of Birth)**
+- **जन्म समय (Time of Birth)**
+- **जन्म स्थान (Place of Birth)**
+- **ऊँचाई (Height)**
+- **रंग (Complexion)**
+- **धर्म / जाति (Religion / Caste)**
+- **गोत्र (Gotra)**
+- **मांगलिक (Manglik — हाँ / नहीं)**
+
+### 2. शैक्षणिक एवं व्यावसायिक विवरण (Education & Career)
+- **शिक्षा (Education)**
+- **व्यवसाय / नौकरी (Occupation)**
+- **कार्यस्थल (Work Location)**
+- **वार्षिक आय (Annual Income — वैकल्पिक)**
+
+### 3. पारिवारिक विवरण (Family Details)
+- **पिता का नाम एवं व्यवसाय (Father's Name & Occupation)**
+- **माता का नाम एवं व्यवसाय (Mother's Name & Occupation)**
+- **भाई-बहन (Siblings)**
+- **मूल निवास (Native Place)**
+
+### 4. संपर्क सूत्र (Contact Details)
+- **मोबाइल नंबर (Mobile Number)**
+- **वर्तमान पता / शहर (Current City)**
+
+## Complete Hindi Marriage Biodata Sample (हिंदी बायोडाटा नमूना)
+
+**|| श्री गणेशाय नमः ||**
+
+### व्यक्तिगत विवरण
+- **नाम**: आदित्य शुक्ला
+- **जन्म तिथि**: 14 अक्टूबर 1995
+- **जन्म समय**: प्रातः 08:20 बजे
+- **जन्म स्थान**: वाराणसी, उत्तर प्रदेश
+- **ऊँचाई**: 5 फीट 10 इंच
+- **जाति / गोत्र**: हिंदू / ब्राह्मण (भारद्वाज गोत्र)
+- **मांगलिक**: नहीं
+
+### शिक्षा एवं कार्य
+- **शिक्षा**: बी.टेक (सिविल इंजीनियरिंग), एमएनएनआईटी प्रयागराज
+- **व्यवसाय**: असिस्टेंट इंजीनियर, उत्तर प्रदेश सरकार
+- **कार्यस्थल**: लखनऊ
+
+### पारिवारिक विवरण
+- **पिता**: श्री अशोक कुमार शुक्ला (सेवानिवृत्त प्रधानाचार्य)
+- **माता**: श्रीमती निर्मला शुक्ला (गृहिणी)
+- **भाई**: 1 छोटा भाई (सीए की तैयारी कर रहा है)
+- **बहन**: 1 बड़ी बहन (विवाहित, दिल्ली में निवासरत)
+- **मूल निवास**: वाराणसी, उ.प्र.
+
+### जीवनसाथी से अपेक्षाएं
+"एक सुशिक्षित, संस्कारी और परिवार के मूल्यों का सम्मान करने वाली जीवनसाथी की तलाश है, जो परिवार और करियर के बीच संतुलन बनाए रख सके।"
+
+## How to Create a Hindi Biodata PDF on RishtaMaker
+
+1. Open the [RishtaMaker Builder](/#builder) and select a traditional layout such as [Royal Maroon](/template/hindu-biodata-template) or [Sacred Classic](/template/simple-biodata-format).
+2. Use your phone's Hindi keyboard (Gboard) or Google Input Tools on desktop to type or paste Hindi labels and values.
+3. Click **Add Field** to include extra cultural fields like **ननिहाल (Maternal Family)** or **राशि / नक्षत्र**.
+4. Check the live preview and download your high-resolution PDF instantly.
+
+Try creating your Hindi matrimonial profile today via our [Hindi Marriage Biodata Maker](/hindi-biodata).
+    `,
+    coverImage: "/images/hindi-biodata-hero.png",
+    date: "2026-12-03",
+    author: "RishtaMaker Team",
+    category: "Regional (India-focused)",
+    tags: ["marriage biodata in hindi", "hindi biodata format", "विवाह बायोडाटा", "hindi shaadi biodata"],
+    faqs: [
+      {
+        question: "Can I type in Hindi inside RishtaMaker templates?",
+        answer: "Yes. Every section title, field label, and value in the RishtaMaker builder supports Hindi (Devanagari) Unicode text and exports cleanly to PDF."
+      },
+      {
+        question: "Can I add religious headers like श्री गणेशाय नमः or Gotra fields?",
+        answer: "Yes. You can rename any section title or add custom fields like गोत्र, राशि, नक्षत्र, and मांगलिक directly in the builder."
+      },
+      {
+        question: "Which template works best for a Hindi marriage biodata?",
+        answer: "Traditional designs like Royal Maroon, Sacred Classic, and Golden Vintage pair naturally with Hindi typography and cultural details."
+      }
+    ]
+  },
+  {
+    slug: "what-information-should-be-included-in-marriage-biodata",
+    title: "What Information Should Be Included in Marriage Biodata? (Complete Checklist)",
+    metaTitle: "What Information to Include in Marriage Biodata | Checklist",
+    metaDescription: "Wondering what information should be included in marriage biodata? Use our complete 6-section checklist—plus what to leave out for privacy and clarity.",
+    excerpt: "From birth details and career highlights to family background and privacy boundaries, here is the complete checklist of what to include (and skip) in a marriage biodata.",
+    content: `
+One of the most common questions families ask before building a profile is: **what information should be included in a marriage biodata?** Put too little, and relatives keep calling for basic facts; put too much, and the document turns into a cluttered multi-page essay.
+
+Use this practical checklist—aligned with our [Marriage Biodata Format Guide](/marriage-biodata-format) and [online builder](/#builder)—to include everything that matters on a single, clean page.
+
+## 1. Profile Photo (Optional, Strongly Recommended)
+A clear, recent portrait immediately builds trust and recognition.
+- **Include**: A well-lit, natural headshot or half-portrait in smart-casual or traditional attire.
+- **Avoid**: Group photos, sunglasses, wedding-crowd crops, or heavy beauty filters.
+
+## 2. Personal & Basic Details
+This section helps families verify age, lifestyle, and cultural compatibility right away:
+- **Full Name**
+- **Date of Birth** (and **Age**, if helpful)
+- **Height** (e.g., 5'9" or 5'4")
+- **Marital Status** (Never Married / Divorced / Widowed—mention honestly if applicable)
+- **Current City / Residence**
+- **Diet & Lifestyle** (Vegetarian / Eggetarian / Non-vegetarian; non-smoker/teetotaler if relevant)
+- **Languages Known / Mother Tongue**
+
+## 3. Cultural & Horoscope Details (Optional)
+Depending on your family's traditions, you may include:
+- **Time of Birth & Place of Birth** (required for Kundli matching)
+- **Religion, Caste / Sub-caste, Gotra**
+- **Rashi, Nakshatra, Manglik status**
+
+If your family does not follow astrology, simply delete these fields in the [RishtaMaker Builder](/#builder).
+
+## 4. Educational & Professional Details
+Families look for stability and clarity here—be specific without exaggerating:
+- **Highest Qualification**: Degree, specialization, college/university, and passing year (if recent).
+- **Current Occupation / Designation**: Exact job role or business nature.
+- **Employer / Organization**: Company name (or sector, e.g., "Senior Analyst at a Big 4 firm" or "Central Government Officer").
+- **Work City & Income**: Work location; income can be listed as a range or kept optional.
+
+## 5. Family Background
+Indian matrimonial introductions are family-to-family conversations, so this section carries huge weight:
+- **Father's Name & Occupation** (or retired designation)
+- **Mother's Name & Occupation**
+- **Siblings**: Count, whether married or unmarried, and brief occupation/education
+- **Family Type & Values**: Nuclear or Joint; Native Place / Hometown
+- **Optional Extended Family**: Paternal/Maternal grandparents or Mama/Chacha details if customary in your community.
+
+## 6. About Me, Partner Expectations & Contact Details
+- **About Me (3–4 lines)**: Personality traits, hobbies, and outlook on life.
+- **Partner Expectations (2–3 lines)**: Respectful summary of education, values, or location preferences.
+- **Contact Details**: Parent's or primary contact number and email. **Skip your full street address** on initial forwards for safety.
+
+## What You Should NOT Include in a Marriage Biodata
+- Aadhaar, PAN, passport, or exact bank/property valuations
+- Full residential house number when sharing on broad WhatsApp groups
+- Negative or rigid demands ("must be...", "no...") in partner expectations
+- Long paragraphs covering primary school marks or outdated internships
+
+Ready to put this checklist together? Open our [Free Marriage Biodata Maker](/#builder) or browse [boy](/biodata-for-boy) and [girl](/biodata-for-girl) formats to create your PDF in two minutes.
+    `,
+    coverImage: "/images/blog/biodata-guide-cover.png",
+    date: "2026-12-02",
+    author: "RishtaMaker Team",
+    category: "Biodata Guides",
+    tags: ["what to include in marriage biodata", "marriage biodata checklist", "matrimonial profile fields", "biodata format"],
+    faqs: [
+      {
+        question: "How long should a marriage biodata be?",
+        answer: "One single A4 page is ideal. It forces clarity and is effortless for families to read on WhatsApp without zooming or scrolling across pages."
+      },
+      {
+        question: "Should I mention my exact home address in my biodata?",
+        answer: "No. For privacy and safety, mention only your current city and native place on the initial biodata, and share your exact address once both families decide to meet."
+      },
+      {
+        question: "Is blood group or complexion mandatory in a marriage biodata?",
+        answer: "No, both are optional. Many modern families replace complexion and blood group with hobbies, languages known, and lifestyle habits."
+      }
+    ]
+  },
+  {
+    slug: "10-best-marriage-biodata-designs-for-boys-and-girls",
+    title: "10 Best Marriage Biodata Designs for Boys and Girls (Free PDF Templates)",
+    metaTitle: "10 Best Marriage Biodata Designs for Boys & Girls | Free",
+    metaDescription: "Explore the 10 best marriage biodata designs for boys and girls on RishtaMaker—from Royal Maroon and Golden Floral to Midnight Modern. Edit free online.",
+    excerpt: "Choosing the right visual layout sets the tone for your matrimonial introduction. Explore all 10 free RishtaMaker designs and see which one suits boys, girls, or both.",
+    content: `
+Your words matter—but presentation determines whether someone pauses and reads carefully. Choosing from the **best marriage biodata designs** ensures your profile looks thoughtful, organized, and memorable on both mobile screens and printed paper.
+
+Every one of the 10 standard templates below is available **100% free** inside the [RishtaMaker Templates Gallery](/templates) and can be customized live in seconds.
+
+## 1. Royal Maroon (Best for Traditional Grooms & Families)
+Rich deep maroon headers paired with classic gold accents give [Royal Maroon](/template/hindu-biodata-template) a regal, ceremonial feel. It works wonderfully when you want to showcase Hindu cultural details, Gotra, and family heritage.
+
+## 2. Golden Floral (Most Popular for Brides)
+Featuring a warm cream canvas with delicate golden floral corners, [Golden Floral](/template/floral-cream) is one of our most-loved bride layouts. It feels soft, festive, and timeless without distracting from the text.
+
+## 3. Sacred Classic (Best Simple & Traditional Format)
+If you want a clean white page with a traditional mantra header and neat portrait placement on the side, [Sacred Classic](/template/simple-biodata-format) keeps everything legible and print-friendly.
+
+## 4. Elegant Heritage (Best Classic Boy Biodata)
+With warm heritage brown and cream tones, [Elegant Heritage](/template/elegant-heritage) gives a dignified, understated look that appeals strongly to traditional and semi-modern families alike.
+
+## 5. Blossom Pink (Best Graceful Floral Design for Girls)
+[Blossom Pink](/template/floral-pink) combines gentle rose-pink floral borders with structured typography—ideal for brides who want a feminine, cheerful, and sophisticated matrimonial resume.
+
+## 6. Golden Vintage (Best Gender-Neutral Ornate Frame)
+Built with intricate vintage golden borders, [Golden Vintage](/template/golden-vintage) suits both boys and girls—especially when the biodata will be printed on thick cream or textured paper.
+
+## 7. Maroon Split (Best Modern Two-Column Boy Format)
+[Maroon Split](/template/maroon-split) uses a bold maroon sidebar alongside a clean white content column. This modern split structure makes career, education, and contact details immediately scannable.
+
+## 8. Midnight Modern (Best Sleek Corporate Design)
+Designed with a sharp dark-toned aesthetic, [Midnight Modern](/template/modern-marriage-biodata) is a top pick for software engineers, MBAs, doctors, and corporate professionals who prefer a contemporary look.
+
+## 9. Ocean Minimal (Best Minimalist Gender-Neutral Layout)
+Calm ocean-blue accents, generous whitespace, and soft rounded borders make [Ocean Minimal](/template/ocean-wave) a versatile favorite for both boys and girls seeking a fresh, clutter-free presentation.
+
+## 10. Teal Gold (Best Balanced Professional Bride Template)
+Combining deep teal with subtle gold highlights, [Teal Gold](/template/teal-gold) gives working women a confident, polished, and distinctive look that stands out from standard pink or cream templates.
+
+## Bonus: Signature Premium Collection
+Want something even more bespoke? Check out our [Royal Floral Signature](/premium-templates/floral-royal) design in the [Premium Templates Collection](/premium-templates), featuring watercolor florals and script calligraphy.
+
+## How to Pick the Right Design in 30 Seconds
+- **Sending to conservative elders or printing for family visits?** Choose *Royal Maroon*, *Sacred Classic*, or *Golden Vintage*.
+- **Sharing via WhatsApp among working professionals?** Choose *Ocean Minimal*, *Midnight Modern*, *Maroon Split*, or *Teal Gold*.
+- **Looking for a soft floral aesthetic?** Choose *Golden Floral* or *Blossom Pink*.
+
+Open the [RishtaMaker Builder](/#builder) to preview your own details across all 10 designs in real time.
+    `,
+    coverImage: "/images/templates-hero-3d.png",
+    date: "2026-12-01",
+    author: "RishtaMaker Team",
+    category: "Templates & Formats",
+    tags: ["marriage biodata designs", "best biodata templates", "biodata design for boy and girl", "free biodata templates"],
+    faqs: [
+      {
+        question: "Are all 10 marriage biodata designs on RishtaMaker free to download?",
+        answer: "Yes, all 10 standard templates—including Royal Maroon, Golden Floral, Sacred Classic, Midnight Modern, and Ocean Minimal—are completely free to edit and download as PDF."
+      },
+      {
+        question: "Can I switch templates after filling in my details?",
+        answer: "Yes. In the RishtaMaker builder, your form data stays intact when you switch between templates, so you can compare multiple designs before downloading."
+      },
+      {
+        question: "Which biodata design prints best on A4 paper?",
+        answer: "Sacred Classic, Ocean Minimal, Royal Maroon, and Golden Vintage are clean A4-proportioned layouts that print sharply on both standard and textured paper."
+      }
+    ]
+  },
+  {
+    slug: "how-to-write-about-yourself-in-marriage-biodata",
+    title: "How to Write About Yourself in Marriage Biodata (With 8 Copy-Paste Examples)",
+    metaTitle: "How to Write About Yourself in Marriage Biodata | Examples",
+    metaDescription: "Struggling with the 'About Me' section? Learn how to write about yourself in a marriage biodata with 8 natural examples for boys, girls, and professionals.",
+    excerpt: "Your 'About Me' paragraph brings your marriage biodata to life. Use this simple 3-part formula and 8 ready-to-edit examples to write a warm, confident introduction.",
+    content: `
+Facts like height, degree, and job title tell another family what you do—but the **About Me** section tells them *who you are*. Learning **how to write about yourself in a marriage biodata** turns a dry list of statistics into a warm, human introduction that sparks genuine interest.
+
+## The Simple 3-Part Formula for "About Me"
+
+You do not need fancy vocabulary. A great 3–4 sentence bio follows this easy structure:
+1. **Core Personality & Values**: 2–3 authentic traits (e.g., grounded, optimistic, family-oriented, progressive).
+2. **Career / Lifestyle Balance**: A brief mention of how you approach work and personal life.
+3. **Hobbies & Relationship Outlook**: What you enjoy in free time and what matters to you in a marriage.
+
+## Copy-Paste "About Me" Examples for Boys
+
+### 1. For a Working Professional / Engineer
+> "I am an easy-going, ambitious, and family-loving person who believes in balancing career growth with meaningful relationships. Working as a software engineer, I enjoy solving problems at work and unwinding with badminton, reading, and weekend travel. I value honesty, mutual respect, and a cheerful home environment."
+
+### 2. For a Business Owner / Entrepreneur
+> "I am a grounded and hardworking individual actively involved in our family business. Friends describe me as dependable, calm under pressure, and warm-hearted. Outside work, I enjoy cricket, music, and spending quality time with family. Looking forward to building a supportive and joyful partnership."
+
+### 3. For a Simple, Family-Oriented Profile
+> "I am a simple, respectful, and soft-spoken person raised with strong cultural and family values. I believe marriage is a partnership built on trust, patience, and shared laughter. In my free time, I enjoy cooking, gardening, and short family trips."
+
+### 4. For a Doctor / Government Officer
+> "Dedicated to my profession yet deeply connected to my roots, I believe in kindness, simplicity, and integrity. While my schedule can be demanding, I always prioritize family moments. I enjoy fitness, long drives, and quiet evenings with loved ones."
+
+## Copy-Paste "About Me" Examples for Girls
+
+### 5. For a Career-Oriented Modern Bride
+> "I am an independent, cheerful, and progressive individual who cherishes family traditions alongside career aspirations. Passionate about my work in finance, I love baking, yoga, and exploring new cultures through travel. I believe in open communication and growing together as best friends."
+
+### 6. For a Creative / Academic Profile
+> "Warm, curious, and empathetic by nature, I find joy in small everyday moments—from reading fiction and painting to hosting family dinners. I am looking for a partner who values kindness, intellectual conversation, and mutual support."
+
+### 7. For a Homemaker / Family-Centered Profile
+> "I am a caring, well-educated, and family-oriented person who enjoys creating a warm and organized home. I love cooking, classical music, and spending time with elders and children. I value honesty, mutual respect, and harmony in family life."
+
+### 8. Short & Crisp (When Space Is Tight)
+> "Grounded, optimistic, and respectful toward both modern ideas and traditional roots. Love fitness, music, and family gatherings; looking for a caring partner to share life's journey."
+
+## Mistakes to Avoid When Writing About Yourself
+
+- **Sounding Like a Job Cover Letter**: Avoid corporate buzzwords like "results-driven team player" or "leveraging synergies."
+- **Being Too Vague**: "I am a nice person who likes everything" says nothing. Mention 2–3 real interests.
+- **Over-Exaggerating**: Keep it authentic—families appreciate sincerity far more than perfection.
+
+Want to drop one of these intros straight into a polished layout? Open our [Free Biodata Builder](/#builder), paste your customized paragraph, and see it live inside our [boy](/biodata-for-boy) or [girl](/biodata-for-girl) templates.
+    `,
+    coverImage: "/images/blog-about-me.png",
+    date: "2026-11-30",
+    author: "RishtaMaker Team",
+    category: "Tips & Advice",
+    tags: ["about yourself in marriage biodata", "about me for biodata", "biodata description examples", "partner expectations"],
+    faqs: [
+      {
+        question: "How long should the 'About Me' section be in a marriage biodata?",
+        answer: "Aim for 3 to 4 concise sentences (about 45 to 75 words). That is enough to convey warmth and personality while keeping your biodata on one clean page."
+      },
+      {
+        question: "Should 'About Me' be written in first person ('I am') or third person?",
+        answer: "First person ('I am...') feels warm and personal when you are sharing your own profile. Third person ('He/She is...') is also fine when parents are introducing their child."
+      },
+      {
+        question: "Can I write 'About Me' in Hindi?",
+        answer: "Yes. If you are preparing a Hindi biodata, write 3–4 polite lines in Devanagari covering your स्वभाव (nature), रुचियां (hobbies), and जीवन मूल्य (values)."
+      }
+    ]
+  },
+  {
+    slug: "how-to-write-family-details-in-marriage-biodata",
+    title: "How to Write Family Details in Marriage Biodata (With Examples for Every Family Type)",
+    metaTitle: "How to Write Family Details in Marriage Biodata | Examples",
+    metaDescription: "Learn how to write family details in a marriage biodata politely and clearly—covering parents, siblings, joint families, single parents, and native place.",
+    excerpt: "Family background is one of the most closely read sections in an Indian marriage biodata. Here is how to present parents, siblings, and family values clearly and gracefully.",
+    content: `
+In Indian arranged marriages, two families come together just as much as two individuals. That is why knowing **how to write family details in a marriage biodata** with clarity, dignity, and warmth is just as important as highlighting your own career.
+
+Whether you come from a nuclear family, a joint family, or a single-parent household, here is exactly what to write—and how to format it cleanly inside the [RishtaMaker Builder](/#builder).
+
+## Standard Fields to Include in Family Details
+
+- **Father's Name & Occupation**: Include his full name (with "Mr." or "Shri") and profession, company/department, or retired role.
+- **Mother's Name & Occupation**: Include her full name (with "Mrs." or "Smt.") and profession or "Homemaker".
+- **Siblings**: Mention the number of brothers and sisters, whether they are elder/younger, married/unmarried, and a brief note on what they do.
+- **Family Type & Values**: Nuclear or Joint; Traditional, Moderate, or Liberal values.
+- **Native Place (Ancestral Hometown)**: Mention your ancestral city/town, especially if your family currently lives in a different metro city.
+
+## Examples for Different Family Situations
+
+### 1. Standard Nuclear Family Example
+- **Father's Name**: Mr. Suresh Agarwal (Retired Deputy Manager, SBI)
+- **Mother's Name**: Mrs. Meena Agarwal (Homemaker)
+- **Elder Brother**: Married, Working as Senior Manager in Delhi (Sister-in-law: Chartered Accountant)
+- **Younger Sister**: Unmarried, Pursuing M.Sc. in Biotechnology
+- **Family Type / Native Place**: Nuclear, Moderate Values | Native: Agra, UP
+
+### 2. Joint Family / Business Family Example
+- **Father's Name**: Mr. Harish Patel (Partner, Patel Agro Industries)
+- **Mother's Name**: Mrs. Kokila Patel (Homemaker)
+- **Grandparents**: Living with Paternal Grandmother
+- **Uncles (Chacha / Tau)**: Mr. Mahesh Patel (Business), Mr. Ramesh Patel (Doctor)
+- **Siblings**: 1 Younger Brother (Assisting in Family Business)
+- **Family Values**: Close-knit Joint Family | Native: Rajkot, Gujarat
+
+### 3. Respectful Phrasing for Deceased or Single Parent
+Keep phrasing simple, dignified, and matter-of-fact:
+- **Father**: Late Shri Rajendra Prasad Sharma (Former Government Officer)
+- **Mother**: Mrs. Sunita Sharma (Retired School Teacher)
+- Or for a single parent raising the family: simply list the parent's details clearly without awkward explanations; further details can always be shared warmly during a family phone call.
+
+### 4. Mentioning Maternal Family (Naniyal / Mama)
+In many North Indian, Rajasthani, Gujarati, and Marathi communities, families appreciate knowing the maternal uncle's (**Mama ji**) name and city:
+- **Maternal Uncle (Mama)**: Mr. Vivek Gupta (Advocate, Indore)
+
+## Do's and Don'ts for Family Details
+
+- **Do Be Consistent with Titles**: Use respectful prefixes like *Mr. / Mrs.* or *Shri / Smt.* consistently across all lines.
+- **Do Keep Sibling Info Concise**: One short line per sibling is enough—avoid writing a full resume for brothers-in-law or cousins.
+- **Don't List Exact Wealth or Property Details**: Phrases like "2 houses and 10 acres" feel transactional on a first introduction. Mention occupation and stability respectfully instead.
+- **Don't Forget Native Place**: Even if you have lived in Bengaluru or Mumbai for 20 years, mentioning your native town answers a very common early question.
+
+You can add, rename, or remove any family field in seconds inside the [RishtaMaker Online Builder](/#builder) or explore our [Marriage Biodata Format Guide](/marriage-biodata-format) for more layout tips.
+    `,
+    coverImage: "/images/blog/happy-couple.png",
+    date: "2026-11-29",
+    author: "RishtaMaker Team",
+    category: "Tips & Advice",
+    tags: ["family details in marriage biodata", "how to write family background", "biodata family section", "indian marriage biodata"],
+    faqs: [
+      {
+        question: "How should I mention a parent who has passed away in a marriage biodata?",
+        answer: "Use 'Late Shri [Name]' or 'Late Smt. [Name]' followed by their former profession or a respectful note, keeping the phrasing dignified and simple."
+      },
+      {
+        question: "Should I include details of married brothers and sisters?",
+        answer: "Yes, briefly. For example: '1 Elder Sister (Married, settled in Pune)' or '1 Elder Brother (Married, Software Engineer)'. Keep it to one short line."
+      },
+      {
+        question: "Is it necessary to mention Mama or Chacha's names?",
+        answer: "It is optional and depends on regional or community customs. If your community typically shares Mama/Naniyal details, you can easily add a custom field for it in RishtaMaker."
+      }
+    ]
+  },
+  {
+    slug: "marriage-biodata-for-government-employees-format-examples",
+    title: "Marriage Biodata for Government Employees: Format and Examples (IAS, Bank, PSU, Defence)",
+    metaTitle: "Marriage Biodata for Government Employees | Format & Samples",
+    metaDescription: "Create an impressive marriage biodata for government employees—IAS/PCS, Bank PO, PSU, Defence, Railways & Teachers. Includes specialized format and samples.",
+    excerpt: "Government service profiles carry prestige and stability, but need the right structure around designation, department, and posting. Use these specialized formats and examples.",
+    content: `
+Government jobs—whether in Civil Services, Public Sector Banks, PSUs, Railways, Teaching, or Defence—carry strong respect and stability in Indian matrimonial searches. However, a generic resume format often misses key details families want to know, such as your **department, cadre, current posting, and transferability**.
+
+You can also view our dedicated [Marriage Biodata for Government Employees](/biodata-for/government-employee) landing page and build your profile directly in the [RishtaMaker Builder](/#builder).
+
+## What Makes a Government Employee Biodata Different?
+
+Alongside standard personal and family sections, include these specific career fields:
+- **Designation / Post**: Exact rank or grade (e.g., *Assistant Section Officer*, *Scale-II Manager*, *Sub-Divisional Magistrate*, *TGT Mathematics*).
+- **Department / Organization**: Ministry, State Government department, PSU, or Bank name (e.g., *Ministry of Finance*, *SBI*, *NTPC*, *Indian Railways*).
+- **Service Type / Level**: Gazetted / Non-Gazetted, Central or State Govt, Pay Level (optional—keep discreet if preferred).
+- **Current Posting & Home Cadre**: Where you are currently posted and whether the role is transferable or city-fixed.
+
+## Sample 1: State / Central Government Officer (Boy)
+
+### Personal Details
+- **Full Name**: Abhishek Tiwari
+- **Date of Birth**: 6th April 1995 (Time: 11:10 AM)
+- **Place of Birth**: Prayagraj, UP
+- **Height**: 5'10"
+- **Religion / Caste**: Hindu / Brahmin (Saryuparin)
+
+### Education & Service Details
+- **Qualification**: B.A. (Hons.) in Economics, Allahabad University; M.A.
+- **Occupation**: Gazetted Officer — State Civil Services (PCS)
+- **Department**: Revenue & Administration, Govt. of Uttar Pradesh
+- **Current Posting**: Lucknow, UP
+
+### Family Background
+- **Father's Name**: Mr. Rakesh Tiwari (Retired Advocate)
+- **Mother's Name**: Mrs. Vandana Tiwari (Homemaker)
+- **Siblings**: 1 Younger Sister (MBBS, Pursuing MD)
+- **Native Place**: Prayagraj, UP
+
+### About Me & Partner Expectations
+- **About Me**: "Simple, disciplined, and family-oriented individual who believes in public service with integrity. Enjoy reading history, morning walks, and spending weekends with family."
+- **Expectations**: "Looking for an educated, grounded, and caring partner who respects family values and adapts comfortably to postings within the state."
+
+## Sample 2: Public Sector Bank / PSU Employee (Girl)
+
+### Personal Details
+- **Full Name**: Neha Deshmukh
+- **Date of Birth**: 19th July 1997
+- **Height**: 5'4"
+- **Current Posting**: Nagpur, Maharashtra
+
+### Education & Career
+- **Education**: B.Com, Nagpur University; MBA (Finance)
+- **Designation**: Probationary Officer / Scale-I Manager
+- **Organization**: State Bank of India (SBI)
+- **Work Status**: Central PSU Banking (All-India / Regional Posting)
+
+### Family Background
+- **Father**: Mr. Pradeep Deshmukh (Retired Senior Engineer, MSEDCL)
+- **Mother**: Mrs. Ashwini Deshmukh (Government School Teacher)
+- **Brother**: 1 Elder Brother (Married, IT Consultant in Pune)
+
+## Best Templates for Government Employees
+
+Choose clean, dignified designs that project authority without clutter:
+- [Royal Maroon](/template/hindu-biodata-template) — Classic and authoritative for senior officers and traditional families.
+- [Sacred Classic](/template/simple-biodata-format) — Crisp white layout widely preferred for civil service, banking, and teaching profiles.
+- [Teal Gold](/template/teal-gold) or [Ocean Minimal](/template/ocean-wave) — Balanced modern styling for young PSU, banking, and defence professionals.
+
+You can also explore specialized profession pages like [Banker Biodata](/biodata-for/banker), [Defence Personnel Biodata](/biodata-for/defence-personnel), and [Teacher Biodata](/biodata-for/teacher), or jump straight into our [Free Biodata Builder](/#builder).
+    `,
+    coverImage: "/images/profession-biodata-hero.png",
+    date: "2026-11-28",
+    author: "RishtaMaker Team",
+    category: "Biodata Guides",
+    tags: ["marriage biodata for government employees", "govt job biodata format", "bank po biodata", "ias pcs biodata"],
+    faqs: [
+      {
+        question: "Should government employees mention their pay level or exact salary in a biodata?",
+        answer: "Mentioning your exact Pay Level (e.g., Level 10 / Gazetted) or an approximate annual package is optional. Many officers simply state their rank, department, and current posting."
+      },
+      {
+        question: "Should I mention whether my government job is transferable?",
+        answer: "Yes, adding a brief note on your current posting and whether your cadre is state-based or all-India transferable helps avoid surprises and builds trust early."
+      },
+      {
+        question: "Which RishtaMaker template is best for a government employee?",
+        answer: "Sacred Classic, Royal Maroon, and Ocean Minimal are the most popular choices because they present rank, department, and family details cleanly."
+      }
+    ]
+  },
+  {
+    slug: "traditional-vs-modern-marriage-biodata-which-is-better",
+    title: "Traditional vs Modern Marriage Biodata: Which Is Better for Your Profile?",
+    metaTitle: "Traditional vs Modern Marriage Biodata | Which Is Better?",
+    metaDescription: "Confused between a traditional vs modern marriage biodata? Compare layouts, fields, colors, and family expectations to choose the best format for your match.",
+    excerpt: "Should you include Gotra and ornate gold borders, or stick to a sleek modern bio with career highlights? Compare traditional vs modern marriage biodata styles.",
+    content: `
+When starting your matrimonial search, one of the first decisions is aesthetic and structural: **Traditional vs Modern marriage biodata—which is better?**
+
+The truth is neither is universally "better." The right choice depends on *who will read your profile*, your family's cultural preferences, and the story you want your biodata to tell. Here is a practical comparison to help you decide—plus how to combine the best of both in [RishtaMaker](/#builder).
+
+## What Defines a Traditional Marriage Biodata?
+
+Traditional biodatas are designed with Indian cultural and family sensibilities at the center:
+- **Visual Style**: Ornate borders, maroon, cream, or gold palettes, and optional religious symbols or mantras at the top (e.g., *|| श्री गणेशाय नमः ||*).
+- **Key Fields Emphasized**: Exact birth time & place for Kundli matching, Gotra, Rashi, Nakshatra, Manglik status, native place, and extended family details.
+- **Best Templates on RishtaMaker**: [Royal Maroon](/template/hindu-biodata-template), [Sacred Classic](/template/simple-biodata-format), and [Golden Vintage](/template/golden-vintage), or browse our [Royal Biodata Templates](/royal-marriage-biodata-template).
+
+## What Defines a Modern Marriage Biodata?
+
+Modern biodatas borrow clarity from contemporary resumes while keeping warmth:
+- **Visual Style**: Minimalist layouts, generous whitespace, clean sans-serif typography, two-column splits, or sleek slate/ocean/teal themes.
+- **Key Fields Emphasized**: Education pedigree, career role, personality ("About Me"), hobbies, lifestyle compatibility, and concise partner expectations.
+- **Best Templates on RishtaMaker**: [Midnight Modern](/template/modern-marriage-biodata), [Ocean Minimal](/template/ocean-wave), [Maroon Split](/template/maroon-split), and [Teal Gold](/template/teal-gold)—see our [Modern Biodata Templates](/modern-marriage-biodata-template) and [Simple Formats](/simple-biodata-format).
+
+## Side-by-Side Comparison
+
+- **Primary Audience**: Traditional appeals strongly to elders, pandits, and close-knit community networks. Modern resonates with working professionals, metro families, and NRI matches.
+- **Horoscope & Caste Fields**: Traditional prominently features Kundli, Gotra, and Rashi. Modern either keeps them brief or omits them completely.
+- **Tone of Writing**: Traditional is formal and concise. Modern includes a conversational "About Me" and clear lifestyle preferences.
+- **Print vs Digital**: Traditional ornate borders shine on printed A4 paper; modern clean layouts read effortlessly on WhatsApp mobile screens.
+
+## Can You Use a Hybrid Approach? (Recommended for Most Families)
+
+Today, **over 70% of families get the best response with a balanced hybrid biodata**. That means:
+1. Choosing an elegant, uncluttered frame like [Golden Floral](/template/floral-cream), [Elegant Heritage](/template/elegant-heritage), or [Teal Gold](/template/teal-gold).
+2. Including key cultural details (birth time/place, caste/Gotra) neatly in 2–3 lines without crowding the page.
+3. Adding a warm, modern 3-sentence "About Me" section so your personality shines alongside your family roots.
+
+## How to Decide in 10 Seconds
+
+- **Choose Traditional** if horoscope matching, community customs, and formal family introductions are top priorities.
+- **Choose Modern** if you are connecting primarily with urban professionals, value-first matches, or NRI families.
+- **Want both?** Pick any design in the [RishtaMaker Online Builder](/#builder)—you can add or remove Gotra/horoscope fields freely and switch between traditional and modern designs with one click.
+    `,
+    coverImage: "/images/simple-biodata-hero.png",
+    date: "2026-11-27",
+    author: "RishtaMaker Team",
+    category: "Templates & Formats",
+    tags: ["traditional vs modern marriage biodata", "modern biodata format", "traditional biodata template", "simple biodata format"],
+    faqs: [
+      {
+        question: "Is a traditional or modern marriage biodata better for arranged marriage?",
+        answer: "If family elders and horoscope matching are central to your search, a traditional or hybrid format works best. If both families are urban professionals who prioritize lifestyle and career compatibility, a modern minimal format often stands out."
+      },
+      {
+        question: "Can I remove Gotra and horoscope fields in a modern biodata?",
+        answer: "Yes. On RishtaMaker, every field is editable and removable, so you can keep only the personal, educational, and family details relevant to your family."
+      },
+      {
+        question: "Should I keep two versions of my marriage biodata?",
+        answer: "Keeping a traditional Hindi or ornate PDF for relatives and a modern minimalist PDF for professional or online introductions is a smart, zero-effort strategy with RishtaMaker."
+      }
+    ]
+  },
+  {
+    slug: "how-to-make-marriage-biodata-stand-out-2026",
+    title: "How to Make Your Marriage Biodata Stand Out in 2026 (Unique Ideas & Personal Branding)",
+    metaTitle: "How to Make Your Marriage Biodata Stand Out in 2026 | Unique Ideas",
+    metaDescription: "Looking for unique marriage biodata ideas? Learn how young professionals make their marriage biodata stand out in 2026 with personal branding, clean layouts, and warmth.",
+    excerpt: "Most matrimonial biodatas look identical. Use these unique marriage biodata ideas, storytelling tweaks, and layout strategies to make families remember your profile instantly.",
+    content: `
+Every weekend, families receive dozens of forwarded profiles on WhatsApp—most of them cramped text messages or generic Word tables that blur together. If you are a young professional entering the marriage market, applying thoughtful **unique marriage biodata ideas** helps your profile communicate warmth, confidence, and individuality in the very first glance.
+
+Standing out is not about flashy graphics or bragging; it is about intentional **personal branding** paired with clean design. You can bring any of these ideas to life in minutes inside the [RishtaMaker Online Builder](/#builder).
+
+## 1. Lead With a Memorable Layout (Not a Plain Text Block)
+
+First impressions happen in three seconds. Replace plain Word resumes with a structured one-page design that matches your personality:
+- **Corporate & Sleek**: Try [Midnight Modern](/template/modern-marriage-biodata) or [Ocean Minimal](/template/ocean-wave) for crisp hierarchy and modern spacing.
+- **Warm & Cultural**: Try [Royal Maroon](/template/hindu-biodata-template) or [Golden Floral](/template/floral-cream) for timeless family appeal.
+- **Split-Column Readability**: Try [Maroon Split](/template/maroon-split) so education, career, and family details can be scanned effortlessly on mobile screens.
+
+## 2. Turn Dry Facts Into a Human Story
+
+Two software engineers with the exact same degree look identical on paper—until their **About Me** and **Hobbies** reveal who they actually are.
+- Instead of writing *"Hobbies: Reading, Traveling, Music"*, write *"Enjoy reading behavioral psychology, weekend trekking around Sahyadri forts, and brewing pour-over coffee."*
+- Add 1–2 meaningful milestones (without sounding boastful), such as marathon running, mentoring students, or restoring vintage cameras.
+
+## 3. Add a Custom "Values & Lifestyle" Mini-Section
+
+Inside the [RishtaMaker Builder](/#builder), you can click **Add New Section** to include a short 3-line block that modern families genuinely love:
+- **Lifestyle**: Vegetarian, non-smoker, fitness-oriented
+- **Languages Spoken**: English, Hindi, Marathi
+- **Weekend Vibe**: Family brunches, quiet reading, and short road trips
+
+## 4. Pair Your Career With Future Vision
+
+Instead of listing only your current designation, add one calm sentence about where you are headed—such as *"Building a long-term career in product strategy while staying close to family roots in Pune."* That clarity immediately reassures prospective families.
+
+## 5. Use a Warm, Natural Portrait Photograph
+
+A great photo elevates even the simplest layout. Choose an uncluttered background, soft natural daylight, and a genuine smile that radiates approachability. (See our full guide on [best photo ideas for marriage biodata](/blog/best-photo-ideas-for-marriage-biodata-poses-dress-background).)
+
+---
+
+Ready to turn your profile from forgettable to unforgettable? Pick a design in our [templates gallery](/templates) and build your standout PDF for free.
+    `,
+    coverImage: "/images/blog/stand-out-biodata-2026.png",
+    date: "2026-12-06T17:10:00Z",
+    author: "RishtaMaker Team",
+    category: "Tips & Advice",
+    tags: ["unique marriage biodata ideas", "stand out marriage biodata", "personal branding biodata", "modern shaadi biodata"],
+    faqs: [
+      {
+        question: "What makes a marriage biodata stand out in 2026?",
+        answer: "A clean single-page layout, a natural sunlit portrait, specific hobbies instead of generic one-word lists, and a warm 3-sentence introduction make a biodata instantly memorable."
+      },
+      {
+        question: "Can I add custom sections like Lifestyle or Languages in RishtaMaker?",
+        answer: "Yes. The RishtaMaker builder lets you add new sections, rename any label, and customize fields in real time before downloading your PDF."
+      },
+      {
+        question: "Should a unique marriage biodata use bright colors or minimalist tones?",
+        answer: "Minimalist or refined palettes—like cream and gold, deep maroon, teal, or slate—look far more polished and trustworthy than loud neon colors."
+      }
+    ]
+  },
+  {
+    slug: "what-is-kundali-matching-details-before-arranged-marriage",
+    title: "What Is Kundali Matching? Details to Know Before Arranged Marriage",
+    metaTitle: "What Is Kundali Matching for Marriage? Gun Milan & Biodata Guide",
+    metaDescription: "Learn what Kundali matching for marriage means, how Ashtakoot Gun Milan works, what birth details to put in your biodata, and how families use it today.",
+    excerpt: "Preparing for an arranged marriage? Understand how Kundali matching (Gun Milan) works, which exact birth details your marriage biodata needs, and practical tips for families.",
+    content: `
+For millions of Indian families beginning an arranged marriage search, **kundali matching for marriage** (also called *Kundli Milan* or *Horoscope Matching*) is one of the very first checkpoints before two families meet. Even if you are creating a modern profile, including accurate birth information saves both families unnecessary back-and-forth calls.
+
+Here is a practical, clear guide to understanding Kundali matching—and exactly which astrological fields to include when building your profile on [RishtaMaker](/#builder).
+
+## What Is Kundali Matching?
+
+Kundali matching is a Vedic astrology method that compares the **Janam Kundali (birth charts)** of the prospective bride and groom to evaluate temperament, emotional harmony, family bonding, health, and longevity.
+
+The most widely used system in India is **Ashtakoot Milan**, which scores compatibility out of **36 Gunas (points)** across 8 areas (*Kootas*):
+- **Varna (1 point)** — Spiritual compatibility and ego balance
+- **Vashya (2 points)** — Mutual attraction and harmony
+- **Tara (3 points)** — Well-being and destiny alignment
+- **Yoni (4 points)** — Physical and emotional intimacy
+- **Graha Maitri (5 points)** — Mental compatibility and friendship
+- **Gana (6 points)** — Temperament and daily behavior
+- **Bhakoot (7 points)** — Emotional flow and family prosperity
+- **Nadi (8 points)** — Health, genetics, and progeny well-being
+
+Traditionally, **18 out of 36 Gunas** or higher is considered acceptable for marriage, with **24+ Gunas** viewed as very strong alignment.
+
+## Birth Details Required in Your Marriage Biodata
+
+If your family follows Kundali matching, make sure these four details are accurate in your biodata:
+- **Full Date of Birth** (Day / Month / Year)
+- **Exact Time of Birth** (with AM or PM clearly stated—even 15 minutes can shift the *Lagna* or *Nakshatra*)
+- **Place of Birth** (City and State, used to calculate exact latitude/longitude)
+- **Optional Astrological Fields**: Rashi (Moon Sign), Nakshatra (Birth Star), Gotra, and Manglik status (Yes / No / Anshik)
+
+You can easily include or customize these fields inside our [Hindu & Traditional Templates](/template/hindu-biodata-template) or create a [Hindi Biodata](/hindi-biodata) for family elders and pandits.
+
+## Practical Perspective for Modern Families
+
+While Gun Milan offers a structured cultural starting point, seasoned astrologers and counselors alike emphasize that **Kundali matching is a guide—not a substitute for real-life communication**. Always pair horoscope checks with open conversations about values, career goals, financial habits, and mutual respect.
+
+---
+
+Need a clean layout that displays birth time, place, Rashi, and Gotra neatly alongside education and family details? Try [Royal Maroon](/template/hindu-biodata-template) or [Sacred Classic](/template/simple-biodata-format) in our [Free Biodata Maker](/#builder).
+    `,
+    coverImage: "/images/blog/kundali-matching-marriage.png",
+    date: "2026-12-06T17:09:00Z",
+    author: "RishtaMaker Team",
+    category: "Religion-Based Biodata",
+    tags: ["kundali matching for marriage", "gun milan", "horoscope in marriage biodata", "arranged marriage kundli"],
+    faqs: [
+      {
+        question: "What birth details are needed for Kundali matching in a marriage biodata?",
+        answer: "You need your exact Date of Birth, Time of Birth (with AM/PM), and Place of Birth (city/state). Adding Rashi, Nakshatra, Gotra, and Manglik status is helpful but optional."
+      },
+      {
+        question: "How many Gunas are considered good in Kundali matching?",
+        answer: "Out of 36 Gunas in Ashtakoot Milan, 18 or more is generally considered acceptable, while 24 to 32 points is considered a strong match."
+      },
+      {
+        question: "Can I hide or remove horoscope fields if my family doesn't check Kundali?",
+        answer: "Yes. On RishtaMaker, every field is editable and removable, so you can keep only the sections that matter to your family."
+      }
+    ]
+  },
+  {
+    slug: "25-questions-to-ask-before-arranged-marriage",
+    title: "25 Questions to Ask Before Saying Yes to an Arranged Marriage",
+    metaTitle: "25 Questions to Ask Before Arranged Marriage | Compatibility Guide",
+    metaDescription: "Preparing to meet a match? Here are 25 thoughtful questions to ask before arranged marriage covering career, finances, family expectations, and daily lifestyle.",
+    excerpt: "Once two families like each other's marriage biodata, real compatibility begins with honest conversation. Use these 25 respectful questions before saying yes.",
+    content: `
+Sharing a well-crafted biodata opens the door—but saying "yes" to a lifelong partnership requires honest, respectful dialogue. Knowing the right **questions to ask before arranged marriage** helps young men and women look beyond surface details and build genuine emotional clarity before getting engaged.
+
+You do not need to treat your first meeting like an interview. Spread these 25 thoughtful questions naturally across a few relaxed coffee chats and phone calls.
+
+## Career, Ambition & Relocation (Questions 1–5)
+- How do you envision balancing career growth and family life over the next five years?
+- If either of us gets a major job opportunity in another city or abroad, how open are you to relocating?
+- What are your expectations regarding both partners working after marriage or after having children?
+- What does an ideal workday and weekend look like for you?
+- How do you unwind when work gets stressful?
+
+## Finances & Lifestyle Habits (Questions 6–10)
+- Do you prefer managing household expenses through joint accounts, separate accounts, or a shared pool?
+- Are there any ongoing family financial responsibilities or education loans we should understand openly?
+- What is your natural style with saving, investing, and spending on travel or lifestyle?
+- What are your dietary, fitness, or social habits (vegetarian, non-veg, smoking, drinking)?
+- How do you feel about living in a nuclear setup versus a joint family?
+
+## Family Dynamics & Traditions (Questions 11–16)
+- How involved are your parents and siblings in major life decisions?
+- How do your family celebrate festivals, and which traditions matter most to you?
+- How do you hope we divide time between both sets of parents during holidays and festivals?
+- What role does spirituality or religion play in your everyday life?
+- What are your expectations around household responsibilities and chores?
+- Have you ever had to resolve a disagreement between family traditions and personal choices—how did you handle it?
+
+## Communication, Conflict & Emotional Bonding (Questions 17–21)
+- When you are upset or stressed, do you prefer talking things out right away or taking a little quiet space first?
+- What values did your parents model that you definitely want to carry into our marriage?
+- How do you feel about staying close to friends and maintaining individual hobbies after marriage?
+- What does "respect" in a relationship look like to you in day-to-day life?
+- Is there any deal-breaker or non-negotiable boundary you want us both to be clear about?
+
+## Future Goals & Shared Vision (Questions 22–25)
+- What are your thoughts on having children, parenting styles, and timeline?
+- Where do you see us living and thriving five to ten years from now?
+- Is there a personal dream—like starting a venture, studying further, or buying a home—you want support with?
+- What drew you to my biodata, and what feels most important to you as we decide next steps?
+
+---
+
+Still preparing to enter the arranged marriage journey? Make sure your first introduction reflects who you truly are—create a warm, honest profile with our [Free Marriage Biodata Maker](/#builder) and explore [About Me writing tips](/blog/how-to-write-about-yourself-in-marriage-biodata).
+    `,
+    coverImage: "/images/blog/questions-before-arranged-marriage.jpg",
+    date: "2026-12-06T17:08:00Z",
+    author: "RishtaMaker Team",
+    category: "Tips & Advice",
+    tags: ["questions to ask before arranged marriage", "arranged marriage compatibility", "first meeting questions", "marriage preparation"],
+    faqs: [
+      {
+        question: "When should I ask serious questions about finances and living setup in an arranged marriage?",
+        answer: "Start with light lifestyle and career questions on the first meeting, and gently explore finances, family living setup, and future goals by the second or third conversation once comfort is established."
+      },
+      {
+        question: "How do I ask sensitive questions without sounding interrogative?",
+        answer: "Frame questions around your own perspective first—for example, 'I enjoy balancing work and family time; how does your typical week look?'—so it feels like a two-way conversation."
+      },
+      {
+        question: "What details should already be clear in the marriage biodata before meeting?",
+        answer: "Education, job city, family structure, dietary habits, and basic expectations should be cleanly stated in your biodata so your first meeting can focus on personality and emotional bonding."
+      }
+    ]
+  },
+  {
+    slug: "how-to-introduce-your-family-in-marriage-biodata",
+    title: "How to Introduce Your Family in a Marriage Biodata (With Warm Templates)",
+    metaTitle: "How to Introduce Your Family in Marriage Biodata | Family Details Guide",
+    metaDescription: "Learn how to present family details in marriage biodata with warmth and dignity. Examples for parents, siblings, extended family, and family values for parents & youth.",
+    excerpt: "Great Indian matches begin with family-to-family warmth. Learn how to introduce your parents, siblings, roots, and values gracefully in your marriage biodata.",
+    content: `
+In Indian matchmaking, a biodata does more than introduce one individual—it welcomes another household into your world. Knowing how to present **family details in marriage biodata** with clarity, humility, and warmth reassures prospective parents and helps families see shared values right away.
+
+Whether you are a parent drafting a profile for your child or writing your own biodata on [RishtaMaker](/#builder), here is how to craft a memorable family introduction.
+
+## What Families Look For in the Family Section
+
+When parents read the family section of a matrimonial profile, they look for four simple signals:
+- **Stability & Background**: Parents' names and professions (or respectful mention of retirement).
+- **Family Bond & Structure**: Siblings' details and whether the household is nuclear or joint.
+- **Cultural Roots**: Native place / ancestral town and mother tongue.
+- **Warmth & Values**: A short phrase summarizing the family's outlook (e.g., *modern yet culturally rooted*).
+
+## Ready-to-Use Family Introduction Templates
+
+### Template 1: Warm & Balanced (Best for Most Urban Families)
+- **Father's Name**: Mr. Pradeep Sharma (General Manager, Private Manufacturing Firm)
+- **Mother's Name**: Mrs. Kavita Sharma (Homemaker & Volunteer)
+- **Siblings**: 1 Elder Sister (Married, Architect in Mumbai); 1 Younger Brother (Final Year B.Tech)
+- **Family Overview**: "A close-knit, progressive nuclear family based in Pune with ancestral roots in Indore. We value education, mutual respect, and warm hospitality."
+
+### Template 2: Traditional Joint / Business Household
+- **Father's Name**: Shri Mahendra Goyal (Director, Goyal Agro Exports)
+- **Mother's Name**: Smt. Asha Goyal (Homemaker)
+- **Extended Family**: Living happily with Paternal Grandparents; Uncle (Chacha) runs an independent medical practice in the same city.
+- **Siblings**: 1 Younger Brother (Assisting in Family Enterprise, Unmarried)
+- **Native Place**: Bikaner, Rajasthan
+
+### Template 3: Academic / Service-Oriented Household
+- **Father's Name**: Dr. Arvind Nair (Retired University Professor)
+- **Mother's Name**: Mrs. Lakshmi Nair (Senior High School Principal)
+- **Siblings**: Only Child (Strong extended bond with maternal & paternal cousins across Kochi and Bengaluru)
+- **Family Values**: "Simple, educated, and culturally grounded family that encourages personal growth and kindness."
+
+## 3 Mistakes That Make Family Introductions Feel Awkward
+
+- **Turning It Into a Property Brochure**: Avoid listing square footage, car models, or exact net worth. Dignity speaks louder than numbers.
+- **Leaving Out Siblings' Marital Status**: Briefly writing *(Married)* or *(Unmarried)* answers an obvious follow-up question politely.
+- **Forgetting Contact Etiquette**: Include one primary parent's phone number and mention preferred call timings if helpful.
+
+---
+
+Want to format your family introduction neatly without fighting Word tables? Use our [Free Biodata Builder](/#builder) or browse [boy](/biodata-for-boy) and [girl](/biodata-for-girl) templates tailored for Indian families.
+    `,
+    coverImage: "/images/blog/introduce-family-biodata.png",
+    date: "2026-12-06T17:07:00Z",
+    author: "RishtaMaker Team",
+    category: "Biodata Guides",
+    tags: ["family details in marriage biodata", "introduce family in biodata", "parents occupation biodata", "matrimonial family background"],
+    faqs: [
+      {
+        question: "What should I write in the family background section of a marriage biodata?",
+        answer: "Include your father's and mother's names and occupations, siblings with marital/career status, family type (nuclear or joint), native place, and a 1–2 line summary of family values."
+      },
+      {
+        question: "Should I include extended relatives like Chacha, Tau, or Mama in the biodata?",
+        answer: "Include extended relatives if your family lives in a joint setup or if your community traditionally shares Naniyal/Mama details; otherwise keeping the focus on parents and siblings keeps the page clean."
+      },
+      {
+        question: "How should an only child phrase the siblings line?",
+        answer: "Simply write 'None (Only Child)' or omit the sibling row altogether in the RishtaMaker builder."
+      }
+    ]
+  },
+  {
+    slug: "marriage-biodata-for-it-professionals-software-engineers",
+    title: "Marriage Biodata for IT Professionals: What Should You Include? (With Sample)",
+    metaTitle: "Marriage Biodata for Software Engineer & IT Professionals | Sample",
+    metaDescription: "Building a marriage biodata for software engineer or IT roles? Learn how to present tech roles, remote work, education, income range, and work-life balance clearly.",
+    excerpt: "Avoid tech jargon that confuses parents while still showcasing your career growth. Here is the complete marriage biodata format for software engineers and IT professionals.",
+    content: `
+Software engineers, product managers, cloud architects, and data scientists make up one of the largest groups on Indian matrimonial platforms—yet many IT profiles fail to connect because they read like a LinkedIn resume packed with acronyms like *CI/CD*, *Kubernetes*, or *Full-Stack SaaS*.
+
+A strong **marriage biodata for software engineer** translates your technical success into clear, human terms that both prospective partners and their parents can immediately appreciate. You can also explore our dedicated [Engineer](/biodata-for/engineer) and [Software Developer](/biodata-for/software-developer) format pages.
+
+## What IT Professionals Should Include (and Skip)
+
+### 1. Clear Designation & Company Tier
+- **Do write**: *"Senior Software Engineer at a leading US FinTech MNC (Bengaluru)"* or *"Product Engineer at Microsoft India"*.
+- **Skip**: Internal job bands like *SDE-2 L61* or obscure tech-stack lists—non-IT families will not recognize them.
+
+### 2. Education & Alma Mater
+- Clearly state your degree, specialization, and college name (e.g., *B.Tech in Computer Science, NIT Trichy, 2019* or *M.Tech, IIIT Hyderabad*).
+
+### 3. Work Mode, Posting City & Relocation Flexibility
+Today, hybrid and remote work matter hugely to working couples:
+- Mention your current work city (e.g., *Bengaluru / Hybrid*) and whether you are open to relocating within India or abroad.
+
+### 4. Income Range (Optional & Tactful)
+- State a clean annual package range (e.g., *₹26–30 LPA*) or mention *"Compensation: Disclosed later"* if you prefer privacy on initial forwards.
+
+### 5. Life Beyond the Laptop
+Parents and matches love seeing balance—highlight hobbies like running, photography, cooking, music, or volunteering so your profile feels vibrant, not work-obsessed.
+
+## Complete Sample: Marriage Biodata for Software Engineer
+
+### Personal Details
+- **Full Name**: Karthik Subramanian
+- **Date of Birth**: 11th January 1996 (Time: 06:45 AM)
+- **Place of Birth**: Chennai, Tamil Nadu
+- **Height**: 5'10"
+- **Languages**: English, Tamil, Hindi
+- **Diet**: Vegetarian
+
+### Education & Career
+- **Education**: B.E. in Computer Science, Anna University (2018)
+- **Occupation**: Lead Software Engineer (Cloud Systems) at a Global Tech MNC
+- **Work Location**: Bengaluru (Hybrid — Open to Pune / Hyderabad)
+- **Annual Income**: ₹32 LPA
+
+### Family Background
+- **Father's Name**: Mr. V. Subramanian (Retired Chief Manager, Indian Bank)
+- **Mother's Name**: Mrs. Padma Subramanian (Homemaker)
+- **Sibling**: 1 Younger Sister (Working as UX Designer in Chennai, Unmarried)
+- **Native Place**: Thanjavur, Tamil Nadu
+
+### About Me & Partner Expectations
+- **About Me**: "Calm, curious, and family-oriented engineer who enjoys building thoughtful products during the week and exploring filter coffee spots, badminton courts, and road trips on weekends."
+- **Expectations**: "Seeking a kind, well-educated, and independent partner who values mutual respect, humor, and healthy work-life harmony."
+
+---
+
+Want a sharp, contemporary design built for tech professionals? Try [Midnight Modern](/template/modern-marriage-biodata), [Ocean Minimal](/template/ocean-wave), or [Maroon Split](/template/maroon-split) inside the [RishtaMaker Builder](/#builder).
+    `,
+    coverImage: "/images/blog/it-professionals-biodata.png",
+    date: "2026-12-06T17:06:00Z",
+    author: "RishtaMaker Team",
+    category: "Biodata Guides",
+    tags: ["marriage biodata for software engineer", "IT professional biodata", "software developer marriage biodata", "tech groom biodata"],
+    faqs: [
+      {
+        question: "Should a software engineer list programming languages in a marriage biodata?",
+        answer: "No. Families care about your job stability, role, company reputation, work city, and work-life balance rather than coding frameworks like React or Python."
+      },
+      {
+        question: "Should I mention remote or hybrid work flexibility in my IT biodata?",
+        answer: "Yes. Mentioning hybrid/remote flexibility or openness to relocating helps dual-career couples evaluate city compatibility early."
+      },
+      {
+        question: "Which RishtaMaker template looks best for IT professionals?",
+        answer: "Midnight Modern, Ocean Minimal, Maroon Split, and Teal Gold offer clean, structured layouts that showcase education and tech careers effortlessly."
+      }
+    ]
+  },
+  {
+    slug: "marriage-biodata-for-nris-format-details-tips",
+    title: "Marriage Biodata for NRIs: Format, Details and Important Tips (USA, UK, Canada, UAE)",
+    metaTitle: "NRI Marriage Biodata Format | Essential Details & Sample PDF",
+    metaDescription: "Creating an NRI marriage biodata format for USA, UK, Canada, Australia, or UAE? Learn which visa status, residency, education, and family details to include.",
+    excerpt: "Indians living abroad need extra clarity in their marriage biodata—from visa status and settlement plans to family roots in India. Use this NRI biodata format and sample.",
+    content: `
+When an Indian professional living in the US, UK, Canada, Australia, Europe, or the Gulf enters the matrimonial search, families in India—and fellow NRIs abroad—have specific questions right away. A well-structured **NRI marriage biodata format** answers those practical questions up front so conversations begin with trust and transparency.
+
+You can customize all NRI-specific fields in two minutes using the [RishtaMaker Online Builder](/#builder).
+
+## 6 Essential Details Every NRI Marriage Biodata Needs
+
+### 1. Current Country & City of Residence
+State your exact metro area (e.g., *Seattle, Washington, USA* or *Toronto, Ontario, Canada*) and how many years you have lived abroad.
+
+### 2. Visa / Immigration Status (Crucial for Clarity)
+Families often hesitate to ask directly, so stating it cleanly saves awkwardness:
+- Examples: *H-1B (I-140 Approved)*, *US Citizen*, *Canadian PR*, *UK Skilled Worker Visa*, *UAE Golden Visa*, or *Australian PR*.
+
+### 3. Both Indian & International Education
+Mention your undergraduate degree from India as well as your Master's, MBA, or PhD abroad (e.g., *B.Tech from VIT Vellore; MS in Data Science, Northeastern University, Boston*).
+
+### 4. Long-Term Settlement Plans
+Be honest about whether you plan to settle long-term abroad, stay flexible between countries, or return to India in a few years.
+
+### 5. Family Base in India & Visit Frequency
+Mention where your parents reside in India, siblings (especially if any live abroad too), and your ancestral hometown.
+
+### 6. Partner Relocation & Career Expectations
+Mention politely if you are open to a partner currently in India (willing to relocate) or already settled in your country.
+
+## Sample NRI Marriage Biodata (USA / Global Professional)
+
+### Personal Details
+- **Full Name**: Siddharth Nair
+- **Date of Birth**: 4th May 1995
+- **Height**: 5'11"
+- **Current Residence**: Austin, Texas, USA (Living in US since 2019)
+- **Visa Status**: H-1B Visa (I-140 Approved)
+- **Religion / Mother Tongue**: Hindu / Malayalam
+
+### Education & Career
+- **Education**: B.Tech (ECE), NIT Calicut; MS in Computer Engineering, UT Austin
+- **Profession**: Senior Systems Engineer at a leading Semiconductor Firm, Austin
+- **Income**: Competitive US Compensation (Shared directly with families)
+
+### Family Details (Based in India)
+- **Father's Name**: Mr. Mohan Nair (Retired Senior Executive, Kochi)
+- **Mother's Name**: Mrs. Suma Nair (Homemaker)
+- **Sister**: 1 Elder Sister (Married, Doctor settled in London, UK)
+- **Native Place**: Thrissur, Kerala
+
+### About Me & Partner Expectations
+- **About Me**: "Easy-going, culturally rooted yet globally curious person who stays closely connected with family in Kerala through frequent visits. Enjoy hiking, cooking South Indian comfort food, and tennis."
+- **Partner Expectations**: "Looking for a warm, educated, and adaptable partner—either based in the US or open to relocating from India—who values mutual respect and career growth."
+
+---
+
+Design your NRI profile effortlessly on [RishtaMaker](/#builder) and share a crisp PDF link-free across WhatsApp with families in India and abroad.
+    `,
+    coverImage: "/images/blog/nri-marriage-biodata.png",
+    date: "2026-12-06T17:05:00Z",
+    author: "RishtaMaker Team",
+    category: "Regional (India-focused)",
+    tags: ["NRI marriage biodata format", "NRI biodata sample", "USA Indian marriage biodata", "abroad marriage biodata"],
+    faqs: [
+      {
+        question: "Should an NRI include visa status in a marriage biodata?",
+        answer: "Yes. Briefly mentioning your visa or citizenship status (such as Citizen, PR, or H-1B with I-140 approved) helps families understand work rights and spousal relocation timelines clearly."
+      },
+      {
+        question: "Should an NRI mention salary in USD/GBP/CAD or omit it?",
+        answer: "Many NRIs prefer omitting exact overseas figures on initial WhatsApp forwards—because currency differences without cost-of-living context can mislead—and share compensation during family calls instead."
+      },
+      {
+        question: "What contact details should an NRI include?",
+        answer: "Include both your parents' WhatsApp/phone number in India (for local time-zone convenience) and your own email or international WhatsApp number."
+      }
+    ]
+  },
+  {
+    slug: "should-you-include-salary-and-property-details-in-marriage-biodata",
+    title: "Should You Include Salary and Property Details in Marriage Biodata? (Privacy Guide)",
+    metaTitle: "Salary Details in Marriage Biodata | What to Share & Avoid",
+    metaDescription: "Wondering whether to put salary details in marriage biodata or property assets? Learn what to disclose, how to protect your privacy, and smart phrasing options.",
+    excerpt: "Sharing financial numbers too early can feel awkward—or attract the wrong focus. Learn exactly how to handle salary and property details in your marriage biodata safely.",
+    content: `
+One of the trickiest decisions while filling out a matrimonial profile is what to do about **salary details in marriage biodata** and family property. Share too little, and some families hesitate; share exact bank balances or property addresses on a PDF forwarded across WhatsApp groups, and your financial privacy disappears overnight.
+
+Here is a balanced, practical guide to handling income and assets gracefully—without compromising safety or dignity.
+
+## Should You Include Salary in a Marriage Biodata?
+
+### When It Helps to Share an Income Bracket
+For salaried professionals (especially grooms, or dual-income urban matches), giving an **approximate bracket** sets realistic lifestyle expectations early without oversharing:
+- **Clean phrasing**: *"₹18–22 LPA"*, *"₹25 LPA+"*, or *"Well-settled in senior corporate role"*.
+- **For Government Officers**: Listing your service rank or level (e.g., *Gazetted Officer, Level 10*) communicates stability without printing exact monthly pay slips.
+
+### When It Is Completely Fine to Omit Exact Salary
+- **Working Brides**: Most girls list their degree, designation, and company/city while keeping salary optional.
+- **Business Owners & NRIs**: Business revenue fluctuates and overseas salaries vary widely by local taxes and living costs. Writing *"Established family business"* or *"Discussed during family interaction"* is completely acceptable.
+
+## Should You Mention Property or Real Estate in a Marriage Biodata?
+
+In short: **skip exact property inventories, square footage, and residential street addresses** on an initial PDF biodata.
+- Remember that WhatsApp PDFs are often forwarded across extended relatives and community groups. Printing *"2 flats in Gurgaon and 1 farmhouse"* invites unnecessary security risks and shifts attention away from character and compatibility.
+- **Better alternative**: Simply mention *"Own residence in [City]"* or *"Native Place: [Town]"*.
+
+## Smart, Respectful Alternatives to Exact Numbers
+
+If you want to keep your [RishtaMaker](/#builder) profile discreet, try these natural phrasing options in the **Annual Income** or **Background** field:
+- *"Comfortable & well-settled (details shared on request)"*
+- *"₹20 LPA+ (Senior Manager, MNC)"*
+- *"Own home in Bengaluru; ancestral roots in Jaipur"*
+
+## Protect Your Privacy Before Downloading Your PDF
+
+- Never put Aadhaar, PAN, passport details, or exact home door numbers on a marriage biodata.
+- Keep your PDF stored locally—with [RishtaMaker](/#builder), your personal and financial inputs are processed in your browser and **never stored on any server**.
+
+---
+
+Ready to create a respectful, privacy-first matrimonial profile? Edit or remove any income field in one click inside our [Free Marriage Biodata Maker](/#builder).
+    `,
+    coverImage: "/images/blog/salary-property-biodata.png",
+    date: "2026-12-06T17:04:00Z",
+    author: "RishtaMaker Team",
+    category: "Tips & Advice",
+    tags: ["salary details in marriage biodata", "property in marriage biodata", "biodata privacy tips", "income in shaadi biodata"],
+    faqs: [
+      {
+        question: "Is it mandatory to mention annual income in a marriage biodata?",
+        answer: "No, it is completely optional. You can share a broad bracket like '₹15–20 LPA', state 'Disclosed on family interaction', or remove the income field entirely in RishtaMaker."
+      },
+      {
+        question: "Should families list house ownership or ancestral property on a biodata?",
+        answer: "Mentioning 'Own residence in [City]' or your native place is sufficient. Avoid listing detailed property values or exact street addresses on a shareable PDF for privacy and safety."
+      },
+      {
+        question: "Does RishtaMaker save my salary or personal details on a database?",
+        answer: "No. RishtaMaker generates your biodata PDF directly in your browser with zero sign-up required, so your private details are never saved on our servers."
+      }
+    ]
+  },
+  {
+    slug: "digital-marriage-biodata-vs-printed-biodata-which-is-better",
+    title: "Digital Marriage Biodata vs Printed Biodata: Which Is Better in 2026?",
+    metaTitle: "Digital Marriage Biodata vs Printed Biodata | Which Is Better?",
+    metaDescription: "Comparing digital marriage biodata PDFs vs printed paper biodatas? Learn when WhatsApp PDFs win, when print still shines, and how to get both from one template.",
+    excerpt: "Over 90% of matches start on WhatsApp today—yet printed biodatas still hold charm during family visits. Compare digital vs printed biodatas and see how to use both.",
+    content: `
+Not long ago, families carried neatly typed folders of printed biodatas when visiting relatives. Today, almost every introduction starts with a **digital marriage biodata** forwarded in seconds over WhatsApp or email. So which format is truly better—digital or printed?
+
+The answer lies in understanding how families actually review profiles at each stage of matchmaking.
+
+## Why Digital Marriage Biodata (PDF) Wins for Initial Introductions
+
+- **Instant Mobile Readability**: Parents, aunts, uncles, and matches read proposals primarily on smartphones. A locked-layout PDF scales crisply without needing horizontal scrolling.
+- **Zero Formatting Breakage**: Unlike Word .doc files that scramble fonts on iPhone vs Android, a [marriage biodata PDF](/marriage-biodata-pdf) looks identical on every screen.
+- **Easy & Free Updates**: Changed jobs, moved cities, or want a newer photo? Update it in 60 seconds inside [RishtaMaker](/#builder) and export a fresh file without reprinting 20 copies.
+- **Tamper-Resistant Sharing**: A PDF cannot be casually edited when forwarded between relatives.
+
+## When a Printed Biodata Still Makes a Thoughtful Impression
+
+Even in a digital-first world, a **printed biodata** shines in a few special moments:
+- **First In-Person Family Visits**: Handing elders a crisp printed copy on thick ivory or matte paper feels warm, respectful, and easy for older eyes to read without squinting at a phone screen.
+- **Community Matchmaking Melas & Temple Pandits**: Many traditional community gatherings and astrologers still prefer physical A4 sheets for quick reference and Kundli notes.
+
+## Digital PDF vs Printed Biodata: Quick Comparison
+
+- **Speed of Sharing**: Digital PDF wins (instant on WhatsApp & email).
+- **Cost & Revisions**: Digital PDF is completely free to update and resend anytime.
+- **Elder Comfort During Home Visits**: Printed A4 copy wins when placed neatly on the living room table.
+- **Privacy Control**: Both require care—omit exact street addresses until families agree to meet.
+
+## The Smart Strategy: One Print-Ready PDF That Works Everywhere
+
+You do not have to design two separate documents. Every standard template on [RishtaMaker](/templates)—including [Royal Maroon](/template/hindu-biodata-template), [Golden Floral](/template/floral-cream), [Sacred Classic](/template/simple-biodata-format), and [Ocean Minimal](/template/ocean-wave)—is built at high-resolution A4 proportions.
+
+That means the exact same PDF you share on WhatsApp today can be printed cleanly at any home printer or local print shop tomorrow.
+
+---
+
+Create your dual-purpose digital & print-ready biodata right now in the [RishtaMaker Builder](/#builder).
+    `,
+    coverImage: "/images/blog/digital-vs-printed-biodata.png",
+    date: "2026-12-06T17:03:00Z",
+    author: "RishtaMaker Team",
+    category: "Tools & Comparisons",
+    tags: ["digital marriage biodata", "printed marriage biodata", "whatsapp biodata pdf", "marriage biodata pdf"],
+    faqs: [
+      {
+        question: "Why is a PDF better than an image or Word file for a digital marriage biodata?",
+        answer: "PDF preserves crisp text, exact margins, and portrait quality across Android, iPhone, and desktop without compression blur (unlike compressed JPGs) or shifted tables (unlike Word docs)."
+      },
+      {
+        question: "Can I print the PDF downloaded from RishtaMaker?",
+        answer: "Yes. RishtaMaker exports high-resolution, A4-proportioned PDFs that look sharp both on smartphone screens and when printed on standard or textured paper."
+      },
+      {
+        question: "What paper GSM is best if I print my marriage biodata?",
+        answer: "If printing for a family visit, 120–170 GSM matte or light-ivory paper gives a refined, substantial feel without jamming regular printers."
+      }
+    ]
+  },
+  {
+    slug: "best-photo-ideas-for-marriage-biodata-poses-dress-background",
+    title: "Best Photo Ideas for Marriage Biodata: Poses, Dress, Lighting & Background Tips",
+    metaTitle: "Best Photo for Marriage Biodata | Poses, Dress & Background Tips",
+    metaDescription: "Choosing the best photo for marriage biodata? Get practical tips on poses, outfits for boys and girls, natural lighting, clean backgrounds, and mistakes to avoid.",
+    excerpt: "Your photograph is the first thing families notice on your marriage biodata. Follow these easy pose, outfit, lighting, and background rules to look warm and confident.",
+    content: `
+Even the most impressive qualifications can be overshadowed by a dark selfie or a cropped wedding group photo. Choosing the **best photo for marriage biodata** is one of the highest-impact upgrades you can make—because a warm, genuine portrait creates instant comfort before anyone reads a single line.
+
+You do not need an expensive studio shoot. With a phone camera and good daylight, anyone can capture a graceful portrait ready to upload into [RishtaMaker](/#builder).
+
+## 1. Best Poses & Framing for a Biodata Portrait
+
+- **Head-and-Shoulders or Half-Length Framing**: Keep your face centered with comfortable space above your head so circular or rounded biodata photo frames crop cleanly.
+- **Natural, Relaxed Smile**: A gentle closed-mouth or soft open smile looks far warmer and more approachable than a stiff passport-photo expression.
+- **Slight Angle, Eyes on the Lens**: Stand slightly angled toward the camera and look straight into the lens for an open, confident feel.
+
+## 2. What to Wear (Outfit Ideas for Boys & Girls)
+
+### For Boys / Grooms
+- **Smart Formal / Semi-Formal**: A crisp pastel or solid button-down shirt, neat blazer, or classic bandhgala/kurta looks sharp and timeless.
+- **Avoid**: Graphic t-shirts, gym vests, or oversized hoodies.
+
+### For Girls / Brides
+- **Graceful Ethnic or Smart Casual**: A neat saree, pastel salwar-kurta, anarkali, or clean formal blazer/blouse photographs beautifully.
+- **Colors That Shine**: Soft maroon, sage green, ivory, mustard, pastel pink, and navy blue flatter almost every template palette on [RishtaMaker](/templates).
+
+## 3. Lighting & Background Rules
+
+- **Golden Hour or Soft Window Light**: Face a bright window or step onto a shaded balcony 1–2 hours before sunset for flattering, even skin tones with zero harsh shadows.
+- **Clean, Uncluttered Backgrounds**: Choose a neutral wall, soft outdoor greenery with gentle blur, or a tidy living room corner. Avoid messy bedrooms, restaurant crowds, or parked cars behind you.
+
+## 4. 5 Photo Mistakes That Hurt First Impressions
+
+- Heavy Instagram/Snapchat filters that alter natural skin tone
+- Sunglasses, caps, or sideways mirror selfies
+- Cropped photos where someone else's shoulder or hand is still visible
+- Old photos from 5+ years ago that no longer look like you today
+- Low-light flash photos with red-eye or harsh glare
+
+---
+
+Got a clear, smiling photo ready on your phone? Upload it in one tap inside our [Free Biodata Builder](/#builder) and preview how cleanly it fits into [Golden Floral](/template/floral-cream), [Royal Maroon](/template/hindu-biodata-template), or [Ocean Minimal](/template/ocean-wave).
+    `,
+    coverImage: "/images/blog/best-photo-marriage-biodata.png",
+    date: "2026-12-06T17:02:00Z",
+    author: "RishtaMaker Team",
+    category: "Tips & Advice",
+    tags: ["best photo for marriage biodata", "marriage biodata photo ideas", "groom photo for biodata", "bride photo for biodata"],
+    faqs: [
+      {
+        question: "Should a marriage biodata photo be traditional or western wear?",
+        answer: "Both work well as long as the outfit is neat and respectful. Many candidates use one smart-casual or traditional portrait on the biodata itself and keep an alternate style ready if families ask for more photos."
+      },
+      {
+        question: "Can I use a passport-size photo in my marriage biodata?",
+        answer: "A passport photo often looks overly rigid and serious. A well-lit, naturally smiling portrait taken on a phone in daylight feels much warmer and more inviting."
+      },
+      {
+        question: "What photo crop works best on RishtaMaker templates?",
+        answer: "Upload a clear portrait where your head and shoulders are centered with a bit of breathing space around your face—RishtaMaker automatically fits it neatly into your chosen template frame."
+      }
+    ]
+  },
+  {
+    slug: "how-to-write-partner-preferences-without-sounding-demanding",
+    title: "How to Write Partner Preferences in Marriage Biodata Without Sounding Demanding",
+    metaTitle: "Partner Preference in Marriage Biodata | Polite Examples & Guide",
+    metaDescription: "Learn how to write partner preference in marriage biodata warmly and respectfully—covering education, profession, lifestyle, and values without sounding rigid.",
+    excerpt: "Your partner expectations section sets the emotional tone of your entire biodata. Here is how to express what truly matters in education, career, and values with warmth.",
+    content: `
+Too often, a great biodata ends on an unintentionally harsh note: a bulleted list of rigid demands reading *"Must be 5'8+, must earn X, must live in Y, no compromises."* Even when a family means well, strict checklists make thoughtful prospects hesitate before reaching out.
+
+Learning how to write **partner preference in marriage biodata** with grace, clarity, and warmth invites genuine compatibility—and helps the right people feel welcomed rather than judged.
+
+## The Golden Rule: Focus on Values & Compatibility, Not Rigid Rules
+
+Instead of writing what you want to *exclude*, describe the kind of partnership you hope to *build*.
+- **Rigid phrasing**: *"Looking for a fair, tall, high-earning engineer only."*
+- **Warm, attractive phrasing**: *"Looking for a well-educated, grounded, and caring partner who values family warmth, open communication, and mutual career growth."*
+
+Notice how the second version still communicates high standards (educated, grounded, career-minded) while feeling mature and inviting.
+
+## What to Cover in 2–4 Polite Sentences
+
+- **Education & Mindset**: Similar intellectual curiosity, progressive outlook, or respect for cultural traditions.
+- **Profession / Lifestyle**: Openness to working partners or preference for a healthy work-life balance, vegetarian diet, or non-smoking habits (stated gently).
+- **Location / Flexibility**: Preferred cities or openness to relocating together.
+
+## 6 Copy-Paste Partner Preference Examples
+
+### 1. Balanced & Modern (For Boys)
+> "Seeking an educated, kind-hearted, and family-oriented partner who balances career aspirations with warm family relationships. Someone with a positive outlook who values friendship, respect, and growing together."
+
+### 2. Supportive & Progressive (For Girls)
+> "Looking for a well-educated, understanding, and grounded life partner who respects mutual ambitions and family values. Someone based in a metro city—or open to relocating—with a cheerful and progressive mindset would be a great match."
+
+### 3. For NRIs / Globally Mobile Professionals
+> "Hoping to meet a warm, adaptable, and well-educated partner settled in the US/Canada or open to relocating from India, who cherishes cultural roots alongside modern life."
+
+### 4. Traditional & Family-Centered
+> "Looking for a cultured, respectful, and soft-spoken life partner from a close-knit family who values traditions, hospitality, and lifelong companionship."
+
+### 5. Lifestyle-Specific (Vegetarian / Teetotaler)
+> "Seeking a simple, health-conscious, vegetarian, and non-smoking partner who enjoys quiet family moments, travel, and meaningful conversation."
+
+### 6. Short 1-Line Preference (For Minimal Templates)
+> "A compassionate, well-educated partner who values honesty, family bonds, and mutual support."
+
+## 3 Words to Avoid in Partner Expectations
+- **"Must / Strictly / Only"** — Soften with *"Preferably"* or *"Someone who..."*.
+- **Appearance Demands** — Avoid superficial height/complexion ultimatums; let compatibility lead.
+- **Negatives** — Focus on what you welcome, not a list of complaints.
+
+---
+
+Ready to pair a warm partner preference block with a design that feels truly yours? Try our [Free Marriage Biodata Maker](/#builder) or browse [boy](/biodata-for-boy) and [girl](/biodata-for-girl) templates today.
+    `,
+    coverImage: "/images/blog/partner-preferences-biodata.png",
+    date: "2026-12-06T17:01:00Z",
+    author: "RishtaMaker Team",
+    category: "Tips & Advice",
+    tags: ["partner preference in marriage biodata", "partner expectations biodata", "how to write expectations in biodata", "matrimonial expectations"],
+    faqs: [
+      {
+        question: "How long should the partner preferences section be in a marriage biodata?",
+        answer: "Keep it concise—2 to 3 polite sentences (around 30 to 55 words) focusing on shared values, education, lifestyle, and city preferences."
+      },
+      {
+        question: "How can I mention vegetarian or non-smoking preferences politely?",
+        answer: "State it naturally as part of lifestyle alignment, such as 'Seeking a simple, vegetarian, non-smoking partner who values healthy living and family warmth.'"
+      },
+      {
+        question: "Should I leave partner preferences blank or always write something?",
+        answer: "Writing 2 warm sentences is far better than leaving it blank—it shows thoughtfulness, emotional maturity, and clarity about the kind of partnership you hope to build."
+      }
+    ]
   }
 ];
 
 export function getAllPosts(): BlogPost[] {
-  return BLOG_POSTS.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+  return [...BLOG_POSTS].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

@@ -22,15 +22,15 @@ export default function ModernMarriageBiodataTemplatePage() {
       {
         title: "The Shift Towards Modern Matrimonial Profile Layouts",
         text: [
-          <>Matrimonial expectations have evolved, and so has the way profiles are presented. Today, a **modern marriage biodata template** is highly preferred by young working professionals, software engineers, doctors, and entrepreneurs. Unlike cluttered traditional layouts, a modern template prioritizes clean typography, ample whitespace, and structured columns to make scanning details quick and easy.</>,
-          <>Most biodatas are now read on mobile screens via WhatsApp. A **modern shaadi biodata** design is optimized for smartphone dimensions, ensuring that parents and matches do not have to pinch-zoom to read your educational credentials or job role. You can view our range of contemporary minimalist layouts in our <Link href="/templates" className="text-[#b11e24] hover:underline">templates gallery</Link>.</>,
+          <>Matrimonial expectations have evolved, and so has the way profiles are presented. Today, a <strong>modern marriage biodata template</strong> is highly preferred by young working professionals, software engineers, doctors, and entrepreneurs. Unlike cluttered traditional layouts, a modern template prioritizes clean typography, ample whitespace, and structured columns to make scanning details quick and easy.</>,
+          <>Most biodatas are now read on mobile screens via WhatsApp. A <strong>modern shaadi biodata</strong> design is optimized for smartphone dimensions, ensuring that parents and matches do not have to pinch-zoom to read your educational credentials or job role. You can view our range of contemporary minimalist layouts in our <Link href="/templates" className="text-[#b11e24] hover:underline">templates gallery</Link>.</>,
           <>Choosing a modern layout shows that you are professional, organized, and have put careful thought into how you present yourself to potential matches.</>
         ],
       },
       {
         title: "Key Features of a Sleek Biodata for Marriage",
         text: [
-          <>A professional **modern matrimonial profile** should include specific design highlights:</>,
+          <>A professional <strong>modern matrimonial profile</strong> should include specific design highlights:</>,
           <><strong>1. Minimalist Border Designs:</strong> Replaces heavy floral borders with clean slate, teal, or neutral tones that look professional and contemporary.</>,
           <><strong>2. Structured Columns:</strong> Splits personal details, career info, and family background into clear side-by-side or stacked columns for easy reading.</>,
           <><strong>3. Modern Typographic Hierarchy:</strong> Uses elegant sans-serif and display fonts to highlight your name and subheadings, making the document visually appealing. Read our <Link href="/marriage-biodata-format" className="text-[#b11e24] hover:underline">marriage biodata format guide</Link> for layout best practices.</>
@@ -47,9 +47,9 @@ export default function ModernMarriageBiodataTemplatePage() {
         title: "Why Use Our Free Online Builder Over Word Templates?",
         text: [
           <>Creating a modern layout in Word can be frustrating because margins shift and images break alignment easily. Our online builder automatically handles the formatting:</>,
-          <>- **Responsive Editing:** Edit text on your phone and see updates instantly on our live preview canvas.</>,
-          <>- **No Sign-Up Required:** We respect your privacy. Build and download your profile without registering or sharing your email address.</>,
-          <>- **Instant PDF Export:** Download a crisp, print-ready PDF that looks perfect on all screens. Refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF download</Link> page for tips.</>
+          <>• <strong>Responsive Editing:</strong> Edit text on your phone and see updates instantly on our live preview canvas.</>,
+          <>• <strong>No Sign-Up Required:</strong> We respect your privacy. Build and download your profile without registering or sharing your email address.</>,
+          <>• <strong>Instant PDF Export:</strong> Download a crisp, print-ready PDF that looks perfect on all screens. Refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF download</Link> page for tips.</>
         ],
       },
     ],

@@ -22,7 +22,7 @@ export default function ElegantMarriageBiodataDesignPage() {
       {
         title: "The Importance of an Elegant Matrimonial Design",
         text: [
-          <>Your matrimonial profile is a reflection of your personality and family heritage. An **elegant marriage biodata design** balances classic details with clean presentation, ensuring your details are easy to read and visually impressive. In competitive matchmaking, a beautifully arranged layout helps you stand out immediately, conveying care, seriousness, and maturity.</>,
+          <>Your matrimonial profile is a reflection of your personality and family heritage. An <strong>elegant marriage biodata design</strong> balances classic details with clean presentation, ensuring your details are easy to read and visually impressive. In competitive matchmaking, a beautifully arranged layout helps you stand out immediately, conveying care, seriousness, and maturity.</>,
           <>Traditional designs, like our gold-patterned 'Golden Vintage' or delicate floral border 'Golden Floral', are highly popular because they blend cultural respect with modern spacing. You can browse our wide range of aesthetic templates in our <Link href="/templates" className="text-[#b11e24] hover:underline">designs gallery</Link>.</>,
           <>Using a neat, balanced layout ensures that your family profile, educational background, and contact details look structured and professional when shared or printed.</>
         ],
@@ -30,7 +30,7 @@ export default function ElegantMarriageBiodataDesignPage() {
       {
         title: "Key Features of a Beautiful Matrimonial Template",
         text: [
-          <>An **elegant matrimonial profile** should include specific design qualities:</>,
+          <>An <strong>elegant matrimonial profile</strong> should include specific design qualities:</>,
           <><strong>1. Curated Color Palettes:</strong> Soft maroon, cream, rose pink, or teal gold accents that look sophisticated without being distracting.</>,
           <><strong>2. Classic Borders & Motifs:</strong> Intricate corners, border frames, or religious motifs (like Ganesha or Khanda) that honor family traditions.</>,
           <><strong>3. Clear Section Spacing:</strong> Ample padding between sections like personal details, career credentials, and family background to prioritize readability. Refer to our <Link href="/marriage-biodata-format" className="text-[#b11e24] hover:underline">marriage biodata format guide</Link> for styling tips.</>
@@ -47,10 +47,10 @@ export default function ElegantMarriageBiodataDesignPage() {
         title: "Benefits of Our Free Online Design Exporter",
         text: [
           <>Struggling with margins and alignment in MS Word can lead to messy formatting. Our online builder automatically handles the formatting for you:</>,
-          <>- **Responsive Editing:** Edit text on your phone and see updates instantly on our live preview canvas.</>,
-          <>- **No Sign-Up Required:** We prioritize your privacy. Build and download your profile without registering or sharing your email address.</>,
-          <>- **Locked Layout Margins:** All templates fit standard details perfectly onto a single A4 page, preventing formatting issues.</>,
-          <>- **Print-Ready PDF:** Get a clean vector PDF optimized for fast digital sharing and high-quality printing. Refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF</Link> page for specific download tips.</>
+          <>• <strong>Responsive Editing:</strong> Edit text on your phone and see updates instantly on our live preview canvas.</>,
+          <>• <strong>No Sign-Up Required:</strong> We prioritize your privacy. Build and download your profile without registering or sharing your email address.</>,
+          <>• <strong>Locked Layout Margins:</strong> All templates fit standard details perfectly onto a single A4 page, preventing formatting issues.</>,
+          <>• <strong>Print-Ready PDF:</strong> Get a clean vector PDF optimized for fast digital sharing and high-quality printing. Refer to our <Link href="/marriage-biodata-pdf" className="text-[#b11e24] hover:underline">marriage biodata PDF</Link> page for specific download tips.</>
         ],
       },
     ],
