@@ -1,4 +1,4 @@
-export const GA_MEASUREMENT_ID = "G-J76K8FCSK3";
+export const GA_MEASUREMENT_ID = "G-28T8525JCG";
 
 declare global {
   interface Window {
