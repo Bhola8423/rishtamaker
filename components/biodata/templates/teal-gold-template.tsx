@@ -38,9 +38,9 @@ export function TealGoldTemplate({ data }: BiodataTemplateProps) {
             initialsClassName="flex h-[175px] w-[135px] items-center justify-center bg-[#113a47]/80 text-4xl font-sans text-[#e6d59b] font-bold uppercase border-[2.5px] border-[#e6d59b] flex-shrink-0"
           />
           <div className="flex flex-col pt-4 mt-10">
-            <h1 className="text-[1.7rem] font-bold text-[#e6d59b] tracking-wide mb-2 drop-shadow-md leading-tight">
+            <p className="text-[1.7rem] font-bold text-[#e6d59b] tracking-wide mb-2 drop-shadow-md leading-tight">
               {data.fullName}
-            </h1>
+            </p>
             {topFields?.map((f: any) => (
               <div key={f.id} className="text-[#e6d59b] text-[0.95rem] mb-1 font-medium tracking-wide">
                 {f.label}: <span className="font-normal opacity-90">{f.value}</span>

@@ -151,7 +151,7 @@ export function SeoLandingPage({ hero, seoContent, faqs, gender, breadcrumbItems
            <div className="grid gap-6">
               {faqs.map((faq, i) => (
                 <div key={i} className="p-8 rounded-[2.5rem] bg-slate-50 border border-slate-100 transition-all hover:bg-white hover:shadow-xl hover:border-red-100">
-                  <h4 className="text-xl font-bold text-slate-900 mb-4">{faq.q}</h4>
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">{faq.q}</h3>
                   <p className="text-slate-600 leading-relaxed">{faq.a}</p>
                 </div>
               ))}

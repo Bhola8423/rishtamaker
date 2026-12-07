@@ -58,9 +58,9 @@ export function FloralCreamTemplate({ data }: BiodataTemplateProps) {
           {data.sections.map((section, index) => (
             <section key={section.id} className="flex flex-col items-start w-full">
 
-              <h3 className="font-serif text-[1.2rem] font-bold text-black bg-[#fba2ee] px-4 py-1.5 mb-6 tracking-wide shadow-sm border border-black/10">
+              <p className="font-serif text-[1.2rem] font-bold text-black bg-[#fba2ee] px-4 py-1.5 mb-6 tracking-wide shadow-sm border border-black/10">
                 {section.title}
-              </h3>
+              </p>
 
               {/* Lock first section narrower so the floated image avoids overlapping text */}
               <div className={`w-full ${index === 0 ? 'max-w-[340px]' : 'max-w-[480px]'}`}>

@@ -25,9 +25,9 @@ export function ElegantHeritageTemplate({ data }: BiodataTemplateProps) {
           {data.sections.map((section, index) => (
             <section key={section.id} className="flex flex-col w-full">
 
-              <h3 className="text-[1.15rem] font-bold text-[#8b5e34] uppercase tracking-wide mb-6 text-center drop-shadow-sm">
+              <p className="text-[1.15rem] font-bold text-[#8b5e34] uppercase tracking-wide mb-6 text-center drop-shadow-sm">
                 {section.title}
-              </h3>
+              </p>
 
               <div className={`w-full ${index === 0 ? 'max-w-[340px]' : 'max-w-[460px] ml-12'}`}>
                 {section.fields.map((field) => (

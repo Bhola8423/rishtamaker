@@ -57,7 +57,7 @@ export function SiteFooter() {
                 className="h-11 w-11 object-contain transition-transform hover:scale-105"
               />
             </Link>
-            <p className="text-sm text-slate-400 leading-relaxed">
+            <p className="text-sm text-slate-300 leading-relaxed">
               Create beautiful, professional marriage biodata online for free. Choose from modern templates and download as PDF.
             </p>
             <div className="flex items-center space-x-4 mt-2">
@@ -65,7 +65,7 @@ export function SiteFooter() {
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-slate-500 hover:text-[#D7A347] transition-colors"
+                  className="text-slate-300 hover:text-[#D7A347] transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -78,7 +78,7 @@ export function SiteFooter() {
 
           {/* Column 2: Product */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-[#D7A347] mb-4">Product</h3>
+            <h2 className="text-sm font-semibold uppercase tracking-wider text-[#D7A347] mb-4">Product</h2>
             <ul className="space-y-3 text-sm">
               <li><Link href="/#builder" className="hover:text-white transition-colors">Create Biodata</Link></li>
               <li><Link href="/templates" className="hover:text-white transition-colors">Templates</Link></li>
@@ -89,7 +89,7 @@ export function SiteFooter() {
 
           {/* Column 3: Categories */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-[#D7A347] mb-4">Categories</h3>
+            <h2 className="text-sm font-semibold uppercase tracking-wider text-[#D7A347] mb-4">Categories</h2>
             <ul className="space-y-3 text-sm">
               <li><Link href="/biodata-for-boy" className="hover:text-white transition-colors">Biodata for Boy</Link></li>
               <li><Link href="/biodata-for-girl" className="hover:text-white transition-colors">Biodata for Girl</Link></li>
@@ -100,7 +100,7 @@ export function SiteFooter() {
 
           {/* Column 4: Support & Legal */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-[#D7A347] mb-4">Support & Legal</h3>
+            <h2 className="text-sm font-semibold uppercase tracking-wider text-[#D7A347] mb-4">Support & Legal</h2>
             <ul className="space-y-3 text-sm">
               <li><Link href="/blog" className="hover:text-white transition-colors">Blog</Link></li>
               <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
@@ -114,8 +114,8 @@ export function SiteFooter() {
         
         {/* Popular Searches / Keyword Section for SEO */}
         <div className="border-t border-slate-800 mt-12 pt-8">
-          <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 mb-6 text-center lg:text-left">Popular Matrimonial Searches</h3>
-          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-xs text-slate-500">
+          <h2 className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-300 mb-6 text-center lg:text-left">Popular Matrimonial Searches</h2>
+          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-xs text-slate-300">
             <Link href="/" className="hover:text-[#D7A347] transition-colors">Marriage Biodata</Link>
             <Link href="/marriage-biodata-format" className="hover:text-[#D7A347] transition-colors">Marriage Biodata Format</Link>
             <Link href="/biodata-for-marriage" className="hover:text-[#D7A347] transition-colors">Biodata for Marriage</Link>
@@ -127,7 +127,7 @@ export function SiteFooter() {
             <Link href="/biodata-for-marriage" className="hover:text-[#D7A347] transition-colors">Bio data for Marriage</Link>
             <Link href="/marriage-biodata-format" className="hover:text-[#D7A347] transition-colors">Marriage CV Format</Link>
           </div>
-          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-xs text-slate-500 mt-4">
+          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-xs text-slate-300 mt-4">
             <Link href="/marriage-biodata-template" className="hover:text-[#D7A347] transition-colors">Marriage Biodata Template</Link>
             <Link href="/#builder" className="hover:text-[#D7A347] transition-colors">Marriage Biodata Maker</Link>
             <Link href="/templates" className="hover:text-[#D7A347] transition-colors">Free Marriage Biodata Template</Link>
@@ -144,10 +144,10 @@ export function SiteFooter() {
 
         {/* Bottom Bar */}
         <div className="border-t border-slate-800 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-slate-500 text-center md:text-left">
+          <p className="text-xs text-slate-300 text-center md:text-left">
             &copy; {new Date().getFullYear()} {siteContent.brand.name}. Made with precision for beautiful matching.
           </p>
-          <div className="flex gap-6 text-xs text-slate-500">
+          <div className="flex gap-6 text-xs text-slate-300">
             <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
             <Link href="/terms-and-conditions" className="hover:text-white transition-colors">Terms</Link>
             <Link href="/sitemap.xml" className="hover:text-white transition-colors">Sitemap</Link>

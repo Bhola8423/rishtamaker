@@ -72,9 +72,9 @@ export function ModernDarkTemplate({ data }: BiodataTemplateProps) {
 
           {data.sections.map((section, index) => (
             <section key={section.id} className="flex flex-col">
-              <h3 className="font-serif text-[1.6rem] font-bold text-[#e1a243] mb-4 tracking-wide shadow-black drop-shadow-sm">
+              <p className="font-serif text-[1.6rem] font-bold text-[#e1a243] mb-4 tracking-wide shadow-black drop-shadow-sm">
                 {section.title}
-              </h3>
+              </p>
 
               {/* Force first section to mathematically dodge the absolute profile picture */}
               <div className={`w-full ${index === 0 ? 'max-w-[340px]' : 'max-w-[480px]'}`}>

@@ -49,14 +49,14 @@ export function ClassicMaroonTemplate({ data }: BiodataTemplateProps) {
           {data.sections.map((section, index) => (
             <section key={section.id} className="flex flex-col items-start w-full">
 
-              <h3 className="font-serif text-[1.2rem] font-bold text-black bg-[#fdce6c] px-4 py-1.5 mb-5 tracking-wide shadow-sm">
+              <p className="font-serif text-[1.2rem] font-bold text-black bg-[#fdce6c] px-4 py-1.5 mb-5 tracking-wide shadow-sm">
                 {section.title}
-              </h3>
+              </p>
 
               <div className={`w-full ${index === 0 ? 'max-w-[350px]' : 'max-w-[480px]'}`}>
                 {section.fields.map((field) => (
                   <div key={field.id} className="grid grid-cols-[190px_300px] gap-x-2 py-[3px] items-start">
-                    <div className="text-[1.0rem] text-[#b06f15] font-bold tracking-wide text-left pr-1 whitespace-nowrap">{field.label}</div>
+                    <div className="text-[1.0rem] text-[#925808] font-bold tracking-wide text-left pr-1 whitespace-nowrap">{field.label}</div>
                     <div className="text-[1.05rem] text-[#1a1a1a] font-medium tracking-wide text-left break-words">{field.value}</div>
                   </div>
                 ))}

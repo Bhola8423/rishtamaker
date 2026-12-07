@@ -351,17 +351,17 @@ export function BiodataFormBuilder() {
       <div className="relative overflow-hidden bg-[#2a050c] px-6 py-12 sm:py-16 sm:px-12 rounded-t-[2.5rem] lg:rounded-t-[3.5rem]">
         {/* Animated Background for Builder Header */}
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(177,30,36,0.15),_transparent_60%)]" />
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-[0.08]" />
+        <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:16px_16px] opacity-30 pointer-events-none" />
 
         <div className="relative mb-12 text-center flex flex-col items-center z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 mb-6 backdrop-blur-md">
             <Sparkles className="w-4 h-4 text-[#fcd071]" />
-            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-white/70">Professional Builder</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-white/80">Professional Builder</span>
           </div>
           <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight mb-4 font-[family-name:var(--font-display)]">
-            Design Your <span className="text-[#b11e24] italic">Perfect Impression</span>
+            Design Your <span className="text-[#ff757a] italic">Perfect Impression</span>
           </h2>
-          <p className="text-slate-400 max-w-2xl text-lg font-medium leading-relaxed">
+          <p className="text-slate-300 max-w-2xl text-lg font-medium leading-relaxed">
             From traditional elegance to modern sophistication, choose the format that reflects your true personality.
           </p>
 
@@ -428,6 +428,9 @@ export function BiodataFormBuilder() {
                     <div className="flex items-center gap-3 flex-1">
                       <div className="w-1.5 h-6 bg-[#b11e24]/20 rounded-full" />
                       <input
+                        id={`section-title-${section.id}`}
+                        name={`section-title-${section.id}`}
+                        aria-label={`Section title ${sIdx + 1}`}
                         suppressHydrationWarning
                         value={section.title}
                         onChange={(event) => updateSectionTitle(section.id, event.target.value)}
@@ -440,7 +443,7 @@ export function BiodataFormBuilder() {
                         suppressHydrationWarning
                         type="button"
                         onClick={() => addField(section.id)}
-                        className="flex items-center gap-2 rounded-full bg-slate-50 px-4 py-2 text-xs font-bold text-slate-600 transition hover:bg-slate-100 hover:text-[#b11e24]"
+                        className="flex items-center gap-2 rounded-full bg-slate-50 px-4 py-2 text-xs font-bold text-slate-600 transition hover:bg-slate-100 hover:text-[#b11e24] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b11e24]"
                       >
                         <PlusCircle className="h-4 w-4" />
                         Add Field
@@ -449,8 +452,9 @@ export function BiodataFormBuilder() {
                         <button
                           suppressHydrationWarning
                           type="button"
+                          aria-label={`Remove ${section.title || "section"}`}
                           onClick={() => removeSection(section.id)}
-                          className="flex items-center justify-center rounded-full bg-red-50 p-2 text-red-500 transition hover:bg-red-500 hover:text-white"
+                          className="flex items-center justify-center rounded-full bg-red-50 p-2 text-red-600 transition hover:bg-red-500 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b11e24]"
                         >
                           <Trash2 className="h-4 w-4" />
                         </button>
@@ -463,6 +467,9 @@ export function BiodataFormBuilder() {
                       <div key={field.id} className="flex items-center gap-3 group/field animate-in fade-in duration-300">
                         <div className="relative flex-1 flex items-center gap-3">
                           <input
+                            id={`field-label-${section.id}-${field.id}`}
+                            name={`field-label-${section.id}-${field.id}`}
+                            aria-label={`${section.title || "Section"} field label ${fIdx + 1}`}
                             suppressHydrationWarning
                             value={field.label}
                             onChange={(event) => updateField(section.id, field.id, "label", event.target.value)}
@@ -471,6 +478,9 @@ export function BiodataFormBuilder() {
                             placeholder="Label (e.g. Height)"
                           />
                           <input
+                            id={`field-value-${section.id}-${field.id}`}
+                            name={`field-value-${section.id}-${field.id}`}
+                            aria-label={field.label || `${section.title || "Section"} field value ${fIdx + 1}`}
                             suppressHydrationWarning
                             value={field.value}
                             onChange={(event) => updateField(section.id, field.id, "value", event.target.value)}
@@ -482,9 +492,10 @@ export function BiodataFormBuilder() {
                         <button
                           suppressHydrationWarning
                           type="button"
+                          aria-label={`Remove ${field.label || "field"}`}
                           onClick={() => removeField(section.id, field.id)}
                           disabled={section.fields.length === 1}
-                          className="flex shrink-0 items-center justify-center rounded-xl border border-slate-100 p-2.5 text-slate-300 transition-all hover:border-red-200 hover:text-red-500 hover:bg-red-50 disabled:opacity-0"
+                          className="flex shrink-0 items-center justify-center rounded-xl border border-slate-100 p-2.5 text-slate-500 transition-all hover:border-red-200 hover:text-red-600 hover:bg-red-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b11e24] disabled:opacity-0 disabled:pointer-events-none"
                         >
                           <Trash2 className="h-4 w-4" />
                         </button>
@@ -601,8 +612,9 @@ export function BiodataFormBuilder() {
 
             <button
               type="button"
+              aria-label="Close template gallery"
               onClick={() => setIsGalleryOpen(false)}
-              className="absolute top-6 right-6 sm:top-8 sm:right-8 p-2.5 rounded-full bg-white/10 text-white hover:bg-white/20 hover:scale-105 transition-all z-10 cursor-pointer"
+              className="absolute top-6 right-6 sm:top-8 sm:right-8 p-2.5 rounded-full bg-white/10 text-white hover:bg-white/20 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-all z-10 cursor-pointer"
             >
               <X className="w-7 h-7" />
             </button>
@@ -632,8 +644,10 @@ export function BiodataFormBuilder() {
           <div className="absolute inset-0 bg-black/70 backdrop-blur-sm" onClick={() => setIsDownloadModalOpen(false)} />
           <div className="relative bg-white rounded-[2rem] shadow-2xl p-6 sm:p-8 w-full max-w-lg lg:max-w-[900px] flex flex-col lg:flex-row gap-8 lg:gap-10 animate-in zoom-in-[0.98] duration-300">
             <button
+              type="button"
+              aria-label="Close download dialog"
               onClick={() => setIsDownloadModalOpen(false)}
-              className="absolute top-5 right-5 p-2 rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-800 transition cursor-pointer z-10"
+              className="absolute top-5 right-5 p-2 rounded-full text-slate-600 hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b11e24] transition cursor-pointer z-10"
             >
               <X className="w-6 h-6" />
             </button>

@@ -59,19 +59,22 @@ export function NavigationSidebar({ children }: { children: React.ReactNode }) {
         className={`fixed inset-y-0 right-0 z-[110] w-full max-w-sm bg-white shadow-2xl transition-transform duration-300 ease-in-out transform ${isOpen ? 'translate-x-0' : 'translate-x-full'} flex flex-col`}
       >
         <div className="flex items-center justify-between p-6 border-b border-slate-100">
-          <Link href="/" className="flex items-center gap-3" onClick={() => setIsOpen(false)}>
-            <Image
-              src="/images/main_logo.png"
-              alt="RishtaMaker"
-              width={200}
-              height={48}
-              className="h-12 w-auto object-contain"
-            />
+          <Link href="/" aria-label="RishtaMaker Home" className="flex items-center gap-3" onClick={() => setIsOpen(false)}>
+            {isOpen && (
+              <Image
+                src="/images/main_logo.webp"
+                alt="RishtaMaker"
+                width={200}
+                height={48}
+                className="h-12 w-auto object-contain"
+              />
+            )}
           </Link>
           <button 
             type="button" 
+            aria-label="Close navigation menu"
             onClick={() => setIsOpen(false)}
-            className="p-2 rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-800 transition cursor-pointer"
+            className="p-2 rounded-full text-slate-600 hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b11e24] transition cursor-pointer"
           >
             <X className="w-6 h-6" />
           </button>
@@ -80,7 +83,7 @@ export function NavigationSidebar({ children }: { children: React.ReactNode }) {
         <div className="flex-1 overflow-y-auto p-6 space-y-8 custom-scrollbar">
           {/* Main Navigation */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4">Menu</h4>
+            <p className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-4">Menu</p>
             <nav className="flex flex-col gap-3">
               {siteContent.navigation.map((item) => (
                 <Link 
@@ -110,7 +113,7 @@ export function NavigationSidebar({ children }: { children: React.ReactNode }) {
 
           {/* Quick Links / SEO Block */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4">Popular Tools</h4>
+            <p className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-4">Popular Tools</p>
             <nav className="flex flex-col gap-2.5">
               {seoLinks.map((link) => (
                 <Link 

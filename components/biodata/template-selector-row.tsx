@@ -1,5 +1,5 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { biodataTemplates, type BiodataTemplateDefinition } from "@/components/biodata/templates";
 import type { BiodataFormData } from "@/components/biodata/types";
 import { defaultBiodataData } from "@/components/biodata/mock-data";
@@ -29,6 +29,20 @@ export function TemplateSelectorRow({
   templates = biodataTemplates,
 }: TemplateSelectorRowProps) {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
+  const [showAllCards, setShowAllCards] = useState(false);
+
+  useEffect(() => {
+    const win = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (typeof win.requestIdleCallback === "function") {
+      const id = win.requestIdleCallback(() => setShowAllCards(true), { timeout: 1200 });
+      return () => win.cancelIdleCallback?.(id);
+    }
+    const timer = window.setTimeout(() => setShowAllCards(true), 250);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   const scroll = (direction: 'left' | 'right') => {
     if (scrollContainerRef.current) {
@@ -51,7 +65,9 @@ export function TemplateSelectorRow({
     }
   };
 
-  const cards = templates.map((template, index) => {
+  const visibleTemplates = layout === "carousel" && !showAllCards ? templates.slice(0, 3) : templates;
+
+  const cards = visibleTemplates.map((template, index) => {
     const profile = DEMO_PROFILES[index % DEMO_PROFILES.length];
     const demoData: BiodataFormData = {
       ...defaultBiodataData,
@@ -142,6 +158,7 @@ function TemplateCard({
   return (
     <button
       type="button"
+      aria-label={`Select ${template.name} biodata template`}
       onClick={() => onSelect(template.id)}
       className={`group relative flex w-full h-[600px] rounded-2xl overflow-hidden transition-all duration-300 shadow-lg cursor-pointer ${selected
         ? "border-4 border-yellow-400 scale-[1.02] z-10"

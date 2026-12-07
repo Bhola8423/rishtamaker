@@ -61,7 +61,7 @@ export function TemplateCard({ template, gender }: TemplateCardProps) {
         }}
       >
         {/* Subtle Decorative Pattern */}
-        <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
+        <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#b11e24_0.75px,transparent_0.75px)] [background-size:20px_20px]" />
 
         <div className="absolute inset-0 transition-transform duration-1000 group-hover:scale-110 pointer-events-none">
           <div className="template-container absolute top-1/2 left-1/2 pointer-events-none rounded-xl overflow-hidden shadow-[0_25px_60px_-15px_rgba(0,0,0,0.25)] bg-white border border-slate-100" style={{ width: '675px' }}>

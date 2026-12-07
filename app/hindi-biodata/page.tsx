@@ -69,10 +69,10 @@ export default function HindiBiodataPage() {
               {/* Social Proof Mini */}
               <div className="mt-12 flex items-center gap-4">
                 <div className="flex -space-x-3">
-                  {[1,2,3,4].map(i => (
+                  {["/images/profile1.jpg", "/images/profile3.jpg", "/images/profile4.jpg", "/images/profile5.jpg"].map((src, i) => (
                     <div key={i} className="h-10 w-10 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={`https://i.pravatar.cc/150?u=${i+10}`} alt="User" width={40} height={40} loading="lazy" decoding="async" className="w-full h-full object-cover" />
+                      <img src={src} alt="Happy RishtaMaker user" width={40} height={40} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                     </div>
                   ))}
                 </div>

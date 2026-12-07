@@ -28,7 +28,7 @@ export default function SimpleBiodataFormatPage() {
       {/* Premium Minimal Hero Section */}
       <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-white pt-20 pb-20">
         {/* Subtle Texture */}
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/white-diamond.png')] opacity-20 pointer-events-none" />
+        <div className="absolute inset-0 bg-[radial-gradient(#94a3b8_0.75px,transparent_0.75px)] [background-size:24px_24px] opacity-20 pointer-events-none" />
         
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
           <div className="grid lg:grid-cols-2 gap-20 items-center">

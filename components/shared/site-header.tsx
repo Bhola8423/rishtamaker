@@ -27,7 +27,7 @@ export function SiteHeader() {
         {/* Logo */}
         <Link href="/" className="flex items-center shrink-0 group">
           <Image
-            src="/images/main_logo.png"
+            src="/images/main_logo.webp"
             alt={siteContent.brand.name}
             width={240}
             height={64}

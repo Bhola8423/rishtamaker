@@ -113,9 +113,9 @@ export function GoldenVintageTemplate({ data }: BiodataTemplateProps) {
             decoding="async"
             className="w-20 h-20 mb-2 object-contain"
           />
-          <h2 className="text-[1.4rem] font-bold text-[#c19b48] tracking-wide ">
+          <p className="text-[1.4rem] font-bold text-[#c19b48] tracking-wide ">
             ॥ श्री गणेशाय नमः ॥
-          </h2>
+          </p>
         </div>
 
         {/* Floating Right Picture */}
@@ -135,9 +135,9 @@ export function GoldenVintageTemplate({ data }: BiodataTemplateProps) {
 
               {/* Center aligned bold headers matching the original image */}
               {index > 0 && (
-                <h3 className="text-[1.15rem] font-bold text-[#c19b48] uppercase tracking-wide mb-3 mt-3">
+                <p className="text-[1.15rem] font-bold text-[#c19b48] uppercase tracking-wide mb-3 mt-3">
                   {section.title}
-                </h3>
+                </p>
               )}
 
               <div className={`w-full ${index === 0 ? 'max-w-[420px] self-start ml-2' : 'max-w-[500px]'}`}>

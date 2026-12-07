@@ -39,7 +39,7 @@ export function MaroonSplitTemplate({ data }: BiodataTemplateProps) {
             <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" opacity="0.3"/>
             <path d="M13 7h-2v4H7v2h4v4h2v-4h4v-2h-4V7z" />
           </svg>
-          <h2 className="text-[#e8c051] text-2xl font-bold tracking-widest uppercase">BIODATA</h2>
+          <p className="text-[#e8c051] text-2xl font-bold tracking-widest uppercase">BIODATA</p>
         </div>
 
         {/* Profile Photo with scalloped/double border effect */}
@@ -60,7 +60,7 @@ export function MaroonSplitTemplate({ data }: BiodataTemplateProps) {
             <div className="flex flex-col w-full">
               <div className="flex items-center gap-3 border-y border-[#e8c051]/40 py-2 mb-4 justify-center">
                 <span className="text-[#e8c051] text-2xl" style={{fontFamily: "Arial"}}>卐</span>
-                <h3 className="text-[#fdfaf5] text-[1.25rem] italic font-serif tracking-wide">{personalSection.title}</h3>
+                <p className="text-[#fdfaf5] text-[1.25rem] italic font-serif tracking-wide">{personalSection.title}</p>
               </div>
               
               <div className="flex flex-col gap-2.5 w-full pl-2">
@@ -83,9 +83,9 @@ export function MaroonSplitTemplate({ data }: BiodataTemplateProps) {
         
         {/* Name Block */}
         <div className="mb-10 text-center">
-          <h1 className="text-[3.4rem] font-bold text-[#8b1c31] italic font-serif leading-none drop-shadow-sm" style={{ fontFamily: "'Brush Script MT', 'Great Vibes', 'Dancing Script', cursive" }}>
+          <p className="text-[3.4rem] font-bold text-[#8b1c31] italic font-serif leading-none drop-shadow-sm" style={{ fontFamily: "'Brush Script MT', 'Great Vibes', 'Dancing Script', cursive" }}>
             {data.fullName}
-          </h1>
+          </p>
         </div>
 
         {/* Right Sections (Family Details, Contact Details) */}

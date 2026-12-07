@@ -18,7 +18,7 @@ export default function TemplatesPage() {
           {/* Decorative Background Elements */}
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(177,30,36,0.04),_transparent_50%)]" />
           <div className="absolute -left-40 -top-40 h-[600px] w-[600px] rounded-full bg-red-500/[0.01] blur-[120px]" />
-          <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
+          <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#b11e24_0.75px,transparent_0.75px)] [background-size:20px_20px]" />
           
           <div className="container mx-auto px-6 max-w-7xl relative z-10">
             <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-12 items-center">

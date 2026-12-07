@@ -179,7 +179,10 @@ export function BlogListing({ posts, categories }: BlogListingProps) {
         {/* Search */}
         <div className="relative w-full md:w-64">
           <input
+            id="blog-search-input"
+            name="blogSearch"
             type="text"
+            aria-label="Search articles"
             placeholder="Search articles..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}

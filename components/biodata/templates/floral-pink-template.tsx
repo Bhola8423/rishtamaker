@@ -69,9 +69,9 @@ export function FloralPinkTemplate({ data }: BiodataTemplateProps) {
 
           {/* Name Block */}
           <div className="mb-12 text-center w-full">
-            <h1 className="text-[2.8rem] font-bold text-[#c1121f] leading-none drop-shadow-md tracking-wider uppercase" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
+            <p className="text-[2.8rem] font-bold text-[#c1121f] leading-none drop-shadow-md tracking-wider uppercase" style={{ fontFamily: "'Georgia', 'Times New Roman', serif" }}>
               {data.fullName}
-            </h1>
+            </p>
             <div className="w-24 h-[2px] bg-[#c1121f]/40 mx-auto mt-4 rounded-full"></div>
           </div>
 
@@ -87,7 +87,7 @@ export function FloralPinkTemplate({ data }: BiodataTemplateProps) {
 
                   <div className="flex items-center gap-2 mb-5 border-b border-[#c1121f]/20 pb-2">
                     <span className="text-[#c1121f] text-[1.1rem] leading-none">❂</span>
-                    <h3 className="text-[#c1121f] text-[1.2rem] font-bold tracking-wider uppercase drop-shadow-sm">{section.title}</h3>
+                    <p className="text-[#c1121f] text-[1.2rem] font-bold tracking-wider uppercase drop-shadow-sm">{section.title}</p>
                   </div>
 
                   <div className="w-full pl-2">

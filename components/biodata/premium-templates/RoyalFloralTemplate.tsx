@@ -62,7 +62,7 @@ export default function RoyalFloralTemplate({ data }: BiodataTemplateProps) {
               <div className="h-px w-12 bg-[#d4af37]/40" />
             </div>
             
-            <h1 className="font-script text-7xl text-[#b11e24] mb-4 leading-tight">Marriage Biodata</h1>
+            <p className="font-script text-7xl text-[#b11e24] mb-4 leading-tight">Marriage Biodata</p>
             
             <div className="font-display text-[11px] font-bold tracking-[0.25em] text-[#8b4513] mb-8 flex flex-col gap-2">
               <p>BEAUTIFUL SOUL, KIND HEART</p>
@@ -74,9 +74,9 @@ export default function RoyalFloralTemplate({ data }: BiodataTemplateProps) {
 
             <div className="relative inline-block mt-4">
               <div className="absolute inset-x-[-40px] inset-y-[-10px] bg-pink-100/40 blur-2xl rounded-full" />
-              <h2 className="font-script text-6xl text-[#b11e24] relative z-10 px-8">
+              <p className="font-script text-6xl text-[#b11e24] relative z-10 px-8">
                 {data.fullName || "Your Name Here"}
-              </h2>
+              </p>
             </div>
           </div>
         </div>

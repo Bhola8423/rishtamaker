@@ -427,7 +427,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               {/* Author & Bonding Box */}
               <div className="p-7 rounded-[2rem] bg-gradient-to-br from-rose-50/70 via-white to-amber-50/50 border border-rose-100 shadow-sm">
                 <div className="flex items-center justify-between mb-5">
-                  <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Curated With Care</h4>
+                  <h2 className="text-xs font-black uppercase tracking-widest text-slate-600">Curated With Care</h2>
                   <HandHeart className="w-5 h-5 text-[#b11e24]" />
                 </div>
                 <div className="flex items-center gap-4 mb-5">
@@ -454,10 +454,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               {/* Related Posts */}
               {relatedPosts.length > 0 && (
                 <div>
-                  <h4 className="text-xs font-black uppercase tracking-widest text-slate-400 mb-6 flex items-center gap-2">
+                  <h2 className="text-xs font-black uppercase tracking-widest text-slate-600 mb-6 flex items-center gap-2">
                     <HeartHandshake className="w-4 h-4 text-[#b11e24]" />
                     Related Articles
-                  </h4>
+                  </h2>
                   <div className="space-y-8">
                     {relatedPosts.map(p => (
                       <Link key={p.slug} href={`/blog/${p.slug}`} className="group block">
@@ -468,9 +468,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                             <Heart className="w-3.5 h-3.5 fill-[#b11e24]/20" />
                           </span>
                         </div>
-                        <h5 className="font-bold text-slate-900 leading-snug group-hover:text-[#b11e24] transition-colors line-clamp-2">
+                        <h3 className="font-bold text-slate-900 leading-snug group-hover:text-[#b11e24] transition-colors line-clamp-2">
                           {p.title}
-                        </h5>
+                        </h3>
                       </Link>
                     ))}
                   </div>

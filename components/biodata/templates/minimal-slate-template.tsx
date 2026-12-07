@@ -76,9 +76,9 @@ export function MinimalSlateTemplate({ data }: BiodataTemplateProps) {
         <div className="flex-1 space-y-7 pt-2 pb-10">
           {data.sections.map((section) => (
             <section key={section.id} className="flex flex-col items-center">
-              <h3 className="font-serif text-[1.45rem] font-bold text-[#202020] mb-4 tracking-wide text-center">
+              <p className="font-serif text-[1.45rem] font-bold text-[#202020] mb-4 tracking-wide text-center">
                 {section.title}
-              </h3>
+              </p>
               
               <div className="w-full max-w-[450px]">
                 {section.fields.map((field) => (

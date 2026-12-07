@@ -20,7 +20,7 @@ const BiodataFormBuilder = dynamic(
 
 const heroBiodataImages = [
   {
-    src: "/images/bioDataImg1.jpg",
+    src: "/images/bioDataImg1.webp",
     alt: "Traditional biodata template preview",
     className: "left-[0%] top-[20%] z-10 w-[35%] rotate-[-10deg] lg:left-[1%] lg:top-[21%]",
   },
@@ -49,7 +49,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
         <div className="absolute right-0 top-10 h-[500px] w-[500px] rounded-full bg-amber-400/10 blur-[120px] animate-pulse" style={{ animationDuration: '10s', animationDelay: '1s' }} />
 
         {/* Subtle pattern overlay */}
-        <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
+        <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#b11e24_0.75px,transparent_0.75px)] [background-size:20px_20px]" />
 
         <div className="relative flex flex-col px-4 pb-20 pt-10 sm:px-6 lg:px-8">
           <div className="grid flex-1 items-center gap-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10 xl:grid-cols-[1.2fr_0.8fr]">
@@ -99,8 +99,11 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
 
               <div className="flex items-center gap-4 pt-4">
                 <div className="flex -space-x-3">
-                  {[1, 2, 3, 4].map((i) => (
-                    <div key={i} className="h-12 w-12 rounded-full border-4 border-white bg-slate-200 shadow-md transition-transform hover:-translate-y-2 hover:z-20 ring-1 ring-slate-100" style={{ backgroundImage: `url(https://i.pravatar.cc/100?img=${i + 20})`, backgroundSize: 'cover' }} />
+                  {["/images/profile1.jpg", "/images/profile3.jpg", "/images/profile4.jpg", "/images/profile5.jpg"].map((src, i) => (
+                    <div key={i} className="h-12 w-12 rounded-full border-4 border-white bg-slate-200 shadow-md overflow-hidden transition-transform hover:-translate-y-2 hover:z-20 ring-1 ring-slate-100">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={src} alt="Happy RishtaMaker family member" width={48} height={48} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+                    </div>
                   ))}
                 </div>
                 <div className="flex flex-col">
@@ -109,7 +112,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
                       <svg key={i} className="h-4 w-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
                     ))}
                   </div>
-                  <span className="text-[0.7rem] font-bold text-slate-400 uppercase tracking-widest">Loved by 10k+ families</span>
+                  <span className="text-[0.7rem] font-bold text-slate-600 uppercase tracking-widest">Loved by 10k+ families</span>
                 </div>
               </div>
             </div>
@@ -156,7 +159,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
       </div>
 
       {/* Why Choose RishtaMaker Section */}
-      <section className="relative z-10 mx-auto max-w-7xl px-6 lg:px-8 -mt-10">
+      <section className="relative z-10 mx-auto max-w-7xl px-6 lg:px-8 -mt-10 [content-visibility:auto] [contain-intrinsic-size:auto_600px]">
         <div className="rounded-[2rem] border border-white/60 bg-white/70 p-8 shadow-[0_20px_60px_rgba(177,30,36,0.06)] backdrop-blur-xl sm:p-12">
           <div className="text-center mb-10">
             <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold text-slate-900 sm:text-4xl">
@@ -203,9 +206,9 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
       </section>
 
       {/* Design Your Perfect Impression Section */}
-      <section className="mx-auto max-w-7xl px-6 lg:px-8 py-16 border-t border-slate-100 mt-16">
+      <section className="mx-auto max-w-7xl px-6 lg:px-8 py-16 border-t border-slate-100 mt-16 [content-visibility:auto] [contain-intrinsic-size:auto_500px]">
         <div className="text-center mb-10">
-          <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#D7A347]">
+          <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#9a6b16]">
             Create Impact
           </p>
           <h2 className="mt-4 font-[family-name:var(--font-display)] text-3xl font-bold text-slate-900 sm:text-4xl">
@@ -253,7 +256,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
       </section>
 
       {/* SEO Content Section */}
-      <section className="mx-auto max-w-7xl px-6 lg:px-8 py-16">
+      <section className="mx-auto max-w-7xl px-6 lg:px-8 py-16 [content-visibility:auto] [contain-intrinsic-size:auto_700px]">
         <div className="text-center mb-10">
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold text-slate-900 sm:text-4xl">
             Free Marriage Biodata Format & Shaadi Biodata Maker
@@ -319,7 +322,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
 
         {/* Quick Links / Explore Categories */}
         <div className="max-w-4xl mx-auto mt-12 text-center">
-          <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D7A347] mb-6">
+          <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#9a6b16] mb-6">
             Explore Categories
           </h3>
           <div className="flex flex-wrap justify-center gap-3">
@@ -350,7 +353,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
       </div>
 
       {/* Wall of Love Section */}
-      <section className="bg-slate-50 py-16 sm:py-20 lg:py-24 overflow-hidden">
+      <section className="bg-slate-50 py-16 sm:py-20 lg:py-24 overflow-hidden [content-visibility:auto] [contain-intrinsic-size:auto_550px]">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <SectionHeading
             eyebrow="Wall of Love"
@@ -383,7 +386,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={testimonial.image} alt={testimonial.name} width={48} height={48} loading="lazy" decoding="async" className="h-12 w-12 rounded-full object-cover shadow-sm bg-slate-100" />
                   <div>
-                    <h4 className="font-semibold text-slate-900 leading-tight">{testimonial.name}</h4>
+                    <h3 className="font-semibold text-slate-900 leading-tight">{testimonial.name}</h3>
                     <div className="flex gap-1 text-[#d7a347] mt-1.5">
                       {[...Array(5)].map((_, idx) => (
                         <svg key={idx} className="h-3 w-3 fill-current" viewBox="0 0 20 20">
@@ -405,9 +408,9 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
       </section>
 
       {/* Blog Section */}
-      <section className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+      <section className="mx-auto max-w-7xl px-6 py-24 lg:px-8 [content-visibility:auto] [contain-intrinsic-size:auto_650px]">
         <div className="text-center mb-16">
-          <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#D7A347]">
+          <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#9a6b16]">
             Blog
           </p>
           <h2 className="mt-4 font-[family-name:var(--font-display)] text-3xl font-semibold text-slate-900 sm:text-4xl">
@@ -471,9 +474,9 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
       </section>
 
       {/* FAQ Section - Clean Accordion */}
-      <section className="mx-auto max-w-3xl px-6 pt-8 lg:px-8">
+      <section className="mx-auto max-w-3xl px-6 pt-8 lg:px-8 [content-visibility:auto] [contain-intrinsic-size:auto_600px]">
         <div className="text-center mb-10">
-          <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#D7A347]">
+          <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#9a6b16]">
             FAQ
           </p>
           <h2 className="mt-4 font-[family-name:var(--font-display)] text-3xl font-semibold text-slate-900 sm:text-4xl">
