@@ -103,9 +103,14 @@ export function GoldenVintageTemplate({ data }: BiodataTemplateProps) {
 
         {/* Header Section */}
         <div className="flex flex-col items-center justify-center w-full mb-2 text-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/ganesh.jpg"
             alt="Ganesha"
+            width={80}
+            height={80}
+            loading="lazy"
+            decoding="async"
             className="w-20 h-20 mb-2 object-contain"
           />
           <h2 className="text-[1.4rem] font-bold text-[#c19b48] tracking-wide ">

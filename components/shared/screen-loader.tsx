@@ -36,8 +36,8 @@ export function ScreenLoader() {
                 src="/images/short_logo.png" 
                 alt="RishtaMaker" 
                 fill 
+                sizes="192px"
                 className="object-contain"
-                priority
              />
           </div>
           

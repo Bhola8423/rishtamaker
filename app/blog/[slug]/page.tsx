@@ -256,7 +256,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       if (imgMatch) {
         return `
           <figure class="my-12 relative">
-            <img src="${imgMatch[2]}" alt="${imgMatch[1]}" class="rounded-[2rem] w-full shadow-lg border border-slate-100" />
+            <img src="${imgMatch[2]}" alt="${imgMatch[1]}" loading="lazy" decoding="async" class="rounded-[2rem] w-full shadow-lg border border-slate-100" />
             <figcaption class="text-center text-sm text-slate-500 mt-4 italic">${imgMatch[1]}</figcaption>
           </figure>
         `;
@@ -381,7 +381,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 src={post.coverImage}
                 alt={post.title}
                 fill
-                priority
+                loading="eager"
+                fetchPriority="high"
                 className="object-cover"
                 sizes="(max-width: 1200px) 100vw, 1200px"
               />
@@ -461,7 +462,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     {relatedPosts.map(p => (
                       <Link key={p.slug} href={`/blog/${p.slug}`} className="group block">
                         <div className="aspect-[16/9] rounded-2xl overflow-hidden mb-3 bg-slate-100 border border-slate-100 relative">
-                          <img src={p.coverImage} alt={p.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={p.coverImage} alt={p.title} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
                           <span className="absolute top-2.5 right-2.5 h-7 w-7 rounded-full bg-white/90 flex items-center justify-center text-[#b11e24] shadow-sm">
                             <Heart className="w-3.5 h-3.5 fill-[#b11e24]/20" />
                           </span>

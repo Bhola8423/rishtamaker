@@ -53,6 +53,7 @@ export function SiteFooter() {
                 alt={`${siteContent.brand.name} Logo`}
                 width={44}
                 height={44}
+                loading="lazy"
                 className="h-11 w-11 object-contain transition-transform hover:scale-105"
               />
             </Link>

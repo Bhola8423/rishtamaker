@@ -1,17 +1,20 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import { Heart, HeartHandshake } from "lucide-react";
-import { BiodataFormBuilder } from "@/components/biodata/biodata-form-builder";
-import { biodataTemplates } from "@/components/biodata/templates";
-import { TemplateCard } from "@/components/templates/TemplateCard";
 import Image from "next/image";
 import Link from "next/link";
 import { siteContent } from "@/constants/site-content";
 import { PageShell } from "@/components/shared/page-shell";
-import { getAllPosts } from "@/lib/blog";
+import type { BlogPostSummary } from "@/lib/blog";
 import { SectionHeading } from "@/components/marketing/section-heading";
 import { BiodataCTA } from "@/components/biodata/CTA";
+
+const BiodataFormBuilder = dynamic(
+  () => import("@/components/biodata/biodata-form-builder").then((m) => m.BiodataFormBuilder),
+  { loading: () => <div className="mx-4 lg:mx-12 py-24 text-center text-slate-400">Loading biodata builder...</div> },
+);
 
 
 
@@ -33,7 +36,7 @@ const heroBiodataImages = [
   },
 ];
 
-export function Homepage() {
+export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
   return (
     <PageShell>
       {/* Hero Section */}
@@ -50,7 +53,7 @@ export function Homepage() {
 
         <div className="relative flex flex-col px-4 pb-20 pt-10 sm:px-6 lg:px-8">
           <div className="grid flex-1 items-center gap-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10 xl:grid-cols-[1.2fr_0.8fr]">
-            <div className="space-y-10 relative z-10 animate-in fade-in slide-in-from-left-8 duration-1000 ease-out">
+            <div className="space-y-10 relative z-10">
               <div className="flex flex-wrap items-center gap-4">
                 <div className="inline-flex items-center gap-2.5 rounded-full border border-[#b11e24]/20 bg-white/60 px-5 py-2.5 backdrop-blur-md shadow-sm glass">
                   <span className="flex h-2.5 w-2.5 rounded-full bg-[#b11e24] animate-ping" />
@@ -133,8 +136,10 @@ export function Homepage() {
                       alt={image.alt}
                       width={560}
                       height={760}
+                      sizes="(max-width: 1024px) 38vw, 22vw"
                       className="h-auto w-full object-cover"
-                      priority={idx === 1}
+                      loading="eager"
+                      fetchPriority={idx === 1 ? "high" : undefined}
                     />
                   </div>
                 </div>
@@ -375,7 +380,8 @@ export function Homepage() {
                 className="w-[320px] sm:w-[380px] shrink-0 rounded-3xl bg-white p-6 shadow-sm ring-1 ring-slate-900/5 transition hover:shadow-md flex flex-col"
               >
                 <div className="flex items-center gap-4 border-b border-slate-100 pb-5 mb-4">
-                  <img src={testimonial.image} alt={testimonial.name} className="h-12 w-12 rounded-full object-cover shadow-sm bg-slate-100" />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={testimonial.image} alt={testimonial.name} width={48} height={48} loading="lazy" decoding="async" className="h-12 w-12 rounded-full object-cover shadow-sm bg-slate-100" />
                   <div>
                     <h4 className="font-semibold text-slate-900 leading-tight">{testimonial.name}</h4>
                     <div className="flex gap-1 text-[#d7a347] mt-1.5">
@@ -413,7 +419,7 @@ export function Homepage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {getAllPosts().slice(0, 3).map((post) => (
+          {recentPosts.map((post) => (
             <article key={post.slug} className="group relative flex flex-col h-full rounded-3xl border border-slate-200 bg-white overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] transition-all hover:-translate-y-1">
               <Link href={`/blog/${post.slug}`} className="absolute inset-0 z-10">
                 <span className="sr-only">View Article</span>

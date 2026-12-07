@@ -31,8 +31,9 @@ export function SiteHeader() {
             alt={siteContent.brand.name}
             width={240}
             height={64}
+            sizes="240px"
             className="h-12 sm:h-14 lg:h-16 w-auto object-contain group-hover:scale-105 transition-transform"
-            priority
+            loading="eager"
           />
         </Link>
 

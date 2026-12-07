@@ -75,8 +75,10 @@ export default function ContactUs() {
                     src="/images/contact_hero.png"
                     alt="Contact RishtaMaker Illustration"
                     fill
+                    sizes="(max-width: 768px) 90vw, 448px"
                     className="object-cover rounded-[2.5rem]"
-                    priority
+                    loading="eager"
+                    fetchPriority="high"
                   />
                 </div>
               </div>

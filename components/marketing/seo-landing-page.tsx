@@ -85,8 +85,10 @@ export function SeoLandingPage({ hero, seoContent, faqs, gender, breadcrumbItems
                   alt={hero.imageAlt} 
                   width={800} 
                   height={800}
+                  sizes="(max-width: 1024px) 90vw, 45vw"
                   className="w-full h-auto transition-transform duration-1000 group-hover:scale-105"
-                  priority
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
               <div className="absolute -right-8 -top-8 h-24 w-24 bg-[#b11e24] rounded-full flex items-center justify-center text-white text-center p-2 shadow-2xl z-20 animate-bounce-slow">

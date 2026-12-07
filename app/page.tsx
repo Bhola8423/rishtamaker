@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { Homepage } from "@/components/marketing/homepage";
+import { getPostSummaries } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Marriage Biodata Maker | Free Marriage Biodata Format for Boy & Girl",
@@ -11,5 +12,6 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <Homepage />;
+  const recentPosts = getPostSummaries(3);
+  return <Homepage recentPosts={recentPosts} />;
 }

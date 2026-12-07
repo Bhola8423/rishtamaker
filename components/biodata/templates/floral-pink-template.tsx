@@ -13,7 +13,7 @@ export function FloralPinkTemplate({ data }: BiodataTemplateProps) {
     <div
       className="relative mx-auto w-[675px] min-h-[950px] bg-white shadow-xl flex flex-col font-sans overflow-hidden border border-slate-200 pb-10"
       style={{
-        backgroundImage: "url('/images/templateBack/templateBack4.png')",
+        backgroundImage: "url('/images/templateBack/templateBack4.webp')",
         backgroundSize: "100% 100%",
         backgroundRepeat: "no-repeat",
         fontFamily: "'Arial', 'Helvetica', sans-serif" // Clean sans-serif for body

@@ -6,7 +6,7 @@ export function ElegantHeritageTemplate({ data }: BiodataTemplateProps) {
     <div
       className="relative mx-auto w-[675px] min-h-[950px] overflow-hidden bg-[length:100%_100%] bg-no-repeat shadow-xl flex flex-col font-sans pb-20"
       style={{
-        backgroundImage: "url('/images/templateBack/templateBack2.png')",
+        backgroundImage: "url('/images/templateBack/templateBack2.webp')",
         fontFamily: "'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif"
       }}
     >

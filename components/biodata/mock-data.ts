@@ -2,7 +2,7 @@ import type { BiodataFormData } from "@/components/biodata/types";
 
 export const defaultBiodataData: BiodataFormData = {
   fullName: "Priya Thakar",
-  profileImage: "/images/mock-girl.png",
+  profileImage: "/images/mock-girl.webp",
   sections: [
     {
       id: "personal-details",
@@ -45,7 +45,7 @@ export const defaultBiodataData: BiodataFormData = {
 export const boyMockData: BiodataFormData = {
   ...defaultBiodataData,
   fullName: "Rahul Sharma",
-  profileImage: "/images/mock-boy.png",
+  profileImage: "/images/mock-boy.webp",
   sections: defaultBiodataData.sections.map(s => {
     if (s.id === "personal-details") {
       return {

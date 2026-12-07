@@ -24,7 +24,7 @@ export function TealGoldTemplate({ data }: BiodataTemplateProps) {
     <div
       className="relative mx-auto w-[675px] min-h-[950px] overflow-hidden bg-[length:100%_100%] bg-no-repeat shadow-xl flex flex-col font-sans pb-20"
       style={{
-        backgroundImage: "url('/images/templateBack/templateBack3.png')",
+        backgroundImage: "url('/images/templateBack/templateBack3.webp')",
         fontFamily: "'Poppins', 'Inter', sans-serif"
       }}
     >

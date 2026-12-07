@@ -73,8 +73,10 @@ export default function SimpleBiodataFormatPage() {
                   alt="Simple Minimalist Biodata Format" 
                   width={800} 
                   height={800}
+                  sizes="(max-width: 1024px) 90vw, 45vw"
                   className="w-full h-auto transition-transform duration-1000 group-hover:scale-105"
-                  priority
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
               {/* Overlay Stat */}

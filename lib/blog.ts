@@ -26,6 +26,11 @@ export type BlogPost = {
   faqs?: FAQ[];
 };
 
+export type BlogPostSummary = Pick<
+  BlogPost,
+  "slug" | "title" | "excerpt" | "coverImage" | "date" | "category"
+>;
+
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "biodata-sample-for-marriage",
@@ -2746,6 +2751,18 @@ Ready to pair a warm partner preference block with a design that feels truly you
 
 export function getAllPosts(): BlogPost[] {
   return [...BLOG_POSTS].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+}
+
+export function getPostSummaries(limit?: number): BlogPostSummary[] {
+  const posts = getAllPosts().map(({ slug, title, excerpt, coverImage, date, category }) => ({
+    slug,
+    title,
+    excerpt,
+    coverImage,
+    date,
+    category,
+  }));
+  return typeof limit === "number" ? posts.slice(0, limit) : posts;
 }
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

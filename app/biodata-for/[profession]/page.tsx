@@ -107,8 +107,10 @@ export default async function ProfessionBiodataPage({ params }: Props) {
                   alt={`Premium ${name} Biodata Design`} 
                   width={800} 
                   height={1000}
+                  sizes="(max-width: 1024px) 90vw, 45vw"
                   className="w-full h-auto transition-transform duration-700 group-hover:scale-105"
-                  priority
+                  loading="eager"
+                  fetchPriority="high"
                 />
               </div>
             </div>

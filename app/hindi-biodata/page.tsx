@@ -71,7 +71,8 @@ export default function HindiBiodataPage() {
                 <div className="flex -space-x-3">
                   {[1,2,3,4].map(i => (
                     <div key={i} className="h-10 w-10 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
-                      <img src={`https://i.pravatar.cc/150?u=${i+10}`} alt="User" className="w-full h-full object-cover" />
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={`https://i.pravatar.cc/150?u=${i+10}`} alt="User" width={40} height={40} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                     </div>
                   ))}
                 </div>
@@ -89,8 +90,10 @@ export default function HindiBiodataPage() {
                   alt="Hindi Marriage Biodata" 
                   width={800} 
                   height={1000}
+                  sizes="(max-width: 1024px) 90vw, 45vw"
                   className="w-full h-auto transition-transform duration-1000 group-hover:scale-105"
-                  priority
+                  loading="eager"
+                  fetchPriority="high"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
               </div>

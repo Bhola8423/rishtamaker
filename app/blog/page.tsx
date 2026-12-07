@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { PageShell } from "@/components/shared/page-shell";
-import { getAllPosts, getAllCategories } from "@/lib/blog";
+import { getPostSummaries, getAllCategories } from "@/lib/blog";
 import { BlogListing } from "@/components/blog/blog-listing";
 
 export const metadata: Metadata = {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  const posts = getAllPosts();
+  const posts = getPostSummaries();
   const categories = getAllCategories();
 
   return (

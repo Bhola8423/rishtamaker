@@ -78,8 +78,10 @@ export default function AboutUs() {
                     src="/images/about_hero.png"
                     alt="About RishtaMaker Illustration"
                     fill
+                    sizes="(max-width: 768px) 90vw, 448px"
                     className="object-cover rounded-[2.5rem]"
-                    priority
+                    loading="eager"
+                    fetchPriority="high"
                   />
                 </div>
                 <div className="absolute -top-6 -right-6 bg-white p-4 rounded-2xl shadow-xl border border-red-50 flex items-center gap-3">

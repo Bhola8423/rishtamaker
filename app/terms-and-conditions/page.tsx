@@ -56,8 +56,10 @@ export default function TermsAndConditions() {
                     src="/images/terms_hero.png"
                     alt="Terms and Conditions Illustration"
                     fill
+                    sizes="(max-width: 768px) 90vw, 448px"
                     className="object-cover rounded-[2.5rem]"
-                    priority
+                    loading="eager"
+                    fetchPriority="high"
                   />
                 </div>
               </div>

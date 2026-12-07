@@ -58,8 +58,10 @@ export default function PrivacyPolicy() {
                     src="/images/privacy_hero.png"
                     alt="Privacy and Security Illustration"
                     fill
+                    sizes="(max-width: 768px) 90vw, 448px"
                     className="object-cover rounded-[2.5rem]"
-                    priority
+                    loading="eager"
+                    fetchPriority="high"
                   />
                 </div>
                 <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-red-50 flex items-center gap-3">

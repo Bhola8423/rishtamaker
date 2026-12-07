@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { BlogPost, type BlogCategory } from "@/lib/blog";
+import type { BlogPostSummary, BlogCategory } from "@/lib/blog";
 import {
   Search,
   ArrowRight,
@@ -40,7 +40,7 @@ import { ScreenLoader } from "@/components/shared/screen-loader";
 import { trackEvent } from "@/lib/analytics";
 
 interface BlogListingProps {
-  posts: BlogPost[];
+  posts: BlogPostSummary[];
   categories: string[];
 }
 
