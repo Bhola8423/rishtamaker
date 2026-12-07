@@ -46,6 +46,7 @@ export function SiteHeader() {
               <Link
                 key={item.label}
                 href={item.href}
+                prefetch={false}
                 onClick={(e) => {
                   if (item.href.includes('#') && pathname === '/') {
                     const targetId = item.href.split('#')[1];

@@ -158,7 +158,6 @@ function TemplateCard({
   return (
     <button
       type="button"
-      aria-label={`Select ${template.name} biodata template`}
       onClick={() => onSelect(template.id)}
       className={`group relative flex w-full h-[600px] rounded-2xl overflow-hidden transition-all duration-300 shadow-lg cursor-pointer ${selected
         ? "border-4 border-yellow-400 scale-[1.02] z-10"
@@ -214,7 +213,7 @@ function TemplateCard({
 
       <div className={`absolute bottom-6 left-1/2 -translate-x-1/2 transition-opacity duration-300 z-20 ${selected ? "opacity-100" : "opacity-0 group-hover:opacity-100"}`}>
         <div className="bg-black text-white px-5 py-2 rounded font-bold text-[13px] shadow-lg whitespace-nowrap cursor-pointer">
-          Select Template
+          Select Template<span className="sr-only"> - {template.name}</span>
         </div>
       </div>
 

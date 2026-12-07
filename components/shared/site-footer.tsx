@@ -47,7 +47,7 @@ export function SiteFooter() {
           
           {/* Column 1: Brand & About */}
           <div className="flex flex-col gap-4">
-            <Link href="/" className="inline-block shrink-0">
+            <Link href="/" prefetch={false} className="inline-flex h-11 w-11 items-center justify-center shrink-0">
               <Image
                 src="/images/short_logo.png"
                 alt={`${siteContent.brand.name} Logo`}
@@ -60,12 +60,12 @@ export function SiteFooter() {
             <p className="text-sm text-slate-300 leading-relaxed">
               Create beautiful, professional marriage biodata online for free. Choose from modern templates and download as PDF.
             </p>
-            <div className="flex items-center space-x-4 mt-2">
+            <div className="flex items-center gap-2 mt-2">
               {siteContent.socialMedia.map((item) => (
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-slate-300 hover:text-[#D7A347] transition-colors"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full text-slate-300 hover:text-[#D7A347] transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -115,7 +115,7 @@ export function SiteFooter() {
         {/* Popular Searches / Keyword Section for SEO */}
         <div className="border-t border-slate-800 mt-12 pt-8">
           <h2 className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-300 mb-6 text-center lg:text-left">Popular Matrimonial Searches</h2>
-          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-xs text-slate-300">
+          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-4 text-xs text-slate-300 [&_a]:py-1 [&_a]:inline-block">
             <Link href="/" className="hover:text-[#D7A347] transition-colors">Marriage Biodata</Link>
             <Link href="/marriage-biodata-format" className="hover:text-[#D7A347] transition-colors">Marriage Biodata Format</Link>
             <Link href="/biodata-for-marriage" className="hover:text-[#D7A347] transition-colors">Biodata for Marriage</Link>
@@ -127,7 +127,7 @@ export function SiteFooter() {
             <Link href="/biodata-for-marriage" className="hover:text-[#D7A347] transition-colors">Bio data for Marriage</Link>
             <Link href="/marriage-biodata-format" className="hover:text-[#D7A347] transition-colors">Marriage CV Format</Link>
           </div>
-          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 text-xs text-slate-300 mt-4">
+          <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-4 text-xs text-slate-300 mt-4 [&_a]:py-1 [&_a]:inline-block">
             <Link href="/marriage-biodata-template" className="hover:text-[#D7A347] transition-colors">Marriage Biodata Template</Link>
             <Link href="/#builder" className="hover:text-[#D7A347] transition-colors">Marriage Biodata Maker</Link>
             <Link href="/templates" className="hover:text-[#D7A347] transition-colors">Free Marriage Biodata Template</Link>

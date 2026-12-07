@@ -380,6 +380,7 @@ export function BiodataFormBuilder() {
             </button>
             <Link
               href="/premium-templates"
+              prefetch={false}
               className="bg-[#b11e24] text-white px-8 py-4 rounded-full font-bold shadow-xl shadow-red-900/20 hover:bg-[#931719] hover:shadow-red-900/40 hover:-translate-y-1 transition-all duration-300 text-[0.95rem] flex items-center gap-3 group"
             >
               <Crown className="w-5 h-5 text-amber-400 group-hover:scale-110 transition-transform" />

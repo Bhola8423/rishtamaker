@@ -91,6 +91,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
 
                 <Link
                   href="/templates"
+                  prefetch={false}
                   className="inline-flex h-16 items-center justify-center gap-2 rounded-full border-2 border-slate-200 bg-white px-8 text-lg font-bold text-slate-700 transition-all hover:border-[#b11e24]/30 hover:bg-slate-50 active:scale-95 sm:w-auto glass"
                 >
                   Browse Templates
@@ -338,6 +339,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
               <Link
                 key={item.label}
                 href={item.href}
+                prefetch={false}
                 className="rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-all hover:border-[#b11e24]/40 hover:text-[#b11e24] hover:shadow-md"
               >
                 {item.label}
@@ -424,7 +426,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {recentPosts.map((post) => (
             <article key={post.slug} className="group relative flex flex-col h-full rounded-3xl border border-slate-200 bg-white overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] transition-all hover:-translate-y-1">
-              <Link href={`/blog/${post.slug}`} className="absolute inset-0 z-10">
+              <Link href={`/blog/${post.slug}`} prefetch={false} className="absolute inset-0 z-10">
                 <span className="sr-only">View Article</span>
               </Link>
               <div className="aspect-[4/3] w-full bg-slate-100 overflow-hidden relative">
@@ -465,6 +467,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
         <div className="mt-12 text-center">
           <Link
             href="/blog"
+            prefetch={false}
             className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 hover:border-[#b11e24] hover:text-[#b11e24] transition-all"
           >
             View All Articles
@@ -510,9 +513,9 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
             ].map((faq) => (
               <details
                 key={faq.question}
-                className="group py-6 first:pt-0 last:pb-0"
+                className="group py-4 first:pt-0 last:pb-0"
               >
-                <summary className="flex cursor-pointer items-center justify-between font-semibold text-slate-800 pr-2 list-none marker:hidden [&::-webkit-details-marker]:hidden hover:text-[#b11e24] transition-colors">
+                <summary className="flex min-h-[48px] cursor-pointer items-center justify-between font-semibold text-slate-800 py-2 pr-2 list-none marker:hidden [&::-webkit-details-marker]:hidden hover:text-[#b11e24] transition-colors">
                   <span className="text-base sm:text-lg pr-6">{faq.question}</span>
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-50 border border-slate-200 group-open:bg-[#b11e24] group-open:border-[#b11e24] transition-all">
                     <svg className="h-4 w-4 text-slate-400 group-open:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6v12m6-6H6" /></svg>

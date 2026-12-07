@@ -89,6 +89,7 @@ export function NavigationSidebar({ children }: { children: React.ReactNode }) {
                 <Link 
                   key={item.label} 
                   href={item.href}
+                  prefetch={false}
                   onClick={(e) => {
                     setIsOpen(false);
                     if (item.href.includes('#') && window.location.pathname === '/') {
