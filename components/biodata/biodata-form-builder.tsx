@@ -431,6 +431,7 @@ export function BiodataFormBuilder() {
                         id={`section-title-${section.id}`}
                         name={`section-title-${section.id}`}
                         aria-label={`Section title ${sIdx + 1}`}
+                        autoComplete="off"
                         suppressHydrationWarning
                         value={section.title}
                         onChange={(event) => updateSectionTitle(section.id, event.target.value)}
@@ -470,6 +471,7 @@ export function BiodataFormBuilder() {
                             id={`field-label-${section.id}-${field.id}`}
                             name={`field-label-${section.id}-${field.id}`}
                             aria-label={`${section.title || "Section"} field label ${fIdx + 1}`}
+                            autoComplete="off"
                             suppressHydrationWarning
                             value={field.label}
                             onChange={(event) => updateField(section.id, field.id, "label", event.target.value)}
@@ -481,6 +483,7 @@ export function BiodataFormBuilder() {
                             id={`field-value-${section.id}-${field.id}`}
                             name={`field-value-${section.id}-${field.id}`}
                             aria-label={field.label || `${section.title || "Section"} field value ${fIdx + 1}`}
+                            autoComplete="off"
                             suppressHydrationWarning
                             value={field.value}
                             onChange={(event) => updateField(section.id, field.id, "value", event.target.value)}

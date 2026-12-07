@@ -104,6 +104,8 @@ export default function ContactUs() {
                         <input
                           type="text"
                           id="name"
+                          name="name"
+                          autoComplete="name"
                           placeholder="John Doe"
                           className="w-full h-12 px-4 rounded-xl border border-slate-200 focus:border-[#b11e24] focus:ring-1 focus:ring-[#b11e24] outline-none transition-colors text-sm font-light"
                         />
@@ -113,6 +115,8 @@ export default function ContactUs() {
                         <input
                           type="email"
                           id="email"
+                          name="email"
+                          autoComplete="email"
                           placeholder="john@example.com"
                           className="w-full h-12 px-4 rounded-xl border border-slate-200 focus:border-[#b11e24] focus:ring-1 focus:ring-[#b11e24] outline-none transition-colors text-sm font-light"
                         />
@@ -124,6 +128,7 @@ export default function ContactUs() {
                       <input
                         type="text"
                         id="subject"
+                        name="subject"
                         placeholder="How can we help?"
                         className="w-full h-12 px-4 rounded-xl border border-slate-200 focus:border-[#b11e24] focus:ring-1 focus:ring-[#b11e24] outline-none transition-colors text-sm font-light"
                       />
