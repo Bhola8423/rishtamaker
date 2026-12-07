@@ -4,7 +4,7 @@ import { BiodataTemplateDefinition } from "@/components/biodata/templates";
 import { defaultBiodataData, boyMockData, girlMockData } from "@/components/biodata/mock-data";
 import { Check, Star, ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { trackEvent } from "@/lib/analytics";
+import { trackTemplateSelected } from "@/lib/analytics";
 
 interface TemplateCardProps {
   template: BiodataTemplateDefinition;
@@ -105,10 +105,9 @@ export function TemplateCard({ template, gender }: TemplateCardProps) {
           <Link
             href={`/?template=${template.id}#builder`}
             onClick={() =>
-              trackEvent("select_template", {
-                template_id: template.id,
+              trackTemplateSelected({
                 template_name: template.name,
-                source: "template_card",
+                template_category: template.tags?.[0] ?? template.gender,
               })
             }
             className="group/btn relative flex h-14 flex-1 items-center justify-center gap-3 overflow-hidden rounded-2xl bg-slate-900 px-6 text-sm font-black uppercase tracking-widest text-white transition-all duration-500 hover:bg-[#aa1d1f] hover:shadow-[0_20px_40px_rgba(170,29,31,0.25)]"

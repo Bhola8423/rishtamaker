@@ -11,11 +11,25 @@ import { standardTemplates, premiumTemplates, biodataTemplates } from "@/compone
 import { TemplateSelectorRow } from "@/components/biodata/template-selector-row";
 import type { BiodataField, BiodataFormData } from "@/components/biodata/types";
 import {
+  trackBiodataCompleted,
+  trackBiodataStarted,
   trackEvent,
-  trackProfileCompleted,
+  trackFormStepCompleted,
+  trackPdfDownloaded,
   trackProfileCreated,
   trackProfileUpdated,
+  trackTemplateSelected,
 } from "@/lib/analytics";
+
+const SAFE_STEP_NAMES: Record<string, string> = {
+  "personal-details": "Personal Details",
+  "family-details": "Family Details",
+  "contact-details": "Contact Details",
+};
+
+function getSafeStepName(sectionId: string): string {
+  return SAFE_STEP_NAMES[sectionId] ?? "Custom Section";
+}
 
 function calculateCompletionPercentage(data: BiodataFormData): number {
   const fields = data.sections.flatMap((section) => section.fields);
@@ -53,13 +67,37 @@ export function BiodataFormBuilder() {
   const [selectedTemplateId, setSelectedTemplateId] = useState(standardTemplates[0]?.id ?? "");
   const [formData, setFormData] = useState<BiodataFormData>(() => cloneDefaultData());
   const hasCreatedProfileRef = useRef(false);
+  const hasCompletedBiodataRef = useRef(false);
+  const touchedSectionsRef = useRef<Set<string>>(new Set());
+  const completedStepsRef = useRef<Set<string>>(new Set());
 
-  const markProfileCreatedOnce = (data: BiodataFormData, templateGender: string) => {
+  const markProfileCreatedOnce = (data: BiodataFormData, templateGender: string, templateName: string) => {
     if (!hasCreatedProfileRef.current) {
       hasCreatedProfileRef.current = true;
+      trackBiodataStarted({ template_name: templateName });
       trackProfileCreated({
         profile_type: templateGender,
         completion_percentage: calculateCompletionPercentage(data),
+      });
+    }
+  };
+
+  const checkSectionStepCompleted = (sectionId: string, stepIndex: number) => {
+    if (!touchedSectionsRef.current.has(sectionId) || completedStepsRef.current.has(sectionId)) {
+      return;
+    }
+
+    const section = formData.sections.find((s) => s.id === sectionId);
+    if (!section || section.fields.length === 0) {
+      return;
+    }
+
+    const allFilled = section.fields.every((field) => field.value.trim().length > 0);
+    if (allFilled) {
+      completedStepsRef.current.add(sectionId);
+      trackFormStepCompleted({
+        step_name: getSafeStepName(section.id),
+        step_number: stepIndex + 2,
       });
     }
   };
@@ -84,10 +122,9 @@ export function BiodataFormBuilder() {
   const handleTemplateSelect = (id: string) => {
     setSelectedTemplateId(id);
     const chosen = biodataTemplates.find((t) => t.id === id);
-    trackEvent("select_template", {
-      template_id: id,
+    trackTemplateSelected({
       template_name: chosen?.name ?? id,
-      source: isGalleryOpen ? "gallery_modal" : "selector_row",
+      template_category: chosen?.tags?.[0] ?? chosen?.gender ?? "standard",
     });
     if (isGalleryOpen) {
       setTimeout(() => setIsGalleryOpen(false), 250);
@@ -101,7 +138,14 @@ export function BiodataFormBuilder() {
   const handleProfileChange = (key: "fullName" | "profileImage", value: string) => {
     const next = { ...formData, [key]: value };
     setFormData(next);
-    markProfileCreatedOnce(next, selectedTemplate.gender);
+    markProfileCreatedOnce(next, selectedTemplate.gender, selectedTemplate.name);
+    if (key === "profileImage" && value.trim().length > 0 && !completedStepsRef.current.has("identity-photo")) {
+      completedStepsRef.current.add("identity-photo");
+      trackFormStepCompleted({
+        step_name: "Identity & Photo",
+        step_number: 1,
+      });
+    }
   };
 
   const handleDownloadPDF = async () => {
@@ -142,18 +186,15 @@ export function BiodataFormBuilder() {
       pdf.addImage(imgData, 'PNG', 0, 0, 675, captureHeight, undefined, 'FAST');
 
       pdf.save(`${formData.fullName.replace(/\s+/g, '_') || 'Biodata'}.pdf`);
-      const completionPercentage = calculateCompletionPercentage(formData);
-      trackProfileCompleted({
-        profile_type: selectedTemplate.gender,
-        template_id: selectedTemplate.id,
+      if (!hasCompletedBiodataRef.current) {
+        hasCompletedBiodataRef.current = true;
+        trackBiodataCompleted({
+          template_name: selectedTemplate.name,
+        });
+      }
+      trackPdfDownloaded({
         template_name: selectedTemplate.name,
-        completion_percentage: completionPercentage,
-        sections_count: formData.sections.length,
-        has_profile_image: Boolean(formData.profileImage),
-      });
-      trackEvent("biodata_pdf_downloaded", {
-        template_id: selectedTemplate.id,
-        template_name: selectedTemplate.name,
+        file_type: "pdf",
       });
     } catch (error) {
       console.error("Failed to generate PDF", error);
@@ -183,7 +224,8 @@ export function BiodataFormBuilder() {
       ),
     };
     setFormData(next);
-    markProfileCreatedOnce(next, selectedTemplate.gender);
+    touchedSectionsRef.current.add(sectionId);
+    markProfileCreatedOnce(next, selectedTemplate.gender, selectedTemplate.name);
   };
 
   const updateField = (
@@ -209,7 +251,8 @@ export function BiodataFormBuilder() {
       ),
     };
     setFormData(next);
-    markProfileCreatedOnce(next, selectedTemplate.gender);
+    touchedSectionsRef.current.add(sectionId);
+    markProfileCreatedOnce(next, selectedTemplate.gender, selectedTemplate.name);
   };
 
   const addField = (sectionId: string) => {
@@ -228,7 +271,8 @@ export function BiodataFormBuilder() {
       ),
     };
     setFormData(next);
-    markProfileCreatedOnce(next, selectedTemplate.gender);
+    touchedSectionsRef.current.add(sectionId);
+    markProfileCreatedOnce(next, selectedTemplate.gender, selectedTemplate.name);
     trackProfileUpdated({
       update_type: "add_field",
       completion_percentage: calculateCompletionPercentage(next),
@@ -269,7 +313,7 @@ export function BiodataFormBuilder() {
       ],
     };
     setFormData(next);
-    markProfileCreatedOnce(next, selectedTemplate.gender);
+    markProfileCreatedOnce(next, selectedTemplate.gender, selectedTemplate.name);
     trackProfileUpdated({
       update_type: "add_section",
       completion_percentage: calculateCompletionPercentage(next),
@@ -292,6 +336,9 @@ export function BiodataFormBuilder() {
 
   const resetForm = () => {
     hasCreatedProfileRef.current = false;
+    hasCompletedBiodataRef.current = false;
+    touchedSectionsRef.current.clear();
+    completedStepsRef.current.clear();
     trackEvent("builder_reset");
     setFormData(cloneDefaultData());
     setSelectedTemplateId(standardTemplates[0]?.id ?? "");
@@ -419,6 +466,7 @@ export function BiodataFormBuilder() {
                             suppressHydrationWarning
                             value={field.label}
                             onChange={(event) => updateField(section.id, field.id, "label", event.target.value)}
+                            onBlur={() => checkSectionStepCompleted(section.id, sIdx)}
                             className="w-[35%] rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-[0.9rem] font-bold text-slate-700 outline-none transition-all focus:border-[#b11e24]/30 focus:bg-white focus:ring-4 focus:ring-[#b11e24]/5"
                             placeholder="Label (e.g. Height)"
                           />
@@ -426,6 +474,7 @@ export function BiodataFormBuilder() {
                             suppressHydrationWarning
                             value={field.value}
                             onChange={(event) => updateField(section.id, field.id, "value", event.target.value)}
+                            onBlur={() => checkSectionStepCompleted(section.id, sIdx)}
                             className="w-[65%] rounded-2xl border border-slate-200 bg-white px-4 py-3.5 text-[0.9rem] font-medium text-slate-800 outline-none transition-all focus:border-[#b11e24]/30 focus:ring-4 focus:ring-[#b11e24]/5"
                             placeholder="Value (e.g. 5'10&quot;)"
                           />

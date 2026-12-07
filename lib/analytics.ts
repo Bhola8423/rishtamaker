@@ -159,17 +159,21 @@ function sanitizeParams(params: AnalyticsEventParams): Record<string, AnalyticsP
 }
 
 function callGtag(...args: unknown[]): void {
-  if (typeof window === "undefined" || !isAnalyticsEnabled()) {
-    return;
-  }
+  try {
+    if (typeof window === "undefined" || !isAnalyticsEnabled()) {
+      return;
+    }
 
-  window.dataLayer = window.dataLayer || [];
-  if (typeof window.gtag === "function") {
-    window.gtag(...args);
-    return;
-  }
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag === "function") {
+      window.gtag(...args);
+      return;
+    }
 
-  window.dataLayer.push(args);
+    window.dataLayer.push(args);
+  } catch {
+    // Never interrupt user flow if analytics fails
+  }
 }
 
 /**
@@ -225,12 +229,52 @@ export function trackPageView(pagePath: string, pageTitle?: string, pageLocation
 }
 
 export function trackEvent(eventName: string, params: AnalyticsEventParams = {}): void {
-  if (typeof window === "undefined" || !isAnalyticsEnabled()) {
-    return;
-  }
+  try {
+    if (typeof window === "undefined" || !isAnalyticsEnabled()) {
+      return;
+    }
 
-  initializeAnalytics();
-  callGtag("event", eventName, sanitizeParams(params));
+    initializeAnalytics();
+    callGtag("event", eventName, sanitizeParams(params));
+  } catch {
+    // Analytics errors must never break application behavior
+  }
+}
+
+/**
+ * Reusable Firebase/GA4-compatible logEvent wrapper routed through the single initialized G-28T8525JCG tag.
+ */
+export function logEvent(eventName: string, params: AnalyticsEventParams = {}): void {
+  trackEvent(eventName, params);
+}
+
+export function trackTemplateSelected(params: {
+  template_name: string;
+  template_category: string;
+}): void {
+  logEvent("template_selected", params);
+}
+
+export function trackBiodataStarted(params: { template_name: string }): void {
+  logEvent("biodata_started", params);
+}
+
+export function trackFormStepCompleted(params: {
+  step_name: string;
+  step_number: number;
+}): void {
+  logEvent("form_step_completed", params);
+}
+
+export function trackBiodataCompleted(params: { template_name: string }): void {
+  logEvent("biodata_completed", params);
+}
+
+export function trackPdfDownloaded(params: {
+  template_name: string;
+  file_type: "pdf";
+}): void {
+  logEvent("pdf_downloaded", params);
 }
 
 export function trackSignUp(params: { method: string; user_type?: string }): void {

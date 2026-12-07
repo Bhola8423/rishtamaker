@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Download, FileText, ImageIcon, Loader2, Share2, Check, Copy, X } from "lucide-react";
 import { generatePdf, generateImage } from "@/utils/generatePdf";
+import { trackPdfDownloaded } from "@/lib/analytics";
 
 const SHARE_MESSAGE = "I created my marriage biodata using Rishtamaker. You can try it here: https://rishtamaker.in";
 const SHARE_URL = "https://rishtamaker.in";
@@ -27,6 +28,10 @@ export function DownloadButton({ elementId, userName }: DownloadButtonProps) {
       await generatePdf({
         elementId,
         fileName: `biodata-${safeName}.pdf`,
+      });
+      trackPdfDownloaded({
+        template_name: "Standard Download",
+        file_type: "pdf",
       });
       setShowShareModal(true);
     } catch (error) {

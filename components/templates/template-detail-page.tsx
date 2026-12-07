@@ -2,7 +2,7 @@
 
 import React, { useEffect } from "react";
 import Link from "next/link";
-import { trackEvent } from "@/lib/analytics";
+import { trackEvent, trackTemplateSelected } from "@/lib/analytics";
 import { ArrowRight, CheckCircle2, Clock, Download, Heart, HeartHandshake, Palette, Sparkles, UserCheck } from "lucide-react";
 import { PageShell } from "@/components/shared/page-shell";
 import { BiodataCTA } from "@/components/biodata/CTA";
@@ -107,10 +107,9 @@ export function TemplateDetailPage({ templateId }: TemplateDetailPageProps) {
                 <Link
                   href={`/?template=${template.id}#builder`}
                   onClick={() =>
-                    trackEvent("select_template", {
-                      template_id: template.id,
+                    trackTemplateSelected({
                       template_name: template.name,
-                      source: "template_detail_hero",
+                      template_category: template.tags?.[0] ?? template.gender,
                     })
                   }
                   className="inline-flex h-14 items-center justify-center gap-3 rounded-full bg-[#b11e24] px-8 text-base font-bold text-white shadow-[0_20px_40px_rgba(177,30,36,0.25)] transition-all hover:scale-105 hover:bg-[#8b1c31]"
