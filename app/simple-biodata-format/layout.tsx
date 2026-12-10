@@ -1,15 +1,20 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Simple Marriage Biodata Format | Minimalist Matrimonial Designs",
-  description: "Create a simple and clean marriage biodata. Perfect for those who prefer a minimalist and professional look for their matrimonial profile.",
-  keywords: ["simple biodata format", "minimalist marriage biodata", "clean matrimonial profile", "basic biodata templates", "simple shaadi biodata"],
-  alternates: {
-    canonical: "https://rishtamaker.in/simple-biodata-format",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Simple Marriage Biodata Format | Clean One-Page Matrimonial Design",
+  description:
+    "Create a simple marriage biodata format with clean typography and clutter-free layout. Ideal for boy and girl matrimonial profiles with instant free PDF download.",
+  path: "/simple-biodata-format",
+  keywords: [
+    "simple marriage biodata format",
+    "simple marriage biodata design",
+    "one page marriage biodata format",
+    "clean biodata format for marriage",
+  ],
+  ogImage: "/images/simple-biodata-hero.png",
+});
 
-export default function SimpleLayout({
+export default function SimpleBiodataLayout({
   children,
 }: {
   children: React.ReactNode;

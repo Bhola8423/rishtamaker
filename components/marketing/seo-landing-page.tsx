@@ -29,17 +29,38 @@ interface SeoLandingPageProps {
   faqs: Array<{ q: string; a: string }>;
   gender?: "boy" | "girl";
   breadcrumbItems?: Array<{ name: string; url: string }>;
+  relatedLinks?: Array<{ label: string; href: string }>;
 }
 
-export function SeoLandingPage({ hero, seoContent, faqs, gender, breadcrumbItems }: SeoLandingPageProps) {
+export function SeoLandingPage({ hero, seoContent, faqs, gender, breadcrumbItems, relatedLinks }: SeoLandingPageProps) {
   return (
     <PageShell>
       {/* Hero Section */}
-      <section className="relative min-h-[85vh] flex items-center overflow-hidden bg-[#fffcfb] pt-20 pb-20">
+      <section className="relative min-h-[85vh] flex items-center overflow-hidden bg-[#fffcfb] pt-16 pb-20">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(177,30,36,0.06),_transparent_50%)]" />
         <div className="absolute -left-40 -top-40 h-[600px] w-[600px] rounded-full bg-red-500/[0.02] blur-[120px]" />
         
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          {breadcrumbItems && breadcrumbItems.length > 0 && (
+            <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-500">
+              {breadcrumbItems.map((item, idx) => {
+                const isLast = idx === breadcrumbItems.length - 1;
+                const href = item.url.replace("https://rishtamaker.in", "") || "/";
+                return (
+                  <React.Fragment key={item.url}>
+                    {idx > 0 && <span aria-hidden="true">/</span>}
+                    {isLast ? (
+                      <span className="text-[#b11e24]" aria-current="page">{item.name}</span>
+                    ) : (
+                      <Link href={href} className="hover:text-[#b11e24] transition-colors">
+                        {item.name}
+                      </Link>
+                    )}
+                  </React.Fragment>
+                );
+              })}
+            </nav>
+          )}
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="text-left">
               <div className="inline-flex items-center gap-2 rounded-full border border-[#b11e24]/20 bg-[#b11e24]/5 px-4 py-2 mb-8">
@@ -132,9 +153,28 @@ export function SeoLandingPage({ hero, seoContent, faqs, gender, breadcrumbItems
               <div className="grid gap-4 sm:grid-cols-2">
                 {seoContent.benefits.map((item, i) => (
                   <div key={i} className="flex items-start gap-2">
-                    <CheckCircle2 className="h-5 w-5 text-emerald-500 mt-0.5" />
+                    <CheckCircle2 className="h-5 w-5 text-emerald-500 mt-0.5 shrink-0" />
                     <span className="text-slate-600 text-sm">{item}</span>
                   </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {relatedLinks && relatedLinks.length > 0 && (
+            <div className="max-w-4xl mx-auto mt-14 text-center">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#9a6b16] mb-5">
+                Explore Related Guides & Formats
+              </h3>
+              <div className="flex flex-wrap justify-center gap-3">
+                {relatedLinks.map((link) => (
+                  <Link
+                    key={link.href + link.label}
+                    href={link.href}
+                    className="rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-all hover:border-[#b11e24]/40 hover:text-[#b11e24] hover:shadow-md"
+                  >
+                    {link.label}
+                  </Link>
                 ))}
               </div>
             </div>

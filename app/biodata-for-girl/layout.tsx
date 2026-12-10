@@ -1,13 +1,20 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Marriage Biodata for Girl | Download Bride Biodata Format",
-  description: "Create a beautiful marriage biodata for girls. Choose from elegant designs, fill in your details, and download a high-quality PDF for free.",
-  keywords: ["biodata format for girl", "marriage biodata for girl", "bride biodata format", "girl biodata for marriage", "shaadi biodata for girl", "marriage resume for girl", "matrimonial profile for girl"],
-  alternates: {
-    canonical: "https://rishtamaker.in/biodata-for-girl",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Marriage Biodata for Girl | Bride Biodata Format & Free PDF Download",
+  description:
+    "Create an elegant marriage biodata for girl or bride matrimonial profile format. Customize personal, education, and family details and download girl marriage biodata PDF free.",
+  path: "/biodata-for-girl",
+  keywords: [
+    "marriage biodata for girl",
+    "bride biodata format",
+    "girl marriage biodata pdf",
+    "simple biodata for girl marriage",
+    "bride matrimonial profile format",
+    "biodata format for girl",
+  ],
+  ogImage: "/images/biodata-girl-hero.png",
+});
 
 export default function GirlLayout({
   children,

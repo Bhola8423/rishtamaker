@@ -6,20 +6,35 @@ import { ArrowRight, Briefcase, GraduationCap, CheckCircle2, Star, ChevronRight,
 import { BiodataCTA } from "@/components/biodata/CTA";
 import { PopularTemplatesSection } from "@/components/marketing/popular-templates";
 
+import { createPageMetadata } from "@/lib/seo";
+
 interface Props {
   params: Promise<{ profession: string }>;
 }
 
+function formatProfessionName(slug: string): string {
+  return slug
+    .split("-")
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ");
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { profession } = await params;
-  const name = profession.charAt(0).toUpperCase() + profession.slice(1).replace("-", " ");
-  return {
-    title: `Marriage Biodata for ${name} | Professional ${name} Formats 2026`,
-    description: `Create a professional marriage biodata specifically designed for ${name}s. Highlight your career and educational achievements with our elite templates.`,
-    alternates: {
-      canonical: `https://rishtamaker.in/biodata-for/${profession}`,
-    },
-  };
+  const name = formatProfessionName(profession);
+  return createPageMetadata({
+    title: `Marriage Biodata for ${name} | Professional ${name} Formats`,
+    description: `Create a clean marriage biodata for ${name}s online without login or watermark. Highlight education, job profile, and family values and download your PDF free.`,
+    path: `/biodata-for/${profession}`,
+    keywords: [
+      `marriage biodata for ${name.toLowerCase()}`,
+      `biodata format for ${name.toLowerCase()}`,
+      `${name.toLowerCase()} marriage biodata pdf`,
+      "marriage biodata format",
+    ],
+    ogImage: "/images/profession-biodata-hero.png",
+  });
 }
 
 export async function generateStaticParams() {
@@ -29,39 +44,122 @@ export async function generateStaticParams() {
   }));
 }
 
-const professionDetails: Record<string, any> = {
+const professionDetails: Record<string, { intro: string; tips: string[]; guideLink?: { label: string; href: string } }> = {
   engineer: {
-    intro: "For Engineers, a biodata should highlight both technical pedigree and career growth. Whether you are in IT, Mechanical, or Civil engineering, your profile needs to reflect stability and ambition.",
-    tips: ["Mention your specific branch and college clearly.", "Highlight if you work in a reputed MNC or Government sector.", "Mention work-life balance and interests beyond coding/machines."]
+    intro: "For Engineers, a biodata should highlight both academic pedigree and career stability. Whether you work in IT, Mechanical, Civil, or Core Engineering, organize your degree, role, and location cleanly.",
+    tips: [
+      "Mention your B.Tech/B.E. or M.Tech branch and university clearly.",
+      "Highlight your designation, company type (MNC/PSU), and current work city.",
+      "Balance career highlights with hobbies and family values in your About Me section.",
+    ],
+    guideLink: { label: "Read IT & Engineer Biodata Guide", href: "/blog/marriage-biodata-for-it-professionals-software-engineers" },
+  },
+  "software-developer": {
+    intro: "Software Developers and IT professionals benefit from clean, modern single-page biodata templates that communicate tech role, work city or remote flexibility, and balanced family culture.",
+    tips: [
+      "State your exact role (e.g., Senior Software Engineer, Product Engineer) without dense technical jargon.",
+      "Include current work city and whether hybrid/relocation is open.",
+      "Choose a modern slate or split template with a crisp portrait photo.",
+    ],
+    guideLink: { label: "IT Professionals Biodata Samples", href: "/blog/marriage-biodata-for-it-professionals-software-engineers" },
   },
   doctor: {
-    intro: "Doctor matrimonial profiles require a balance of high educational achievement and compassionate personality. Specialization details are the most sought-after information in a doctor's biodata.",
-    tips: ["Clearly state your MBBS/MD/MS specialization.", "Mention your hospital affiliation or private clinic details.", "Highlight your busy schedule and dedication to the profession."]
+    intro: "Doctor matrimonial profiles require clarity across medical degrees, residency or practice status, and work schedule balance alongside warm family details.",
+    tips: [
+      "Clearly mention MBBS, MD, MS, BDS, or fellowship specialization.",
+      "State hospital affiliation, government medical service, or private clinic details.",
+      "Add supportive partner expectations suited for healthcare schedules.",
+    ],
   },
   teacher: {
-    intro: "A biodata for teachers should emphasize patience, values, and educational impact. Whether you teach in a school or a university, your profile should reflect a balanced and knowledgeable personality.",
-    tips: ["Mention your subject of expertise and level of teaching.", "Highlight your contribution to student success.", "Mention your hobbies related to reading or creative arts."]
+    intro: "A marriage biodata for Teachers highlights academic depth, patience, and strong family values—whether teaching in a school, coaching institute, or college.",
+    tips: [
+      "Mention your B.Ed/M.Ed/NET qualifications and subject specialization.",
+      "Note your school or college city and permanent hometown clearly.",
+      "Include personal interests like reading, music, or community activities.",
+    ],
+  },
+  "government-employee": {
+    intro: "Government employee biodatas (UPSC, State PSC, Banking, Railways, PSU, or SSC) should present cadre, department, current posting city, and transferability clearly and respectfully.",
+    tips: [
+      "Mention department/service, current designation, and posting location accurately.",
+      "Include clear educational background alongside parent and sibling details.",
+      "Use traditional maroon or clean classic border templates preferred by families.",
+    ],
+    guideLink: { label: "Government Employee Biodata Examples", href: "/blog/marriage-biodata-for-government-employees-format-examples" },
+  },
+  lawyer: {
+    intro: "Advocates and Legal professionals can highlight law university pedigree, High Court or corporate practice area, and long-term career stability in a neat one-page format.",
+    tips: [
+      "Specify LL.B./LL.M. alma mater and practice focus (Litigation or Corporate Law).",
+      "Present city of practice and bar enrollment details concisely.",
+      "Keep formatting structured with clean typography and modest partner expectations.",
+    ],
+  },
+  accountant: {
+    intro: "Chartered Accountants and Finance professionals benefit from crisp formatting showing professional credentials (CA, CS, CFA, MBA Finance) and current advisory or corporate role.",
+    tips: [
+      "Highlight CA/CFA/MBA qualifications and firm or corporate employer.",
+      "Mention work city and whether practice is independent or corporate.",
+      "Keep income figures optional or framed respectfully based on family preference.",
+    ],
+  },
+  banker: {
+    intro: "Banking professionals in PSU or private banks should outline designation, branch/corporate location, and family background neatly for straightforward matching.",
+    tips: [
+      "State bank type (Public Sector Bank, RBI, or Private/Investment Bank) and role.",
+      "Clarify current posting city and transfer expectations if applicable.",
+      "Keep all personal, educational, and family sections concise on one A4 page.",
+    ],
+  },
+  "business-owner": {
+    intro: "Entrepreneurs and Business Owners should clearly explain their industry vertical, family enterprise heritage or startup role, and city of operation without vague phrasing.",
+    tips: [
+      "Describe the specific business sector (manufacturing, retail, tech, exports, etc.).",
+      "Mention whether it is an established family business or self-founded venture.",
+      "Pair career stability with warm details about family structure and lifestyle.",
+    ],
+  },
+  "defence-personnel": {
+    intro: "Armed Forces officers and defence personnel deserve dignified biodata formats reflecting service branch, rank/commission status, and strong family values.",
+    tips: [
+      "Mention service branch (Army, Navy, Air Force) and present posting/unit location as appropriate.",
+      "Include educational academy or degree background clearly.",
+      "Share honest expectations regarding posting life and family support.",
+    ],
+    guideLink: { label: "Defence & Govt Biodata Guide", href: "/blog/marriage-biodata-for-government-employees-format-examples" },
   },
   default: {
-    intro: "A professional biodata is essential to highlight your career and family background. Our specialized formats help you present your professional journey with grace and authority.",
-    tips: ["Keep your career summary concise and clear.", "Highlight your educational milestones.", "Use AI to write a polite and professional bio."]
-  }
+    intro: "A well-structured marriage biodata helps present your educational milestones, career stability, and family values clearly to prospective matches.",
+    tips: [
+      "Highlight your highest degree, institution, current job role, and work city.",
+      "Use editable custom fields to write an authentic, warm About Me summary.",
+      "Choose a clean single-page layout and export a print-ready PDF without watermarks.",
+    ],
+  },
 };
 
 export default async function ProfessionBiodataPage({ params }: Props) {
   const { profession } = await params;
-  const name = profession.charAt(0).toUpperCase() + profession.slice(1).replace("-", " ");
+  const name = formatProfessionName(profession);
   const details = professionDetails[profession.toLowerCase()] || professionDetails.default;
 
   return (
     <PageShell>
       {/* Premium Corporate Hero Section */}
-      <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-slate-900 pt-20 pb-20">
+      <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-slate-900 pt-16 pb-20">
         {/* Animated Background Elements */}
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(99,102,241,0.1),_transparent_50%)]" />
         <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:16px_16px] opacity-25 pointer-events-none" />
         
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-400">
+            <Link href="/" className="hover:text-white transition-colors">Home</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/templates" className="hover:text-white transition-colors">Templates</Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-indigo-400" aria-current="page">Biodata for {name}</span>
+          </nav>
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <div className="text-left">
               <div className="inline-flex items-center gap-3 rounded-full border border-indigo-500/20 bg-indigo-500/5 px-4 py-2 mb-8 backdrop-blur-sm">
@@ -149,15 +247,34 @@ export default async function ProfessionBiodataPage({ params }: Props) {
         <div className="container mx-auto px-6 max-w-7xl text-center">
           <h3 className="text-2xl font-bold text-slate-900 mb-12">Browse Other Specialized Formats</h3>
           <div className="flex flex-wrap justify-center gap-4">
-            {["Engineer", "Doctor", "Teacher", "Lawyer", "Accountant", "Software Developer", "Business Owner"].map(p => (
+            {["Engineer", "Doctor", "Teacher", "Government Employee", "Software Developer", "Lawyer", "Accountant", "Banker", "Business Owner"].map(p => (
               <Link 
                 key={p} 
-                href={`/biodata-for/${p.toLowerCase().replace(" ", "-")}`}
-                className="px-8 py-4 rounded-2xl bg-white border border-slate-200 text-sm font-bold text-slate-600 hover:border-indigo-500 hover:text-indigo-600 hover:shadow-lg transition-all"
+                href={`/biodata-for/${p.toLowerCase().replace(/\s+/g, "-")}`}
+                className="px-6 py-3 rounded-2xl bg-white border border-slate-200 text-sm font-bold text-slate-600 hover:border-indigo-500 hover:text-indigo-600 hover:shadow-lg transition-all"
               >
                 Biodata for {p}
               </Link>
             ))}
+          </div>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link href="/marriage-biodata-format" className="rounded-full border border-slate-200 bg-white px-5 py-2 text-sm font-medium text-slate-700 hover:text-indigo-600">
+              Marriage Biodata Format
+            </Link>
+            <Link href="/marriage-biodata-pdf" className="rounded-full border border-slate-200 bg-white px-5 py-2 text-sm font-medium text-slate-700 hover:text-indigo-600">
+              Marriage Biodata PDF
+            </Link>
+            <Link href="/biodata-for-boy" className="rounded-full border border-slate-200 bg-white px-5 py-2 text-sm font-medium text-slate-700 hover:text-indigo-600">
+              Biodata for Boy
+            </Link>
+            <Link href="/biodata-for-girl" className="rounded-full border border-slate-200 bg-white px-5 py-2 text-sm font-medium text-slate-700 hover:text-indigo-600">
+              Biodata for Girl
+            </Link>
+            {details.guideLink && (
+              <Link href={details.guideLink.href} className="rounded-full border border-indigo-200 bg-indigo-50 px-5 py-2 text-sm font-semibold text-indigo-700 hover:bg-indigo-100">
+                {details.guideLink.label}
+              </Link>
+            )}
           </div>
         </div>
       </section>
@@ -189,7 +306,7 @@ export default async function ProfessionBiodataPage({ params }: Props) {
                 "name": `How to create a marriage biodata for ${name}?`,
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": `Simply choose a template on RishtaMaker, enter your professional and family details, use AI to write your bio, and download the PDF in 2 minutes.`
+                  "text": `Choose a clean template on RishtaMaker, enter your career, education, and family details in the live form builder, and download your ${name} marriage biodata PDF in 2 minutes without login or watermark.`
                 }
               },
               {
@@ -197,9 +314,23 @@ export default async function ProfessionBiodataPage({ params }: Props) {
                 "name": `Is there a specific format for ${name}s?`,
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": `Yes, we have designed specific templates that highlight professional achievements and stability, which are ideal for ${name} matrimonial profiles.`
+                  "text": `Yes. Our customizable templates highlight educational degrees, job profile, and family background cleanly on a single A4 page, making them ideal for ${name} matrimonial profiles.`
                 }
               }
+            ]
+          })
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rishtamaker.in" },
+              { "@type": "ListItem", "position": 2, "name": "Templates", "item": "https://rishtamaker.in/templates" },
+              { "@type": "ListItem", "position": 3, "name": `Biodata for ${name}`, "item": `https://rishtamaker.in/biodata-for/${profession}` }
             ]
           })
         }}

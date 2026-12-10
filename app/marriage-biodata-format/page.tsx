@@ -36,11 +36,11 @@ export default function MarriageBiodataFormatPage() {
         ],
       },
       {
-        title: "How to Choose the Right Matrimonial Biodata Format",
+        title: "One-Page & Latest Marriage Biodata Formats (2026 Styles)",
         text: [
-          <>Choosing the right <strong>matrimonial biodata format</strong> depends on your personal preferences and cultural background. Some families prefer a traditional layout with religious symbols and specific details like horoscope and gotra. Others prefer a modern, minimalist design that focuses more on career and personal interests.</>,
-          <>At RishtaMaker, we offer a variety of templates to suit both preferences. Whether you want a simple and elegant design or a more traditional and ornate layout, you can find the perfect format on our platform. Our templates are designed by experts to ensure they are easy to read and visually appealing.</>,
-          <>If you are looking for a format that balances tradition and modernity, our "Royal Maroon" or "Golden Vintage" templates are excellent choices. For a more modern approach, consider the "Ocean Minimal" or "Midnight Modern" designs.</>,
+          <>Families reviewing profiles on WhatsApp strongly prefer a <strong>one page marriage biodata format</strong> that fits cleanly without awkward page breaks. Depending on your background, you can choose between a <Link href="/simple-biodata-format" className="text-[#b11e24] hover:underline">simple marriage biodata format</Link>, a <Link href="/modern-marriage-biodata-template" className="text-[#b11e24] hover:underline">modern marriage biodata format</Link>, or a <Link href="/royal-marriage-biodata-template" className="text-[#b11e24] hover:underline">traditional marriage biodata format</Link>.</>,
+          <>Every RishtaMaker template is engineered as a <strong>latest marriage biodata format</strong> with locked A4 dimensions, clean margins, and clear visual hierarchy. Whether you want a <strong>marriage biodata format with photo</strong> or a minimalist <strong>professional marriage biodata format</strong>, you can preview your layout live before exporting.</>,
+          <>If you are preparing a profile from an Indian community tradition with custom Gotra, Nakshatra, Nikah, or Parish details, explore our <Link href="/community-marriage-biodata-formats" className="text-[#b11e24] hover:underline">community marriage biodata formats</Link> or check our <Link href="/blank-biodata-for-marriage-pdf" className="text-[#b11e24] hover:underline">blank marriage biodata format</Link> checklist.</>,
         ],
       },
       {
@@ -103,11 +103,25 @@ export default function MarriageBiodataFormatPage() {
     },
   ];
 
+  const relatedLinks = [
+    { label: "Simple Biodata Format", href: "/simple-biodata-format" },
+    { label: "Modern Biodata Format", href: "/modern-marriage-biodata-template" },
+    { label: "Royal Traditional Format", href: "/royal-marriage-biodata-template" },
+    { label: "Blank Fillable PDF Format", href: "/blank-biodata-for-marriage-pdf" },
+    { label: "Biodata Format With Photo", href: "/marriage-biodata-with-photo" },
+    { label: "Marriage Biodata PDF", href: "/marriage-biodata-pdf" },
+    { label: "Biodata for Boy", href: "/biodata-for-boy" },
+    { label: "Biodata for Girl", href: "/biodata-for-girl" },
+    { label: "Community & Religion Formats", href: "/community-marriage-biodata-formats" },
+    { label: "NRI Marriage Biodata Guide", href: "/blog/marriage-biodata-for-nris-format-details-tips" },
+  ];
+
   return (
     <SeoLandingPage
       hero={heroData}
       seoContent={seoContentData}
       faqs={faqs}
+      relatedLinks={relatedLinks}
       breadcrumbItems={[
         { name: "Home", url: "https://rishtamaker.in" },
         { name: "Marriage Biodata Format", url: "https://rishtamaker.in/marriage-biodata-format" }

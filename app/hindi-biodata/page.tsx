@@ -41,6 +41,11 @@ export default function HindiBiodataPage() {
         <div className="absolute -left-40 -top-40 h-[600px] w-[600px] rounded-full bg-amber-500/[0.03] blur-[120px]" />
         
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-500">
+            <Link href="/" className="hover:text-amber-700 transition-colors">Home</Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-amber-700" aria-current="page">Hindi Biodata</span>
+          </nav>
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="text-left">
               <div className="inline-flex items-center gap-2 rounded-full border border-amber-600/20 bg-amber-50 px-4 py-2 mb-8">
@@ -199,7 +204,7 @@ export default function HindiBiodataPage() {
           <div className="grid md:grid-cols-4 gap-12">
             {[
               { icon: <Languages className="h-8 w-8" />, t: "शुद्ध हिंदी फॉन्ट", d: "सुंदर और पठनीय हिंदी फोंट्स।" },
-              { icon: <Sparkles className="h-8 w-8" />, t: "AI बायो जनरेटर", d: "AI से हिंदी परिचय लिखें।" },
+              { icon: <Sparkles className="h-8 w-8" />, t: "कस्टम फील्ड्स", d: "अपनी पसंद के अनुसार फील्ड जोड़ें या बदलें।" },
               { icon: <Download className="h-8 w-8" />, t: "फ्री PDF डाउनलोड", d: "हाई-क्वालिटी PDF डाउनलोड करें।" },
               { icon: <CheckCircle className="h-8 w-8" />, t: "पारंपरिक डिजाइन", d: "संस्कृति के अनुकूल लेआउट।" }
             ].map((f, i) => (
@@ -209,7 +214,7 @@ export default function HindiBiodataPage() {
                     {f.icon}
                   </div>
                 </div>
-                <h4 className="text-xl font-bold mb-3">{f.t}</h4>
+                <h3 className="text-xl font-bold mb-3">{f.t}</h3>
                 <p className="text-slate-400 text-sm">{f.d}</p>
               </div>
             ))}
@@ -239,6 +244,24 @@ export default function HindiBiodataPage() {
               </details>
             ))}
           </div>
+          <div className="mt-12 flex flex-wrap justify-center gap-3">
+            {[
+              { label: "हिंदी बायोडाटा गाइड (Sample)", href: "/blog/how-to-write-perfect-marriage-biodata-in-hindi" },
+              { label: "हिंदी में बायोडाटा कैसे बनाएं", href: "/blog/marriage-biodata-in-hindi" },
+              { label: "Marriage Biodata Format", href: "/marriage-biodata-format" },
+              { label: "Biodata for Boy", href: "/biodata-for-boy" },
+              { label: "Biodata for Girl", href: "/biodata-for-girl" },
+              { label: "Free Templates", href: "/templates" },
+            ].map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-all hover:border-amber-500 hover:text-amber-700"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -260,6 +283,19 @@ export default function HindiBiodataPage() {
                 "text": f.a
               }
             }))
+          })
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rishtamaker.in" },
+              { "@type": "ListItem", "position": 2, "name": "Hindi Biodata", "item": "https://rishtamaker.in/hindi-biodata" }
+            ]
           })
         }}
       />

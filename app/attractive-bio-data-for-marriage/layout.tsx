@@ -1,18 +1,19 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Attractive Bio Data for Marriage | Beautiful Matrimonial Designs",
-  description: "Create an attractive bio data for marriage online. Choose from a selection of beautiful, clean, and modern template designs. Free high-quality PDF downloads.",
-  keywords: ["attractive bio data for marriage", "beautiful bio data for marriage", "attractive matrimonial profile", "attractive marriage biodata design"],
-  alternates: {
-    canonical: "https://rishtamaker.in/attractive-bio-data-for-marriage",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Attractive Bio Data for Marriage | Modern Matrimonial Designs",
+  description:
+    "Create an attractive bio data for marriage online. Choose from clean floral, traditional, and modern template designs with free no-watermark PDF downloads.",
+  path: "/attractive-bio-data-for-marriage",
+  keywords: [
+    "attractive bio data for marriage",
+    "beautiful bio data for marriage",
+    "attractive matrimonial profile",
+    "attractive marriage biodata design",
+  ],
+  ogImage: "/images/marriage-biodata-hero.png",
+});
 
-export default function AttractiveBioDataLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function AttractiveBioDataLayout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

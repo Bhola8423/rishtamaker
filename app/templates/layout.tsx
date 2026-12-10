@@ -1,13 +1,20 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Marriage Biodata Template | Download Format & Designs",
-  description: "Browse 12+ premium marriage biodata templates. Choose from professional, modern, and traditional formats for boys and girls. Download high-quality PDF in minutes.",
-  keywords: ["marriage biodata template", "marriage biodata maker", "free marriage biodata template", "editable marriage biodata", "online marriage biodata", "marriage biodata design", "simple marriage biodata format", "modern marriage biodata", "professional marriage biodata", "attractive marriage biodata"],
-  alternates: {
-    canonical: "https://rishtamaker.in/templates",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Marriage Biodata Templates | 10+ Free Modern & Traditional Designs",
+  description:
+    "Browse 10+ free marriage biodata templates and royal designs for boy and girl. Preview floral, modern slate, and traditional formats and export PDF without watermark.",
+  path: "/templates",
+  keywords: [
+    "marriage biodata template",
+    "free marriage biodata template",
+    "marriage biodata design",
+    "modern marriage biodata template",
+    "royal marriage biodata template",
+    "floral marriage biodata template",
+  ],
+  ogImage: "/images/templates-hero-3d.png",
+});
 
 export default function TemplatesLayout({
   children,

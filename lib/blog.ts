@@ -761,7 +761,7 @@ Below is a structured text example representing a complete, well-spaced Hindu pr
 
 ---
 
-By adhering to these structure and design guidelines, you respect traditional values while presenting yourself as a modern, organized professional. This balance is key to catching the eye of compatible matches.
+By adhering to these structure and design guidelines, you respect traditional values while presenting yourself as a modern, organized professional. You can customize Gotra, Rashi, and Kundli rows live inside our [Community & Religion Marriage Biodata Formats](/community-marriage-biodata-formats) hub or preview our [Royal Maroon Hindu Template](/template/hindu-biodata-template).
     `,
     coverImage: "/images/blog/hindu-marriage-biodata.png",
     date: "2026-05-26",
@@ -876,7 +876,7 @@ To create a visually appealing, premium biodata, follow these design practices:
 
 ---
 
-By presenting your deen and dunya details truthfully and beautifully, you invite compatible families to reach out with respect and shared purpose.
+By presenting your deen and dunya details truthfully and beautifully, you invite compatible families to reach out with respect and shared purpose. You can edit section headings and add Maslak or Wali contact rows directly on our [Community Marriage Biodata Formats](/community-marriage-biodata-formats) page and download a crisp PDF free.
     `,
     coverImage: "/images/blog/muslim-marriage-biodata.png",
     date: "2026-05-26",
@@ -2658,7 +2658,7 @@ You do not need an expensive studio shoot. With a phone camera and good daylight
 
 ---
 
-Got a clear, smiling photo ready on your phone? Upload it in one tap inside our [Free Biodata Builder](/#builder) and preview how cleanly it fits into [Golden Floral](/template/floral-cream), [Royal Maroon](/template/hindu-biodata-template), or [Ocean Minimal](/template/ocean-wave).
+Got a clear, smiling photo ready on your phone? Upload it in one tap inside our [Free Biodata Builder](/#builder), browse [Marriage Biodata With Photo & Border Designs](/marriage-biodata-with-photo), and preview how cleanly it fits into [Golden Floral](/template/floral-cream), [Royal Maroon](/template/hindu-biodata-template), or [Ocean Minimal](/template/ocean-wave).
     `,
     coverImage: "/images/blog/best-photo-marriage-biodata.png",
     date: "2026-12-06T17:02:00Z",

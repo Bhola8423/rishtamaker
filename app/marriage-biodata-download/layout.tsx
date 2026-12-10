@@ -1,13 +1,20 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Marriage Biodata Download | Free Editable Matrimonial Profiles",
-  description: "Create and download your marriage biodata instantly. Choose from professional, printable templates, fill in your details, and download a high-quality PDF for free.",
-  keywords: ["marriage biodata download", "biodata download", "download marriage biodata format", "free marriage biodata pdf", "matrimonial profile download"],
-  alternates: {
-    canonical: "https://rishtamaker.in/marriage-biodata-download",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Marriage Biodata Download Free | Instant PDF Without Login or Watermark",
+  description:
+    "Download your marriage biodata PDF free in 2 minutes. Customize editable matrimonial templates online from mobile or desktop with no sign-up and no watermark.",
+  path: "/marriage-biodata-download",
+  keywords: [
+    "marriage biodata download",
+    "marriage biodata pdf download",
+    "marriage biodata format download free",
+    "biodata download",
+    "marriage biodata maker without watermark",
+    "marriage biodata maker without login",
+  ],
+  ogImage: "/images/marriage-biodata-hero.png",
+});
 
 export default function MarriageBiodataDownloadLayout({
   children,

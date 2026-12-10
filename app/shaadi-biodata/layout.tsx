@@ -1,18 +1,19 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Shaadi Biodata Maker | Matrimonial Biodata Format & Template",
-  description: "Create a beautiful shaadi biodata or matrimonial profile online. Choose from professional wedding biodata formats, fill in your details, and download a free PDF instantly.",
-  keywords: ["shaadi biodata", "matrimonial biodata", "wedding biodata format", "marriage resume format", "biodata format for marriage"],
-  alternates: {
-    canonical: "https://rishtamaker.in/shaadi-biodata",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Shaadi Biodata Maker | Free Matrimonial Biodata Format & PDF",
+  description:
+    "Create a clean shaadi biodata online with our free shaadi biodata maker. Customize traditional or modern designs and download a crisp PDF in minutes.",
+  path: "/shaadi-biodata",
+  keywords: [
+    "shaadi biodata",
+    "shaadi biodata maker",
+    "matrimonial biodata",
+    "wedding biodata format",
+  ],
+  ogImage: "/images/marriage-biodata-hero.png",
+});
 
-export default function ShaadiBiodataLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function ShaadiBiodataLayout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

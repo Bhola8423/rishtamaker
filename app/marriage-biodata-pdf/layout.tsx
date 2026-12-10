@@ -1,13 +1,21 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Marriage Biodata PDF | Download Editable Biodata PDF Online",
-  description: "Create and download your marriage biodata PDF instantly. Choose from professional templates, fill in your details, and get a high-quality PDF for free.",
-  keywords: ["marriage biodata pdf", "biodata pdf", "editable biodata pdf", "biodata download", "shaadi biodata pdf"],
-  alternates: {
-    canonical: "https://rishtamaker.in/marriage-biodata-pdf",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Free Marriage Biodata PDF | Download Editable Print-Ready Biodata PDF",
+  description:
+    "Create and download a free marriage biodata PDF online with no login and no watermark. Customize boy or girl biodata format for marriage PDF and export a print-ready A4 file.",
+  path: "/marriage-biodata-pdf",
+  keywords: [
+    "marriage biodata pdf",
+    "biodata format for marriage pdf",
+    "free marriage biodata pdf",
+    "editable marriage biodata",
+    "print-ready marriage biodata",
+    "marriage biodata pdf maker",
+    "shaadi biodata pdf",
+  ],
+  ogImage: "/images/marriage-biodata-hero.png",
+});
 
 export default function PdfLayout({
   children,

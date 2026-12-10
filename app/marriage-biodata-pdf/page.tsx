@@ -22,9 +22,9 @@ export default function MarriageBiodataPdfPage() {
       {
         title: "The Importance of a High-Quality Marriage Biodata PDF",
         text: [
-          <>When it comes to arranged marriages, sharing a <strong>marriage biodata pdf</strong> is the most common and effective way to introduce yourself. A PDF file is universally accessible, retains its formatting across all devices, and looks professional when printed or shared on messaging apps like WhatsApp. Unlike Word documents, a PDF ensures that your carefully arranged details look exactly as intended.</>,
-          <>Many families judge the seriousness of a proposal by the quality of the biodata. A cluttered or poorly formatted document can create a negative impression. By using a structured <strong>biodata pdf</strong>, you demonstrate attention to detail and respect for the process. You can explore our <Link href="/templates" className="text-[#b11e24] hover:underline">templates</Link> to find a design that suits your personality.</>,
-          <>At RishtaMaker, we specialize in helping you create stunning PDFs that stand out. Our templates are optimized for readability and aesthetic appeal, ensuring that your profile makes the best first impression possible.</>,
+          <>When it comes to arranged marriages, sharing a <strong>marriage biodata PDF</strong> is the most reliable way to introduce yourself. A clean <strong>biodata format for marriage PDF</strong> preserves exact fonts, alignment, and photo placement across Android, iOS, and desktop screens. Unlike Word documents, your layout never shifts when forwarded on WhatsApp.</>,
+          <>With RishtaMaker&apos;s <strong>marriage biodata PDF maker</strong>, you can create a <strong>free marriage biodata PDF</strong> online without login or hidden watermarks. Pick a layout from our <Link href="/templates" className="text-[#b11e24] hover:underline">free templates gallery</Link>, customize every section, and export a <strong>print-ready marriage biodata</strong> file in under 2 minutes.</>,
+          <>Prefer comparing offline editing vs PDF first? See our <Link href="/marriage-biodata-format-in-word" className="text-[#b11e24] hover:underline">marriage biodata in Word vs PDF</Link> breakdown or head to the <Link href="/marriage-biodata-download" className="text-[#b11e24] hover:underline">instant biodata download</Link> page.</>,
         ],
       },
       {
@@ -103,11 +103,22 @@ export default function MarriageBiodataPdfPage() {
     },
   ];
 
+  const relatedLinks = [
+    { label: "Marriage Biodata Download", href: "/marriage-biodata-download" },
+    { label: "Marriage Biodata Format", href: "/marriage-biodata-format" },
+    { label: "Blank Biodata PDF", href: "/blank-biodata-for-marriage-pdf" },
+    { label: "PDF vs Word Guide", href: "/marriage-biodata-format-in-word" },
+    { label: "Biodata With Photo", href: "/marriage-biodata-with-photo" },
+    { label: "Biodata for Boy PDF", href: "/biodata-for-boy" },
+    { label: "Biodata for Girl PDF", href: "/biodata-for-girl" },
+  ];
+
   return (
     <SeoLandingPage
       hero={heroData}
       seoContent={seoContentData}
       faqs={faqs}
+      relatedLinks={relatedLinks}
       breadcrumbItems={[
         { name: "Home", url: "https://rishtamaker.in" },
         { name: "Marriage Biodata PDF", url: "https://rishtamaker.in/marriage-biodata-pdf" }

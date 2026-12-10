@@ -95,6 +95,8 @@ export function SiteFooter() {
               <li><Link href="/biodata-for-girl" className="hover:text-white transition-colors">Biodata for Girl</Link></li>
               <li><Link href="/marriage-biodata-format" className="hover:text-white transition-colors">Marriage Biodata Format</Link></li>
               <li><Link href="/marriage-biodata-pdf" className="hover:text-white transition-colors">Marriage Biodata PDF</Link></li>
+              <li><Link href="/community-marriage-biodata-formats" className="hover:text-white transition-colors">Community Formats</Link></li>
+              <li><Link href="/second-marriage-biodata-format" className="hover:text-white transition-colors">Second Marriage Biodata</Link></li>
             </ul>
           </div>
 
@@ -139,6 +141,9 @@ export function SiteFooter() {
             <Link href="/elegant-marriage-biodata-design" className="hover:text-[#D7A347] transition-colors">Elegant Marriage Biodata</Link>
             <Link href="/royal-marriage-biodata-template" className="hover:text-[#D7A347] transition-colors">Royal Marriage Biodata</Link>
             <Link href="/attractive-bio-data-for-marriage" className="hover:text-[#D7A347] transition-colors">Attractive Marriage Biodata</Link>
+            <Link href="/marriage-biodata-with-photo" className="hover:text-[#D7A347] transition-colors">Marriage Biodata With Photo</Link>
+            <Link href="/community-marriage-biodata-formats" className="hover:text-[#D7A347] transition-colors">Hindu &amp; Muslim Biodata Formats</Link>
+            <Link href="/second-marriage-biodata-format" className="hover:text-[#D7A347] transition-colors">Second Marriage Biodata</Link>
           </div>
         </div>
 

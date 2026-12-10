@@ -272,31 +272,31 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-slate-800">What is a Marriage Biodata?</h3>
             <p className="text-base text-slate-600 leading-relaxed">
-              A <span className="font-semibold text-slate-800">marriage biodata</span> (also known as a <span className="font-semibold text-slate-800">shaadi biodata</span> or <span className="font-semibold text-slate-800">matrimonial biodata</span>) is an essential document in the process of arranged marriages. It serves as your <span className="font-semibold text-slate-800">marriage resume</span> or <span className="font-semibold text-slate-800">marriage CV format</span>, providing a first introduction to potential life partners and their families.
+              A <span className="font-semibold text-slate-800">marriage biodata</span> (also called a <span className="font-semibold text-slate-800">shaadi biodata</span> or <span className="font-semibold text-slate-800">matrimonial biodata</span>) is a structured summary of your personal background, education, career, and family details. Using our <span className="font-semibold text-slate-800">biodata maker for marriage</span> helps families evaluate compatibility smoothly right from the first introduction.
             </p>
           </div>
 
           {/* Block 2 */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold text-slate-800">Free Marriage Biodata Template</h3>
+            <h3 className="text-xl font-bold text-slate-800">Free Online Marriage Biodata Creator & Generator</h3>
             <p className="text-base text-slate-600 leading-relaxed">
-              At RishtaMaker, we offer an extensive collection of <span className="font-semibold text-slate-800">marriage biodata template</span> options. Whether you need an <span className="font-semibold text-slate-800">editable marriage biodata</span> or a <span className="font-semibold text-slate-800">modern marriage biodata</span>, our designs are optimized for impact. Our <span className="font-semibold text-slate-800">marriage biodata maker</span> ensures you can create an <span className="font-semibold text-slate-800">attractive marriage biodata</span> in minutes.
+              Built as a fast <span className="font-semibold text-slate-800">online marriage biodata maker</span>, RishtaMaker lets you edit every field live with zero design skills. Our <span className="font-semibold text-slate-800">marriage biodata creator</span> works without login or sign-up, so you can customize an <span className="font-semibold text-slate-800">editable marriage biodata</span> from your mobile phone or laptop in minutes.
             </p>
           </div>
 
           {/* Block 3 */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold text-slate-800">Professional Marriage Biodata Design</h3>
+            <h3 className="text-xl font-bold text-slate-800">Formats With Photo, Simple & Royal Designs</h3>
             <p className="text-base text-slate-600 leading-relaxed">
-              Our <span className="font-semibold text-slate-800">marriage biodata design</span> philosophy focuses on elegance and clarity. From a <span className="font-semibold text-slate-800">simple marriage biodata format</span> to a more complex <span className="font-semibold text-slate-800">professional marriage biodata</span>, we provide choices that suit every family's needs. Experience the best <span className="font-semibold text-slate-800">online marriage biodata</span> creation process.
+              Pick from classic traditional frames, floral borders, or clean one-page minimalist layouts. Whether you need a <span className="font-semibold text-slate-800">marriage biodata format with photo</span>, a <span className="font-semibold text-slate-800">simple marriage biodata format</span>, or tailored profiles for boys and girls, every template adjusts cleanly to fit A4 proportions.
             </p>
           </div>
 
           {/* Block 4 */}
           <div className="space-y-4">
-            <h3 className="text-xl font-bold text-slate-800">Online Bio Data for Marriage</h3>
+            <h3 className="text-xl font-bold text-slate-800">Download Print-Ready PDF Without Watermark</h3>
             <p className="text-base text-slate-600 leading-relaxed">
-              Creating your <span className="font-semibold text-slate-800">bio data for marriage</span> is simple with our online tool. Simply fill in your details, choose a <span className="font-semibold text-slate-800">marriage biodata format</span>, and download your <span className="font-semibold text-slate-800">marriage biodata pdf</span> instantly. Our PDF downloads are high-quality and ready to be shared on WhatsApp.
+              Our <span className="font-semibold text-slate-800">free biodata maker online</span> exports crisp, <span className="font-semibold text-slate-800">no-watermark marriage biodata PDF</span> files ready for WhatsApp sharing and printing. Need step-by-step guidance? Read our <Link href="/blog/how-to-make-marriage-biodata" className="font-semibold text-[#b11e24] hover:underline">how to make marriage biodata</Link> guide or compare layouts in our <Link href="/marriage-biodata-format" className="font-semibold text-[#b11e24] hover:underline">marriage biodata format</Link> hub.
             </p>
           </div>
         </div>
@@ -306,15 +306,15 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
           <h3 className="text-xl font-bold text-slate-800 mb-6 text-center">Key Benefits of Using RishtaMaker</h3>
           <div className="grid gap-4 sm:grid-cols-2">
             {[
-              "100% Free to use for standard templates",
-              "No registration or login required",
-              "Mobile-friendly builder interface",
-              "Secure and private - your data is not stored",
-              "High-quality PDF export ready for print",
-              "Support for Hindi and regional languages",
+              "100% Free to use for all 10 standard templates",
+              "No login or registration required — create anonymously",
+              "No watermark on final downloaded marriage biodata PDFs",
+              "Mobile-friendly editor — make your biodata from mobile",
+              "Secure and private — your personal data is never stored",
+              "Add, remove, or rename custom sections and fields",
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-2">
-                <svg className="h-5 w-5 text-emerald-500 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
+                <svg className="h-5 w-5 text-emerald-500 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
                 <span className="text-slate-600 text-sm">{item}</span>
               </div>
             ))}
@@ -322,19 +322,26 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
         </div>
 
         {/* Quick Links / Explore Categories */}
-        <div className="max-w-4xl mx-auto mt-12 text-center">
+        <div className="max-w-5xl mx-auto mt-12 text-center">
           <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#9a6b16] mb-6">
-            Explore Categories
+            Explore Biodata Formats, Templates & Guides
           </h3>
           <div className="flex flex-wrap justify-center gap-3">
             {[
+              { label: "Marriage Biodata Format", href: "/marriage-biodata-format" },
+              { label: "Marriage Biodata PDF", href: "/marriage-biodata-pdf" },
+              { label: "Marriage Biodata Download", href: "/marriage-biodata-download" },
               { label: "Biodata for Boy", href: "/biodata-for-boy" },
               { label: "Biodata for Girl", href: "/biodata-for-girl" },
-              { label: "Marriage Biodata Format", href: "/marriage-biodata-format" },
-              { label: "Marriage Biodata PDF", href: "/#builder" },
-              { label: "Hindi Biodata", href: "/hindi-biodata" },
-              { label: "Blog", href: "/blog" },
-              { label: "Templates", href: "/templates" },
+              { label: "All Free Templates", href: "/templates" },
+              { label: "Simple Biodata Format", href: "/simple-biodata-format" },
+              { label: "Modern Biodata Template", href: "/modern-marriage-biodata-template" },
+              { label: "Royal Biodata Template", href: "/royal-marriage-biodata-template" },
+              { label: "Biodata With Photo", href: "/marriage-biodata-with-photo" },
+              { label: "Community & Religion Formats", href: "/community-marriage-biodata-formats" },
+              { label: "Second Marriage Biodata", href: "/second-marriage-biodata-format" },
+              { label: "Hindi Biodata (हिंदी)", href: "/hindi-biodata" },
+              { label: "Matrimonial Blog & NRI Guide", href: "/blog" },
             ].map(item => (
               <Link
                 key={item.label}
@@ -500,15 +507,15 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
               },
               {
                 question: "Is RishtaMaker free?",
-                answer: "Yes, RishtaMaker offers a free biodata builder. You can create and download your biodata without paying anything. We also offer premium templates for a small fee.",
+                answer: "Yes, RishtaMaker offers a free marriage biodata maker without login or registration. All 10 standard templates can be customized and downloaded as a crisp PDF with no watermark. One optional premium template is available separately.",
               },
               {
-                question: "Can I download biodata PDF?",
-                answer: "Yes, once you fill in your details and select a template, you can instantly download your biodata in high-quality PDF format.",
+                question: "Can I download biodata PDF on mobile without a watermark?",
+                answer: "Yes, once you fill in your details and select a template on mobile or desktop, you can instantly download a print-ready marriage biodata PDF with zero watermarks.",
               },
               {
                 question: "Which biodata format is best for marriage?",
-                answer: "The best format is one that is clean, easy to read, and presents your information clearly. RishtaMaker offers both traditional and modern formats to suit your preference.",
+                answer: "A clean one-page format that highlights Personal Details, Education & Career, Family Background, and Partner Preferences is best. RishtaMaker offers traditional, floral, and modern templates for both boys and girls.",
               },
             ].map((faq) => (
               <details
@@ -570,15 +577,15 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
                 "name": "Is RishtaMaker free?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, RishtaMaker offers a free biodata builder. You can create and download your biodata without paying anything. We also offer premium templates for a small fee."
+                  "text": "Yes, RishtaMaker offers a free marriage biodata maker without login or registration. All 10 standard templates can be customized and downloaded as a crisp PDF with no watermark. One optional premium template is available separately."
                 }
               },
               {
                 "@type": "Question",
-                "name": "Can I download biodata PDF?",
+                "name": "Can I download biodata PDF on mobile without a watermark?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes, once you fill in your details and select a template, you can instantly download your biodata in high-quality PDF format."
+                  "text": "Yes, once you fill in your details and select a template on mobile or desktop, you can instantly download a print-ready marriage biodata PDF with zero watermarks."
                 }
               },
               {
@@ -586,7 +593,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
                 "name": "Which biodata format is best for marriage?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The best format is one that is clean, easy to read, and presents your information clearly. RishtaMaker offers both traditional and modern formats to suit your preference."
+                  "text": "A clean one-page format that highlights Personal Details, Education & Career, Family Background, and Partner Preferences is best. RishtaMaker offers traditional, floral, and modern templates for both boys and girls."
                 }
               }
             ]
@@ -603,12 +610,7 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
             "@type": "Organization",
             "name": "RishtaMaker",
             "url": "https://rishtamaker.in",
-            "logo": "https://rishtamaker.in/images/short_logo.png",
-            "sameAs": [
-              "https://www.facebook.com/rishtamaker",
-              "https://www.instagram.com/rishtamaker",
-              "https://twitter.com/rishtamaker"
-            ]
+            "logo": "https://rishtamaker.in/images/short_logo.png"
           })
         }}
       />
@@ -620,7 +622,34 @@ export function Homepage({ recentPosts }: { recentPosts: BlogPostSummary[] }) {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebSite",
+            "name": "RishtaMaker",
             "url": "https://rishtamaker.in"
+          })
+        }}
+      />
+
+      {/* SoftwareApplication Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "RishtaMaker Online Marriage Biodata Maker",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Web Browser",
+            "url": "https://rishtamaker.in",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            },
+            "featureList": [
+              "Free marriage biodata maker without login",
+              "10+ customizable biodata templates for boy and girl",
+              "Photo upload and live preview",
+              "Instant print-ready PDF download without watermark"
+            ]
           })
         }}
       />

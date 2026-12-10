@@ -1,18 +1,19 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Matrimonial Biodata Maker | Professional Marriage Biodata Template",
-  description: "Create a beautiful matrimonial biodata online for marriage. Select from modern templates, customize sections, and download your free marriage profile PDF instantly.",
-  keywords: ["matrimonial biodata", "biodata for marriage", "marriage biodata maker", "wedding biodata format"],
-  alternates: {
-    canonical: "https://rishtamaker.in/matrimonial-biodata",
-  },
-};
+export const metadata = createPageMetadata({
+  title: "Matrimonial Biodata Maker | Professional Marriage Profile Format",
+  description:
+    "Create a clean matrimonial biodata online for free. Choose modern or traditional templates, edit sections live, and download your marriage biodata PDF.",
+  path: "/matrimonial-biodata",
+  keywords: [
+    "matrimonial biodata",
+    "matrimonial biodata maker",
+    "biodata for marriage",
+    "wedding biodata format",
+  ],
+  ogImage: "/images/marriage-biodata-hero.png",
+});
 
-export default function MatrimonialBiodataLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function MatrimonialBiodataLayout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

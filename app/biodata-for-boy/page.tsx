@@ -24,7 +24,7 @@ export default function BiodataForBoyPage() {
         text: [
           <>In the context of arranged marriages, the <strong>biodata format for boy</strong> plays a crucial role in creating a positive first impression. It is often the first piece of information a bride's family receives about a potential groom. Therefore, it needs to be professional, clean, and comprehensive. A well-organized document reflects your seriousness and respect for the process.</>,
           <>Many boys make the mistake of using casual layouts or not providing enough details about their career and family. In competitive matrimonial searches, a professional design can make a significant difference. You can explore our <Link href="/templates" className="text-[#b11e24] hover:underline">template pages</Link> to find a style that matches your professional standing.</>,
-          <>A good profile should strike a balance between personal details and professional achievements. It should showcase not just what you do, but also who you are as a person and what values you hold dear.</>,
+          <>Whether you want a <strong>simple biodata for boy marriage</strong> or an executive <strong>groom matrimonial profile format</strong>, our layouts present education, career, family background, and horoscope details cleanly on a single page. Start customizing below and export your <strong>boy marriage biodata PDF</strong> free with no watermark or login.</>,
         ],
       },
       {
@@ -104,12 +104,23 @@ export default function BiodataForBoyPage() {
     },
   ];
 
+  const relatedLinks = [
+    { label: "Biodata for Girl", href: "/biodata-for-girl" },
+    { label: "Simple Biodata Format", href: "/simple-biodata-format" },
+    { label: "Marriage Biodata PDF", href: "/marriage-biodata-pdf" },
+    { label: "Engineer Biodata", href: "/biodata-for/engineer" },
+    { label: "Software Developer Biodata", href: "/biodata-for/software-developer" },
+    { label: "Government Employee Biodata", href: "/biodata-for/government-employee" },
+    { label: "Boy Biodata Sample Guide", href: "/blog/best-marriage-biodata-format-for-boy-with-samples" },
+  ];
+
   return (
     <SeoLandingPage
       hero={heroData}
       seoContent={seoContentData}
       faqs={faqs}
       gender="boy"
+      relatedLinks={relatedLinks}
       breadcrumbItems={[
         { name: "Home", url: "https://rishtamaker.in" },
         { name: "Biodata for Boy", url: "https://rishtamaker.in/biodata-for-boy" }

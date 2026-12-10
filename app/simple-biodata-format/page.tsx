@@ -31,6 +31,11 @@ export default function SimpleBiodataFormatPage() {
         <div className="absolute inset-0 bg-[radial-gradient(#94a3b8_0.75px,transparent_0.75px)] [background-size:24px_24px] opacity-20 pointer-events-none" />
         
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-500">
+            <Link href="/" className="hover:text-[#b11e24] transition-colors">Home</Link>
+            <span aria-hidden="true">/</span>
+            <span className="text-[#b11e24]" aria-current="page">Simple Biodata Format</span>
+          </nav>
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <div className="text-left">
               <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 mb-8">
@@ -126,10 +131,23 @@ export default function SimpleBiodataFormatPage() {
                 <div className="inline-block p-4 rounded-2xl bg-white border border-slate-100 shadow-sm mb-6 group-hover:scale-110 transition-transform">
                   {item.icon}
                 </div>
-                <h4 className="text-2xl font-bold text-slate-900 mb-4">{item.t}</h4>
+                <h3 className="text-2xl font-bold text-slate-900 mb-4">{item.t}</h3>
                 <p className="text-slate-500 leading-relaxed mb-6">{item.d}</p>
-                <span className="text-[10px] font-black uppercase tracking-widest text-slate-300">{item.label}</span>
+                <span className="text-[10px] font-black uppercase tracking-widest text-slate-400">{item.label}</span>
               </div>
+            ))}
+          </div>
+          <div className="mt-14 flex flex-wrap justify-center gap-3">
+            {[
+              { label: "Full Marriage Biodata Format", href: "/marriage-biodata-format" },
+              { label: "Simple Biodata for Boy", href: "/biodata-for-boy" },
+              { label: "Simple Biodata for Girl", href: "/biodata-for-girl" },
+              { label: "Modern Biodata Templates", href: "/modern-marriage-biodata-template" },
+              { label: "Download Biodata PDF", href: "/marriage-biodata-pdf" },
+            ].map((link) => (
+              <Link key={link.href} href={link.href} className="rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-slate-700 hover:border-[#b11e24] hover:text-[#b11e24] transition-colors">
+                {link.label}
+              </Link>
             ))}
           </div>
         </div>
@@ -164,10 +182,10 @@ export default function SimpleBiodataFormatPage() {
           <div className="space-y-12">
             {faqData.map((faq, i) => (
               <div key={i} className="group">
-                <h4 className="text-xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                <h3 className="text-xl font-bold text-slate-900 mb-4 flex items-center gap-3">
                   <ChevronRight className="h-5 w-5 text-slate-300 group-hover:text-slate-900 transition-colors" />
                   {faq.q}
-                </h4>
+                </h3>
                 <p className="text-slate-500 leading-relaxed text-lg pl-8">{faq.a}</p>
               </div>
             ))}
@@ -193,6 +211,19 @@ export default function SimpleBiodataFormatPage() {
                 "text": f.a
               }
             }))
+          })
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://rishtamaker.in" },
+              { "@type": "ListItem", "position": 2, "name": "Simple Biodata Format", "item": "https://rishtamaker.in/simple-biodata-format" }
+            ]
           })
         }}
       />
