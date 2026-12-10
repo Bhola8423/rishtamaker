@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { PageShell } from "@/components/shared/page-shell";
 import Link from "next/link";
 import Image from "next/image";
-import { getPostBySlug, getAllPosts, type BlogCategory } from "@/lib/blog";
+import { getPostBySlug, getAllPosts, type BlogCategory, type BlogLayoutVariant } from "@/lib/blog";
 import { BlogNavigationHandler } from "@/components/blog/blog-navigation-handler";
 import {
   Heart,
@@ -15,7 +15,38 @@ import {
   MessageCircleHeart,
   Sparkles,
   ArrowRight,
+  Clock,
+  BookOpen,
+  ListChecks,
 } from "lucide-react";
+
+const LAYOUT_VARIANTS: BlogLayoutVariant[] = [
+  "magazine-split",
+  "immersive-banner",
+  "playbook-cards",
+  "classic",
+];
+
+function resolveLayoutVariant(slug: string, explicit?: BlogLayoutVariant): BlogLayoutVariant {
+  if (explicit) return explicit;
+  let hash = 0;
+  for (let i = 0; i < slug.length; i++) {
+    hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
+  }
+  return LAYOUT_VARIANTS[hash % LAYOUT_VARIANTS.length];
+}
+
+function slugifyHeading(text: string): string {
+  return (
+    "sec-" +
+    text
+      .toLowerCase()
+      .replace(/[^a-z0-9\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-")
+      .slice(0, 48)
+  );
+}
 
 type CategoryVisualTheme = {
   badgeBg: string;
@@ -211,8 +242,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   }
 
   const theme = getCategoryTheme(post.category);
+  const layoutVariant = resolveLayoutVariant(post.slug, post.layoutVariant);
+  const wordCount = post.content.replace(/[#>*`|[\]()-]/g, " ").trim().split(/\s+/).filter(Boolean).length;
+  const readingMinutes = Math.max(2, Math.ceil(wordCount / 210));
+  const tocItems: { id: string; title: string }[] = [];
 
-  // Format Markdown into styled HTML while supporting headings, lists, blockquotes, bold, italic, and links
+  // Format Markdown into styled HTML while supporting headings, tables, numbered lists, bullet lists, blockquotes, bold, italic, and links
   const formatInline = (text: string) =>
     text
       .replace(/\[(.*?)\]\((.*?)\)/g, '<a href="$2" class="text-[#b11e24] font-semibold hover:underline">$1</a>')
@@ -221,50 +256,107 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const heartBulletSvg = '<svg class="w-4 h-4 text-[#b11e24] fill-[#b11e24]/15 shrink-0 mt-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>';
 
-  const formattedContent = post.content
-    .split('\n')
-    .map(line => {
-      const processed = line.trim();
-      if (!processed) return '';
+  const rawLines = post.content.split('\n');
+  const renderedBlocks: string[] = [];
 
-      // Handle Horizontal Rules
-      if (processed === '---') {
-        return '<div class="my-10 flex items-center justify-center gap-4"><span class="h-px flex-1 bg-gradient-to-r from-transparent via-rose-200 to-rose-200"></span><span class="text-[#b11e24]/70 text-sm">♥</span><span class="h-px flex-1 bg-gradient-to-l from-transparent via-rose-200 to-rose-200"></span></div>';
+  for (let i = 0; i < rawLines.length; i++) {
+    const processed = rawLines[i].trim();
+    if (!processed) continue;
+
+    // Handle Markdown Tables: | col1 | col2 |
+    if (processed.startsWith('|') && processed.endsWith('|')) {
+      const tableLines: string[] = [];
+      while (i < rawLines.length) {
+        const tl = rawLines[i].trim();
+        if (tl.startsWith('|') && tl.endsWith('|')) {
+          tableLines.push(tl);
+          i++;
+        } else {
+          i--;
+          break;
+        }
       }
-
-      // Handle Headers
-      if (processed.startsWith('### ')) {
-        return `<h3 class="text-2xl font-[family-name:var(--font-display)] font-semibold text-slate-900 mt-8 mb-4 tracking-tight flex items-center gap-2.5"><span class="inline-block h-2 w-2 rounded-full bg-[#b11e24]"></span><span>${formatInline(processed.replace(/^###\s+/, ''))}</span></h3>`;
+      if (tableLines.length >= 2) {
+        const parseCells = (row: string) => row.slice(1, -1).split('|').map((c) => c.trim());
+        const headers = parseCells(tableLines[0]);
+        const bodyRows = tableLines
+          .slice(1)
+          .filter((r) => !/^\|[\s:|-]+\|$/.test(r))
+          .map(parseCells);
+        const headHtml = headers
+          .map((h) => `<th class="px-5 py-3.5 text-xs font-bold uppercase tracking-wider text-white whitespace-nowrap">${formatInline(h)}</th>`)
+          .join('');
+        const bodyHtml = bodyRows
+          .map(
+            (cols, rIdx) =>
+              `<tr class="${rIdx % 2 === 0 ? 'bg-white' : 'bg-rose-50/35'} border-t border-rose-100/70">${cols
+                .map((c, cIdx) => `<td class="px-5 py-4 text-sm sm:text-[0.95rem] leading-relaxed ${cIdx === 0 ? 'font-semibold text-slate-900' : 'text-slate-700'}">${formatInline(c)}</td>`)
+                .join('')}</tr>`
+          )
+          .join('');
+        renderedBlocks.push(
+          `<div class="my-8 overflow-x-auto rounded-2xl border border-rose-100 shadow-sm bg-white"><table class="w-full text-left border-collapse"><thead><tr class="bg-gradient-to-r from-[#8e1933] to-[#b11e24]">${headHtml}</tr></thead><tbody>${bodyHtml}</tbody></table></div>`
+        );
+        continue;
       }
+    }
 
-      if (processed.startsWith('## ')) {
-        return `<h2 class="text-3xl font-[family-name:var(--font-display)] font-semibold text-slate-900 mt-12 mb-6 tracking-tight pb-3 border-b border-rose-100/80">${formatInline(processed.replace(/^##\s+/, ''))}</h2>`;
-      }
+    // Handle Horizontal Rules
+    if (processed === '---') {
+      renderedBlocks.push('<div class="my-10 flex items-center justify-center gap-4"><span class="h-px flex-1 bg-gradient-to-r from-transparent via-rose-200 to-rose-200"></span><span class="text-[#b11e24]/70 text-sm">♥</span><span class="h-px flex-1 bg-gradient-to-l from-transparent via-rose-200 to-rose-200"></span></div>');
+      continue;
+    }
 
-      // Handle Blockquotes
-      if (processed.startsWith('> ')) {
-        return `<blockquote class="my-6 border-l-4 border-[#b11e24] bg-gradient-to-r from-rose-50/70 to-amber-50/30 px-6 py-4 rounded-r-2xl text-[1.08rem] text-slate-700 italic leading-relaxed shadow-sm">${formatInline(processed.replace(/^>\s+/, ''))}</blockquote>`;
-      }
+    // Handle Headers
+    if (processed.startsWith('### ')) {
+      renderedBlocks.push(`<h3 class="text-2xl font-[family-name:var(--font-display)] font-semibold text-slate-900 mt-8 mb-4 tracking-tight flex items-center gap-2.5"><span class="inline-block h-2 w-2 rounded-full bg-[#b11e24]"></span><span>${formatInline(processed.replace(/^###\s+/, ''))}</span></h3>`);
+      continue;
+    }
 
-      // Handle Bullet Points with Heart icon
-      if (processed.startsWith('- ')) {
-        return `<p class="text-[1.12rem] text-slate-700 leading-[1.7] mb-3 font-normal ml-2 flex items-start gap-3">${heartBulletSvg}<span>${formatInline(processed.replace(/^-\s+/, ''))}</span></p>`;
-      }
+    if (processed.startsWith('## ')) {
+      const headingText = processed.replace(/^##\s+/, '');
+      const cleanTitle = headingText.replace(/\*\*/g, '').trim();
+      const headingId = slugifyHeading(cleanTitle);
+      tocItems.push({ id: headingId, title: cleanTitle });
+      renderedBlocks.push(`<h2 id="${headingId}" class="scroll-mt-24 text-3xl font-[family-name:var(--font-display)] font-semibold text-slate-900 mt-12 mb-6 tracking-tight pb-3 border-b border-rose-100/80">${formatInline(headingText)}</h2>`);
+      continue;
+    }
 
-      // Handle Images: ![alt](url)
-      const imgMatch = processed.match(/!\[(.*?)\]\((.*?)\)/);
-      if (imgMatch) {
-        return `
-          <figure class="my-12 relative">
-            <img src="${imgMatch[2]}" alt="${imgMatch[1]}" loading="lazy" decoding="async" class="rounded-[2rem] w-full shadow-lg border border-slate-100" />
-            <figcaption class="text-center text-sm text-slate-500 mt-4 italic">${imgMatch[1]}</figcaption>
-          </figure>
-        `;
-      }
+    // Handle Blockquotes
+    if (processed.startsWith('> ')) {
+      renderedBlocks.push(`<blockquote class="my-7 border-l-4 border-[#b11e24] bg-gradient-to-r from-rose-50/80 via-white to-amber-50/40 px-6 py-5 rounded-r-2xl text-[1.06rem] text-slate-700 leading-relaxed shadow-sm border border-l-4 border-rose-100">${formatInline(processed.replace(/^>\s+/, ''))}</blockquote>`);
+      continue;
+    }
 
-      return `<p class="text-[1.15rem] text-slate-700 leading-[1.75] mb-6 font-normal">${formatInline(processed)}</p>`;
-    })
-    .join('');
+    // Handle Numbered Lists: 1. item
+    const numberedMatch = processed.match(/^(\d+)\.\s+(.*)$/);
+    if (numberedMatch) {
+      renderedBlocks.push(`<p class="text-[1.1rem] text-slate-700 leading-[1.7] mb-3.5 font-normal ml-1 flex items-start gap-3.5"><span class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-rose-100 text-[#b11e24] text-xs font-extrabold mt-1">${numberedMatch[1]}</span><span>${formatInline(numberedMatch[2])}</span></p>`);
+      continue;
+    }
+
+    // Handle Bullet Points with Heart icon
+    if (processed.startsWith('- ')) {
+      renderedBlocks.push(`<p class="text-[1.1rem] text-slate-700 leading-[1.7] mb-3 font-normal ml-2 flex items-start gap-3">${heartBulletSvg}<span>${formatInline(processed.replace(/^-\s+/, ''))}</span></p>`);
+      continue;
+    }
+
+    // Handle Images: ![alt](url)
+    const imgMatch = processed.match(/!\[(.*?)\]\((.*?)\)/);
+    if (imgMatch) {
+      renderedBlocks.push(`
+        <figure class="my-12 relative">
+          <img src="${imgMatch[2]}" alt="${imgMatch[1]}" loading="lazy" decoding="async" class="rounded-[2rem] w-full shadow-lg border border-slate-100" />
+          <figcaption class="text-center text-sm text-slate-500 mt-4 italic">${imgMatch[1]}</figcaption>
+        </figure>
+      `);
+      continue;
+    }
+
+    renderedBlocks.push(`<p class="text-[1.13rem] text-slate-700 leading-[1.78] mb-6 font-normal">${formatInline(processed)}</p>`);
+  }
+
+  const formattedContent = renderedBlocks.join('');
 
   const relatedPosts = getAllPosts()
     .filter(p => p.slug !== post.slug && p.category === post.category)
@@ -334,68 +426,211 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <div className={`absolute inset-0 bg-gradient-to-b ${theme.gradientClass} pointer-events-none`} />
         <div className="absolute top-0 right-0 h-[600px] w-[600px] rounded-full bg-red-500/[0.03] blur-[120px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
         
-        <article className="relative container mx-auto px-6 py-16 sm:py-24 max-w-5xl">
+        <article className={`relative container mx-auto px-6 py-12 sm:py-20 ${layoutVariant === "immersive-banner" ? "max-w-5xl" : "max-w-6xl"}`}>
           
           {/* Breadcrumbs */}
-          <nav className="flex items-center space-x-3 text-xs font-bold uppercase tracking-widest text-slate-400 mb-10 overflow-x-auto whitespace-nowrap pb-2 no-scrollbar">
+          <nav className="flex items-center space-x-3 text-xs font-bold uppercase tracking-widest text-slate-600 mb-8 overflow-x-auto whitespace-nowrap pb-2 no-scrollbar">
             <Link href="/" className="hover:text-[#b11e24] transition-colors">Home</Link>
-            <span className="text-slate-300">/</span>
+            <span className="text-slate-400">/</span>
             <Link href="/blog" className="hover:text-[#b11e24] transition-colors">Blog</Link>
-            <span className="text-slate-300">/</span>
+            <span className="text-slate-400">/</span>
             <span className="text-[#b11e24] inline-flex items-center gap-1.5">
               <Heart className="w-3.5 h-3.5 fill-[#b11e24]/20" />
               {post.category}
             </span>
           </nav>
-          
-          {/* Header */}
-          <header className="mb-12 max-w-4xl">
-            <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-500 mb-8">
-              <span className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border ${theme.badgeBg} ${theme.badgeText}`}>
-                <CategoryBondingIcon category={post.category} className="w-3.5 h-3.5" />
-                {post.category}
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-50/80 border border-amber-200/60 text-amber-800 text-xs font-semibold">
-                <HeartHandshake className="w-3.5 h-3.5 text-[#b11e24]" />
-                {theme.bondingLabel}
-              </span>
-              <span className="w-1 h-1 rounded-full bg-slate-300" />
-              <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time>
-              <span className="w-1 h-1 rounded-full bg-slate-300" />
-              <span>By {post.author}</span>
-            </div>
 
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-[family-name:var(--font-display)] font-semibold text-slate-900 tracking-tight leading-[1.08] mb-8">
-              {post.title}
-            </h1>
-            
-            <p className="text-xl md:text-2xl text-slate-600 leading-relaxed font-normal">
-              {post.excerpt}
-            </p>
-          </header>
-
-          {/* Cover Image with Decorative Matrimonial Frame */}
-          <div className="relative mb-20">
-            <div className="aspect-[16/9] w-full bg-slate-100 rounded-[2.5rem] overflow-hidden relative shadow-2xl border-4 border-white ring-1 ring-rose-100">
-              <Image
-                src={post.coverImage}
-                alt={post.title}
-                fill
-                loading="eager"
-                fetchPriority="high"
-                className="object-cover"
-                sizes="(max-width: 1200px) 100vw, 1200px"
-              />
-              <div className="absolute bottom-5 left-5 z-10 inline-flex items-center gap-2 rounded-full bg-white/95 backdrop-blur-md px-4 py-2 text-xs font-bold text-[#b11e24] shadow-lg border border-rose-100">
-                <Heart className="w-3.5 h-3.5 fill-[#b11e24]" />
-                <span>RishtaMaker Matchmaking Guide</span>
+          {/* Header & Hero Showcase by Layout Variant */}
+          {layoutVariant === "magazine-split" && (
+            <header className="mb-16 rounded-[2.5rem] border border-rose-100/80 bg-gradient-to-br from-rose-50/70 via-white to-amber-50/40 p-7 sm:p-10 lg:p-12 shadow-[0_24px_60px_rgba(177,30,36,0.06)]">
+              <div className="grid grid-cols-1 lg:grid-cols-[1.08fr_0.92fr] gap-8 lg:gap-12 items-center">
+                <div>
+                  <div className="flex flex-wrap items-center gap-2.5 text-xs font-semibold text-slate-600 mb-5">
+                    <span className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-bold uppercase tracking-wider border ${theme.badgeBg} ${theme.badgeText}`}>
+                      <CategoryBondingIcon category={post.category} className="w-3.5 h-3.5" />
+                      {post.category}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-slate-700">
+                      <Clock className="w-3.5 h-3.5 text-[#b11e24]" />
+                      {readingMinutes} min read
+                    </span>
+                  </div>
+                  <h1 className="text-3xl sm:text-4xl lg:text-5xl font-[family-name:var(--font-display)] font-semibold text-slate-900 tracking-tight leading-[1.1] mb-5">
+                    {post.title}
+                  </h1>
+                  <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-6">
+                    {post.excerpt}
+                  </p>
+                  <div className="flex flex-wrap items-center gap-3 text-xs font-medium text-slate-600 pt-4 border-t border-rose-100/80">
+                    <span>By <strong className="text-slate-900">{post.author}</strong></span>
+                    <span className="w-1 h-1 rounded-full bg-slate-300" />
+                    <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time>
+                  </div>
+                </div>
+                <div className="relative aspect-[16/10] sm:aspect-[16/9] w-full bg-slate-100 rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white ring-1 ring-rose-100">
+                  <Image
+                    src={post.coverImage}
+                    alt={post.title}
+                    fill
+                    loading="eager"
+                    fetchPriority="high"
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 100vw, 520px"
+                  />
+                </div>
               </div>
-            </div>
-          </div>
+            </header>
+          )}
 
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-16">
+          {layoutVariant === "immersive-banner" && (
+            <header className="mb-16">
+              <div className="relative rounded-[2.5rem] bg-[#2a050c] text-white p-8 sm:p-12 lg:p-14 overflow-hidden shadow-2xl">
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(215,163,71,0.18),_transparent_55%)] pointer-events-none" />
+                <div className="relative z-10 max-w-4xl">
+                  <div className="flex flex-wrap items-center gap-3 text-xs font-bold uppercase tracking-wider mb-6">
+                    <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-[#fcd071]">
+                      <CategoryBondingIcon category={post.category} className="w-3.5 h-3.5" />
+                      {post.category}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 text-slate-200">
+                      <Clock className="w-3.5 h-3.5 text-[#fcd071]" />
+                      {readingMinutes} min read
+                    </span>
+                    <time className="text-slate-300 font-medium normal-case tracking-normal" dateTime={post.date}>
+                      {new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
+                    </time>
+                  </div>
+                  <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-[family-name:var(--font-display)] font-semibold text-white tracking-tight leading-[1.1] mb-6">
+                    {post.title}
+                  </h1>
+                  <p className="text-lg sm:text-xl text-slate-200 leading-relaxed max-w-3xl">
+                    {post.excerpt}
+                  </p>
+                </div>
+              </div>
+              <div className="relative -mt-6 mx-3 sm:mx-8 aspect-[16/9] bg-slate-100 rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white ring-1 ring-rose-100">
+                <Image
+                  src={post.coverImage}
+                  alt={post.title}
+                  fill
+                  loading="eager"
+                  fetchPriority="high"
+                  className="object-cover"
+                  sizes="(max-width: 1200px) 100vw, 1080px"
+                />
+              </div>
+              {tocItems.length > 0 && (
+                <div className="mt-10 rounded-2xl border border-rose-100 bg-rose-50/40 p-5 sm:p-6">
+                  <p className="text-xs font-black uppercase tracking-widest text-slate-600 mb-3 flex items-center gap-2">
+                    <BookOpen className="w-4 h-4 text-[#b11e24]" />
+                    Inside This Guide
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {tocItems.map((item) => (
+                      <a
+                        key={item.id}
+                        href={`#${item.id}`}
+                        className="inline-flex items-center rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 border border-rose-100 hover:border-[#b11e24] hover:text-[#b11e24] transition-colors"
+                      >
+                        {item.title}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </header>
+          )}
+
+          {layoutVariant === "playbook-cards" && (
+            <header className="mb-16">
+              <div className="text-center max-w-3xl mx-auto mb-10">
+                <div className="inline-flex flex-wrap justify-center items-center gap-2.5 text-xs font-semibold mb-6">
+                  <span className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full font-bold uppercase tracking-wider border ${theme.badgeBg} ${theme.badgeText}`}>
+                    <CategoryBondingIcon category={post.category} className="w-3.5 h-3.5" />
+                    {post.category}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-100 text-slate-700">
+                    <Clock className="w-3.5 h-3.5 text-[#b11e24]" />
+                    {readingMinutes} min read
+                  </span>
+                </div>
+                <h1 className="text-3xl sm:text-5xl font-[family-name:var(--font-display)] font-semibold text-slate-900 tracking-tight leading-[1.09] mb-6">
+                  {post.title}
+                </h1>
+                <p className="text-lg sm:text-xl text-slate-600 leading-relaxed">
+                  {post.excerpt}
+                </p>
+              </div>
+              <div className="relative aspect-[16/9] max-w-4xl mx-auto bg-slate-100 rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white ring-1 ring-amber-200/70">
+                <Image
+                  src={post.coverImage}
+                  alt={post.title}
+                  fill
+                  loading="eager"
+                  fetchPriority="high"
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 896px"
+                />
+                <div className="absolute bottom-5 left-5 z-10 inline-flex items-center gap-2 rounded-full bg-white/95 backdrop-blur-md px-4 py-2 text-xs font-bold text-[#b11e24] shadow-lg border border-rose-100">
+                  <ListChecks className="w-4 h-4" />
+                  <span>Practical Playbook • {new Date(post.date).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}</span>
+                </div>
+              </div>
+            </header>
+          )}
+
+          {layoutVariant === "classic" && (
+            <>
+              <header className="mb-12 max-w-4xl">
+                <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-600 mb-8">
+                  <span className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border ${theme.badgeBg} ${theme.badgeText}`}>
+                    <CategoryBondingIcon category={post.category} className="w-3.5 h-3.5" />
+                    {post.category}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-50/80 border border-amber-200/60 text-amber-800 text-xs font-semibold">
+                    <HeartHandshake className="w-3.5 h-3.5 text-[#b11e24]" />
+                    {theme.bondingLabel}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 text-xs text-slate-600">
+                    <Clock className="w-3.5 h-3.5 text-[#b11e24]" />
+                    {readingMinutes} min read
+                  </span>
+                  <span className="w-1 h-1 rounded-full bg-slate-300" />
+                  <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time>
+                </div>
+
+                <h1 className="text-4xl md:text-5xl lg:text-6xl font-[family-name:var(--font-display)] font-semibold text-slate-900 tracking-tight leading-[1.08] mb-8">
+                  {post.title}
+                </h1>
+
+                <p className="text-xl md:text-2xl text-slate-600 leading-relaxed font-normal">
+                  {post.excerpt}
+                </p>
+              </header>
+
+              <div className="relative mb-20">
+                <div className="aspect-[16/9] w-full bg-slate-100 rounded-[2.5rem] overflow-hidden relative shadow-2xl border-4 border-white ring-1 ring-rose-100">
+                  <Image
+                    src={post.coverImage}
+                    alt={post.title}
+                    fill
+                    loading="eager"
+                    fetchPriority="high"
+                    className="object-cover"
+                    sizes="(max-width: 1200px) 100vw, 1200px"
+                  />
+                  <div className="absolute bottom-5 left-5 z-10 inline-flex items-center gap-2 rounded-full bg-white/95 backdrop-blur-md px-4 py-2 text-xs font-bold text-[#b11e24] shadow-lg border border-rose-100">
+                    <Heart className="w-3.5 h-3.5 fill-[#b11e24]" />
+                    <span>RishtaMaker Matchmaking Guide</span>
+                  </div>
+                </div>
+              </div>
+            </>
+          )}
+
+          <div className={layoutVariant === "immersive-banner" ? "max-w-4xl mx-auto" : "grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-16"}>
             {/* Main Content */}
-            <div className="max-w-3xl">
+            <div className={layoutVariant === "immersive-banner" ? "w-full" : "max-w-3xl"}>
               <div className="blog-content" dangerouslySetInnerHTML={{ __html: formattedContent }} />
 
               {/* FAQ Section */}
@@ -422,8 +657,30 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               )}
             </div>
 
-            {/* Sidebar */}
-            <aside className="space-y-10">
+            {/* Sidebar / Secondary Area */}
+            <aside className={layoutVariant === "immersive-banner" ? "mt-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-start" : "space-y-10"}>
+              {/* Quick Jump Table of Contents in Sidebar */}
+              {layoutVariant !== "immersive-banner" && tocItems.length > 0 && (
+                <div className="p-6 rounded-[2rem] bg-white border border-rose-100/80 shadow-sm">
+                  <h2 className="text-xs font-black uppercase tracking-widest text-slate-600 mb-4 flex items-center gap-2">
+                    <BookOpen className="w-4 h-4 text-[#b11e24]" />
+                    In This Guide
+                  </h2>
+                  <nav className="flex flex-col gap-2.5">
+                    {tocItems.map((item, idx) => (
+                      <a
+                        key={item.id}
+                        href={`#${item.id}`}
+                        className="text-xs sm:text-sm font-medium text-slate-700 hover:text-[#b11e24] transition-colors flex items-start gap-2"
+                      >
+                        <span className="text-[11px] font-bold text-[#b11e24]/80 mt-0.5">{idx + 1}.</span>
+                        <span>{item.title}</span>
+                      </a>
+                    ))}
+                  </nav>
+                </div>
+              )}
+
               {/* Author & Bonding Box */}
               <div className="p-7 rounded-[2rem] bg-gradient-to-br from-rose-50/70 via-white to-amber-50/50 border border-rose-100 shadow-sm">
                 <div className="flex items-center justify-between mb-5">
